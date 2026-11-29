@@ -25,12 +25,12 @@
    "now": 3707
   },
   {
-   "aggregated": 710,
+   "aggregated": 707,
    "asn": 11172,
-   "gain": 2999,
-   "gain_pct": 80.9,
+   "gain": 3010,
+   "gain_pct": 81.0,
    "name": "AS11172 - Alestra, S. de R.L. de C.V.",
-   "now": 3709
+   "now": 3717
   },
   {
    "aggregated": 821,
@@ -49,12 +49,12 @@
    "now": 2312
   },
   {
-   "aggregated": 3794,
+   "aggregated": 3791,
    "asn": 16509,
    "gain": 2256,
    "gain_pct": 37.3,
    "name": "AMAZON-02 - Amazon.com, Inc.",
-   "now": 6050
+   "now": 6047
   },
   {
    "aggregated": 186,
@@ -65,9 +65,9 @@
    "now": 2383
   },
   {
-   "aggregated": 47,
+   "aggregated": 48,
    "asn": 32098,
-   "gain": 2126,
+   "gain": 2125,
    "gain_pct": 97.8,
    "name": "TRANSTELCO-INC - Transtelco Inc",
    "now": 2173
@@ -107,10 +107,10 @@
   {
    "aggregated": 72,
    "asn": 12479,
-   "gain": 1265,
+   "gain": 1266,
    "gain_pct": 94.6,
    "name": "UNI2-AS Orange Espagne SA",
-   "now": 1337
+   "now": 1338
   },
   {
    "aggregated": 23,
@@ -201,20 +201,20 @@
    "now": 1217
   },
   {
-   "aggregated": 601,
-   "asn": 11664,
-   "gain": 858,
-   "gain_pct": 58.8,
-   "name": "AS11664 - Techtel LMDS Comunicaciones Interactivas S.A.",
-   "now": 1459
-  },
-  {
    "aggregated": 1555,
    "asn": 20115,
    "gain": 856,
    "gain_pct": 35.5,
    "name": "CHARTER-20115 - Charter Communications LLC",
    "now": 2411
+  },
+  {
+   "aggregated": 604,
+   "asn": 11664,
+   "gain": 854,
+   "gain_pct": 58.6,
+   "name": "AS11664 - Techtel LMDS Comunicaciones Interactivas S.A.",
+   "now": 1458
   },
   {
    "aggregated": 458,
@@ -241,12 +241,12 @@
    "now": 913
   }
  ],
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "table": {
-  "aggregated": 130403,
-  "gain": 137199,
-  "gain_pct": 51.3,
-  "now": 267602
+  "aggregated": 130132,
+  "gain": 137398,
+  "gain_pct": 51.4,
+  "now": 267530
  },
  "url": "https://www.cidr-report.org/v6/as2.0/"
 }

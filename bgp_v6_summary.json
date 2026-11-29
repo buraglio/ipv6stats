@@ -52,7 +52,7 @@
   },
   {
    "length": 29,
-   "prefixes": 5864,
+   "prefixes": 5865,
    "share": 2.19
   },
   {
@@ -72,12 +72,12 @@
   },
   {
    "length": 33,
-   "prefixes": 5786,
+   "prefixes": 5794,
    "share": 2.16
   },
   {
    "length": 34,
-   "prefixes": 5408,
+   "prefixes": 5416,
    "share": 2.02
   },
   {
@@ -87,7 +87,7 @@
   },
   {
    "length": 36,
-   "prefixes": 9731,
+   "prefixes": 9746,
    "share": 3.64
   },
   {
@@ -97,7 +97,7 @@
   },
   {
    "length": 38,
-   "prefixes": 2815,
+   "prefixes": 2813,
    "share": 1.05
   },
   {
@@ -112,7 +112,7 @@
   },
   {
    "length": 41,
-   "prefixes": 1938,
+   "prefixes": 1939,
    "share": 0.72
   },
   {
@@ -122,32 +122,32 @@
   },
   {
    "length": 43,
-   "prefixes": 1501,
+   "prefixes": 1502,
    "share": 0.56
   },
   {
    "length": 44,
-   "prefixes": 26344,
+   "prefixes": 26342,
    "share": 9.84
   },
   {
    "length": 45,
-   "prefixes": 4706,
+   "prefixes": 4705,
    "share": 1.76
   },
   {
    "length": 46,
-   "prefixes": 6216,
+   "prefixes": 6218,
    "share": 2.32
   },
   {
    "length": 47,
-   "prefixes": 9872,
+   "prefixes": 9877,
    "share": 3.69
   },
   {
    "length": 48,
-   "prefixes": 125619,
+   "prefixes": 125614,
    "share": 46.94
   },
   {
@@ -181,16 +181,16 @@
    "share": 0.0
   }
  ],
- "report_date": "2026-11-28",
+ "report_date": "2026-11-29",
  "stats": {
-  "address_space_prefix": 14.6226,
-  "average_as_path_length": 4.8739,
-  "average_prefix_length": 43.0661,
-  "fib_entries": 267602,
-  "origin_only_ases": 31746,
-  "rib_entries": 1029667,
-  "transit_only_ases": 371,
-  "unique_ases": 38320
+  "address_space_prefix": 14.6225,
+  "average_as_path_length": 4.8816,
+  "average_prefix_length": 43.0651,
+  "fib_entries": 267633,
+  "origin_only_ases": 31748,
+  "rib_entries": 1029641,
+  "transit_only_ases": 372,
+  "unique_ases": 38324
  },
  "url": "https://bgp.potaroo.net/v6/as2.0/index.html"
 }
