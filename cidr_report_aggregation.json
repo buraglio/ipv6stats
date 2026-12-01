@@ -1,12 +1,12 @@
 {
  "ases": [
   {
-   "aggregated": 1144,
+   "aggregated": 1143,
    "asn": 9808,
    "gain": 6081,
    "gain_pct": 84.2,
    "name": "CHINAMOBILE-CN - China Mobile Communications Group Co., Ltd.",
-   "now": 7225
+   "now": 7224
   },
   {
    "aggregated": 6,
@@ -25,20 +25,20 @@
    "now": 3707
   },
   {
-   "aggregated": 708,
+   "aggregated": 710,
    "asn": 11172,
-   "gain": 3011,
-   "gain_pct": 81.0,
+   "gain": 3012,
+   "gain_pct": 80.9,
    "name": "AS11172 - Alestra, S. de R.L. de C.V.",
-   "now": 3719
+   "now": 3722
   },
   {
-   "aggregated": 821,
+   "aggregated": 820,
    "asn": 45609,
-   "gain": 2788,
+   "gain": 2786,
    "gain_pct": 77.3,
    "name": "BHARTI-MOBILITY-AS-AP - Bharti Airtel Ltd. AS for GPRS Service",
-   "now": 3609
+   "now": 3606
   },
   {
    "aggregated": 40,
@@ -49,12 +49,12 @@
    "now": 2312
   },
   {
-   "aggregated": 3787,
+   "aggregated": 3791,
    "asn": 16509,
-   "gain": 2256,
+   "gain": 2257,
    "gain_pct": 37.3,
    "name": "AMAZON-02 - Amazon.com, Inc.",
-   "now": 6043
+   "now": 6048
   },
   {
    "aggregated": 186,
@@ -65,20 +65,20 @@
    "now": 2383
   },
   {
-   "aggregated": 47,
-   "asn": 32098,
-   "gain": 2126,
-   "gain_pct": 97.8,
-   "name": "TRANSTELCO-INC - Transtelco Inc",
-   "now": 2173
-  },
-  {
    "aggregated": 27,
    "asn": 24547,
    "gain": 2108,
    "gain_pct": 98.7,
    "name": "CMNET-V4HEBEI-AS-AP - Hebei Mobile Communication Company Limited",
    "now": 2135
+  },
+  {
+   "aggregated": 73,
+   "asn": 32098,
+   "gain": 2107,
+   "gain_pct": 96.7,
+   "name": "TRANSTELCO-INC - Transtelco Inc",
+   "now": 2180
   },
   {
    "aggregated": 51,
@@ -107,10 +107,10 @@
   {
    "aggregated": 74,
    "asn": 12479,
-   "gain": 1265,
+   "gain": 1263,
    "gain_pct": 94.5,
    "name": "UNI2-AS Orange Espagne SA",
-   "now": 1339
+   "now": 1337
   },
   {
    "aggregated": 23,
@@ -137,12 +137,12 @@
    "now": 1280
   },
   {
-   "aggregated": 217,
+   "aggregated": 218,
    "asn": 25019,
    "gain": 1184,
    "gain_pct": 84.5,
    "name": "SAUDINETSTC-AS Saudi Telecom Company JSC",
-   "now": 1401
+   "now": 1402
   },
   {
    "aggregated": 571,
@@ -169,14 +169,6 @@
    "now": 1043
   },
   {
-   "aggregated": 414,
-   "asn": 38266,
-   "gain": 972,
-   "gain_pct": 70.1,
-   "name": "VIL-AS-AP - Vodafone Idea Ltd",
-   "now": 1386
-  },
-  {
    "aggregated": 147,
    "asn": 62240,
    "gain": 971,
@@ -185,44 +177,52 @@
    "now": 1118
   },
   {
-   "aggregated": 300,
+   "aggregated": 303,
    "asn": 45271,
-   "gain": 962,
-   "gain_pct": 76.2,
+   "gain": 967,
+   "gain_pct": 76.1,
    "name": "VIL-AS-AP - Vodafone Idea Ltd",
-   "now": 1262
+   "now": 1270
   },
   {
-   "aggregated": 293,
+   "aggregated": 416,
+   "asn": 38266,
+   "gain": 964,
+   "gain_pct": 69.9,
+   "name": "VIL-AS-AP - Vodafone Idea Ltd",
+   "now": 1380
+  },
+  {
+   "aggregated": 286,
    "asn": 9829,
-   "gain": 924,
-   "gain_pct": 75.9,
+   "gain": 931,
+   "gain_pct": 76.5,
    "name": "BSNL-NIB - National Internet Backbone",
    "now": 1217
   },
   {
-   "aggregated": 1555,
+   "aggregated": 1556,
    "asn": 20115,
-   "gain": 856,
+   "gain": 857,
    "gain_pct": 35.5,
    "name": "CHARTER-20115 - Charter Communications LLC",
-   "now": 2411
+   "now": 2413
   },
   {
    "aggregated": 604,
    "asn": 11664,
-   "gain": 853,
-   "gain_pct": 58.5,
+   "gain": 855,
+   "gain_pct": 58.6,
    "name": "AS11664 - Techtel LMDS Comunicaciones Interactivas S.A.",
-   "now": 1457
+   "now": 1459
   },
   {
-   "aggregated": 458,
+   "aggregated": 459,
    "asn": 30036,
-   "gain": 838,
+   "gain": 841,
    "gain_pct": 64.7,
    "name": "MEDIACOM-ENTERPRISE-BUSINESS - Mediacom Communications Corp",
-   "now": 1296
+   "now": 1300
   },
   {
    "aggregated": 925,
@@ -241,12 +241,12 @@
    "now": 913
   }
  ],
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "table": {
-  "aggregated": 130212,
-  "gain": 137563,
+  "aggregated": 129987,
+  "gain": 137719,
   "gain_pct": 51.4,
-  "now": 267775
+  "now": 267706
  },
  "url": "https://www.cidr-report.org/v6/as2.0/"
 }
