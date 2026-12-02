@@ -1,12 +1,12 @@
 {
  "ases": [
   {
-   "aggregated": 1143,
+   "aggregated": 1142,
    "asn": 9808,
    "gain": 6081,
    "gain_pct": 84.2,
    "name": "CHINAMOBILE-CN - China Mobile Communications Group Co., Ltd.",
-   "now": 7224
+   "now": 7223
   },
   {
    "aggregated": 6,
@@ -27,10 +27,10 @@
   {
    "aggregated": 710,
    "asn": 11172,
-   "gain": 3012,
+   "gain": 3016,
    "gain_pct": 80.9,
    "name": "AS11172 - Alestra, S. de R.L. de C.V.",
-   "now": 3722
+   "now": 3726
   },
   {
    "aggregated": 820,
@@ -49,20 +49,28 @@
    "now": 2312
   },
   {
-   "aggregated": 3791,
+   "aggregated": 3800,
    "asn": 16509,
-   "gain": 2257,
-   "gain_pct": 37.3,
+   "gain": 2250,
+   "gain_pct": 37.2,
    "name": "AMAZON-02 - Amazon.com, Inc.",
-   "now": 6048
+   "now": 6050
   },
   {
    "aggregated": 186,
    "asn": 39891,
-   "gain": 2197,
+   "gain": 2209,
    "gain_pct": 92.2,
    "name": "ALJAWWALSTC-AS Saudi Telecom Company JSC",
-   "now": 2383
+   "now": 2395
+  },
+  {
+   "aggregated": 30,
+   "asn": 32098,
+   "gain": 2150,
+   "gain_pct": 98.6,
+   "name": "TRANSTELCO-INC - Transtelco Inc",
+   "now": 2180
   },
   {
    "aggregated": 27,
@@ -71,14 +79,6 @@
    "gain_pct": 98.7,
    "name": "CMNET-V4HEBEI-AS-AP - Hebei Mobile Communication Company Limited",
    "now": 2135
-  },
-  {
-   "aggregated": 73,
-   "asn": 32098,
-   "gain": 2107,
-   "gain_pct": 96.7,
-   "name": "TRANSTELCO-INC - Transtelco Inc",
-   "now": 2180
   },
   {
    "aggregated": 51,
@@ -91,34 +91,34 @@
   {
    "aggregated": 52,
    "asn": 22773,
-   "gain": 1409,
+   "gain": 1408,
    "gain_pct": 96.4,
    "name": "ASN-CXA-ALL-CCI-22773-RDC - Cox Communications Inc.",
-   "now": 1461
+   "now": 1460
   },
   {
    "aggregated": 241,
    "asn": 28573,
-   "gain": 1403,
+   "gain": 1404,
    "gain_pct": 85.3,
    "name": "AS28573 - Claro NXT Telecomunicacoes Ltda",
-   "now": 1644
+   "now": 1645
   },
   {
-   "aggregated": 74,
+   "aggregated": 78,
    "asn": 12479,
-   "gain": 1263,
-   "gain_pct": 94.5,
+   "gain": 1261,
+   "gain_pct": 94.2,
    "name": "UNI2-AS Orange Espagne SA",
-   "now": 1337
+   "now": 1339
   },
   {
-   "aggregated": 23,
+   "aggregated": 21,
    "asn": 56044,
    "gain": 1228,
-   "gain_pct": 98.2,
+   "gain_pct": 98.3,
    "name": "CMNET-AS-Liaoning - China Mobile communications corporation",
-   "now": 1251
+   "now": 1249
   },
   {
    "aggregated": 12,
@@ -129,12 +129,12 @@
    "now": 1220
   },
   {
-   "aggregated": 73,
+   "aggregated": 76,
    "asn": 47331,
-   "gain": 1207,
-   "gain_pct": 94.3,
+   "gain": 1196,
+   "gain_pct": 94.0,
    "name": "TTNET TTNet A.S.",
-   "now": 1280
+   "now": 1272
   },
   {
    "aggregated": 218,
@@ -185,12 +185,20 @@
    "now": 1270
   },
   {
-   "aggregated": 416,
+   "aggregated": 419,
    "asn": 38266,
-   "gain": 964,
-   "gain_pct": 69.9,
+   "gain": 961,
+   "gain_pct": 69.6,
    "name": "VIL-AS-AP - Vodafone Idea Ltd",
    "now": 1380
+  },
+  {
+   "aggregated": 523,
+   "asn": 11664,
+   "gain": 950,
+   "gain_pct": 64.5,
+   "name": "AS11664 - Techtel LMDS Comunicaciones Interactivas S.A.",
+   "now": 1473
   },
   {
    "aggregated": 286,
@@ -201,28 +209,28 @@
    "now": 1217
   },
   {
-   "aggregated": 1556,
+   "aggregated": 1555,
    "asn": 20115,
-   "gain": 857,
-   "gain_pct": 35.5,
+   "gain": 862,
+   "gain_pct": 35.7,
    "name": "CHARTER-20115 - Charter Communications LLC",
-   "now": 2413
+   "now": 2417
   },
   {
-   "aggregated": 604,
-   "asn": 11664,
-   "gain": 855,
-   "gain_pct": 58.6,
-   "name": "AS11664 - Techtel LMDS Comunicaciones Interactivas S.A.",
-   "now": 1459
-  },
-  {
-   "aggregated": 459,
+   "aggregated": 461,
    "asn": 30036,
-   "gain": 841,
-   "gain_pct": 64.7,
+   "gain": 839,
+   "gain_pct": 64.5,
    "name": "MEDIACOM-ENTERPRISE-BUSINESS - Mediacom Communications Corp",
    "now": 1300
+  },
+  {
+   "aggregated": 151,
+   "asn": 4808,
+   "gain": 762,
+   "gain_pct": 83.5,
+   "name": "CHINA169-BJ - China Unicom Beijing Province Network",
+   "now": 913
   },
   {
    "aggregated": 925,
@@ -231,22 +239,14 @@
    "gain_pct": 45.2,
    "name": "CELLCO-PART - Verizon Business",
    "now": 1687
-  },
-  {
-   "aggregated": 152,
-   "asn": 4808,
-   "gain": 761,
-   "gain_pct": 83.4,
-   "name": "CHINA169-BJ - China Unicom Beijing Province Network",
-   "now": 913
   }
  ],
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "table": {
-  "aggregated": 129987,
-  "gain": 137719,
+  "aggregated": 130131,
+  "gain": 137707,
   "gain_pct": 51.4,
-  "now": 267706
+  "now": 267838
  },
  "url": "https://www.cidr-report.org/v6/as2.0/"
 }
