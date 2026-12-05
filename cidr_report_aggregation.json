@@ -25,20 +25,28 @@
    "now": 3707
   },
   {
-   "aggregated": 713,
+   "aggregated": 716,
    "asn": 11172,
-   "gain": 3019,
-   "gain_pct": 80.9,
+   "gain": 3016,
+   "gain_pct": 80.8,
    "name": "AS11172 - Alestra, S. de R.L. de C.V.",
    "now": 3732
   },
   {
-   "aggregated": 816,
+   "aggregated": 815,
    "asn": 45609,
-   "gain": 2784,
-   "gain_pct": 77.3,
+   "gain": 2755,
+   "gain_pct": 77.2,
    "name": "BHARTI-MOBILITY-AS-AP - Bharti Airtel Ltd. AS for GPRS Service",
-   "now": 3600
+   "now": 3570
+  },
+  {
+   "aggregated": 3867,
+   "asn": 16509,
+   "gain": 2296,
+   "gain_pct": 37.3,
+   "name": "AMAZON-02 - Amazon.com, Inc.",
+   "now": 6163
   },
   {
    "aggregated": 40,
@@ -49,14 +57,6 @@
    "now": 2312
   },
   {
-   "aggregated": 3803,
-   "asn": 16509,
-   "gain": 2252,
-   "gain_pct": 37.2,
-   "name": "AMAZON-02 - Amazon.com, Inc.",
-   "now": 6055
-  },
-  {
    "aggregated": 186,
    "asn": 39891,
    "gain": 2209,
@@ -65,10 +65,10 @@
    "now": 2395
   },
   {
-   "aggregated": 31,
+   "aggregated": 32,
    "asn": 32098,
-   "gain": 2155,
-   "gain_pct": 98.6,
+   "gain": 2154,
+   "gain_pct": 98.5,
    "name": "TRANSTELCO-INC - Transtelco Inc",
    "now": 2186
   },
@@ -81,12 +81,12 @@
    "now": 2135
   },
   {
-   "aggregated": 48,
+   "aggregated": 57,
    "asn": 56046,
    "gain": 1546,
-   "gain_pct": 97.0,
+   "gain_pct": 96.4,
    "name": "CMNET-Jiangsu-AP - China Mobile communications corporation",
-   "now": 1594
+   "now": 1603
   },
   {
    "aggregated": 52,
@@ -97,17 +97,17 @@
    "now": 1462
   },
   {
-   "aggregated": 241,
+   "aggregated": 240,
    "asn": 28573,
    "gain": 1404,
-   "gain_pct": 85.3,
+   "gain_pct": 85.4,
    "name": "AS28573 - Claro NXT Telecomunicacoes Ltda",
-   "now": 1645
+   "now": 1644
   },
   {
-   "aggregated": 85,
+   "aggregated": 84,
    "asn": 12479,
-   "gain": 1256,
+   "gain": 1257,
    "gain_pct": 93.7,
    "name": "UNI2-AS Orange Espagne SA",
    "now": 1341
@@ -161,10 +161,10 @@
    "now": 1222
   },
   {
-   "aggregated": 4,
+   "aggregated": 7,
    "asn": 5416,
-   "gain": 1039,
-   "gain_pct": 99.6,
+   "gain": 1036,
+   "gain_pct": 99.3,
    "name": "BEYON B.S.C.",
    "now": 1043
   },
@@ -177,14 +177,6 @@
    "now": 1117
   },
   {
-   "aggregated": 421,
-   "asn": 38266,
-   "gain": 965,
-   "gain_pct": 69.6,
-   "name": "VIL-AS-AP - Vodafone Idea Ltd",
-   "now": 1386
-  },
-  {
    "aggregated": 305,
    "asn": 45271,
    "gain": 965,
@@ -193,28 +185,36 @@
    "now": 1270
   },
   {
-   "aggregated": 286,
+   "aggregated": 422,
+   "asn": 38266,
+   "gain": 964,
+   "gain_pct": 69.6,
+   "name": "VIL-AS-AP - Vodafone Idea Ltd",
+   "now": 1386
+  },
+  {
+   "aggregated": 287,
    "asn": 9829,
    "gain": 931,
-   "gain_pct": 76.5,
+   "gain_pct": 76.4,
    "name": "BSNL-NIB - National Internet Backbone",
-   "now": 1217
+   "now": 1218
   },
   {
-   "aggregated": 609,
-   "asn": 11664,
-   "gain": 865,
-   "gain_pct": 58.7,
-   "name": "AS11664 - Techtel LMDS Comunicaciones Interactivas S.A.",
-   "now": 1474
-  },
-  {
-   "aggregated": 1558,
+   "aggregated": 1559,
    "asn": 20115,
    "gain": 860,
    "gain_pct": 35.6,
    "name": "CHARTER-20115 - Charter Communications LLC",
-   "now": 2418
+   "now": 2419
+  },
+  {
+   "aggregated": 612,
+   "asn": 11664,
+   "gain": 858,
+   "gain_pct": 58.4,
+   "name": "AS11664 - Techtel LMDS Comunicaciones Interactivas S.A.",
+   "now": 1470
   },
   {
    "aggregated": 461,
@@ -233,20 +233,20 @@
    "now": 913
   },
   {
-   "aggregated": 925,
+   "aggregated": 923,
    "asn": 6167,
    "gain": 762,
    "gain_pct": 45.2,
    "name": "CELLCO-PART - Verizon Business",
-   "now": 1687
+   "now": 1685
   }
  ],
- "date": "2026-12-03",
+ "date": "2026-12-05",
  "table": {
-  "aggregated": 130014,
-  "gain": 137780,
-  "gain_pct": 51.4,
-  "now": 267794
+  "aggregated": 130571,
+  "gain": 137775,
+  "gain_pct": 51.3,
+  "now": 268346
  },
  "url": "https://www.cidr-report.org/v6/as2.0/"
 }
