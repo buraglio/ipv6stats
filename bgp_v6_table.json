@@ -1,6 +1,6 @@
 {
- "current": 268609,
- "current_at": "2026-12-06T05:45:06+00:00",
+ "current": 268386,
+ "current_at": "2026-12-07T06:45:05+00:00",
  "daily": [
   {
    "date": "2003-02-10",
@@ -34404,7 +34404,11 @@
   },
   {
    "date": "2026-12-06",
-   "prefixes": 268609
+   "prefixes": 268400
+  },
+  {
+   "date": "2026-12-07",
+   "prefixes": 268386
   }
  ],
  "url": "https://bgp.potaroo.net/v6/as2.0/index.html"

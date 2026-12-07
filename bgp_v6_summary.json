@@ -52,8 +52,8 @@
   },
   {
    "length": 29,
-   "prefixes": 5871,
-   "share": 2.19
+   "prefixes": 5863,
+   "share": 2.18
   },
   {
    "length": 30,
@@ -67,28 +67,28 @@
   },
   {
    "length": 32,
-   "prefixes": 27693,
-   "share": 10.31
+   "prefixes": 27699,
+   "share": 10.32
   },
   {
    "length": 33,
-   "prefixes": 5814,
+   "prefixes": 5803,
    "share": 2.16
   },
   {
    "length": 34,
-   "prefixes": 5448,
-   "share": 2.03
+   "prefixes": 5420,
+   "share": 2.02
   },
   {
    "length": 35,
-   "prefixes": 1898,
+   "prefixes": 1906,
    "share": 0.71
   },
   {
    "length": 36,
-   "prefixes": 9776,
-   "share": 3.64
+   "prefixes": 9791,
+   "share": 3.65
   },
   {
    "length": 37,
@@ -97,22 +97,22 @@
   },
   {
    "length": 38,
-   "prefixes": 2820,
+   "prefixes": 2819,
    "share": 1.05
   },
   {
    "length": 39,
-   "prefixes": 1870,
+   "prefixes": 1869,
    "share": 0.7
   },
   {
    "length": 40,
-   "prefixes": 24711,
-   "share": 9.2
+   "prefixes": 24722,
+   "share": 9.21
   },
   {
    "length": 41,
-   "prefixes": 1925,
+   "prefixes": 1936,
    "share": 0.72
   },
   {
@@ -122,33 +122,33 @@
   },
   {
    "length": 43,
-   "prefixes": 1525,
+   "prefixes": 1524,
    "share": 0.57
   },
   {
    "length": 44,
-   "prefixes": 26697,
-   "share": 9.94
+   "prefixes": 26708,
+   "share": 9.95
   },
   {
    "length": 45,
-   "prefixes": 4721,
+   "prefixes": 4716,
    "share": 1.76
   },
   {
    "length": 46,
-   "prefixes": 6322,
-   "share": 2.35
+   "prefixes": 6324,
+   "share": 2.36
   },
   {
    "length": 47,
-   "prefixes": 9930,
-   "share": 3.7
+   "prefixes": 9911,
+   "share": 3.69
   },
   {
    "length": 48,
-   "prefixes": 125658,
-   "share": 46.78
+   "prefixes": 125445,
+   "share": 46.74
   },
   {
    "length": 49,
@@ -181,16 +181,16 @@
    "share": 0.0
   }
  ],
- "report_date": "2026-12-06",
+ "report_date": "2026-12-07",
  "stats": {
-  "address_space_prefix": 14.6183,
-  "average_as_path_length": 4.8792,
-  "average_prefix_length": 43.0613,
-  "fib_entries": 268609,
-  "origin_only_ases": 31684,
-  "rib_entries": 1033100,
-  "transit_only_ases": 374,
-  "unique_ases": 38282
+  "address_space_prefix": 14.6191,
+  "average_as_path_length": 4.8781,
+  "average_prefix_length": 43.0579,
+  "fib_entries": 268386,
+  "origin_only_ases": 31676,
+  "rib_entries": 1032186,
+  "transit_only_ases": 376,
+  "unique_ases": 38272
  },
  "url": "https://bgp.potaroo.net/v6/as2.0/index.html"
 }

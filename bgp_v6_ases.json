@@ -1,6 +1,6 @@
 {
- "current": 38282,
- "current_at": "2026-12-06T05:45:06+00:00",
+ "current": 38272,
+ "current_at": "2026-12-07T06:45:05+00:00",
  "daily": [
   {
    "ases": 294,
@@ -34409,6 +34409,10 @@
   {
    "ases": 38282,
    "date": "2026-12-06"
+  },
+  {
+   "ases": 38272,
+   "date": "2026-12-07"
   }
  ],
  "url": "https://bgp.potaroo.net/v6/as2.0/index.html"

@@ -43,10 +43,10 @@
   {
    "aggregated": 3860,
    "asn": 16509,
-   "gain": 2354,
-   "gain_pct": 37.9,
+   "gain": 2385,
+   "gain_pct": 38.2,
    "name": "AMAZON-02 - Amazon.com, Inc.",
-   "now": 6214
+   "now": 6245
   },
   {
    "aggregated": 40,
@@ -65,10 +65,10 @@
    "now": 2395
   },
   {
-   "aggregated": 36,
+   "aggregated": 37,
    "asn": 32098,
-   "gain": 2150,
-   "gain_pct": 98.4,
+   "gain": 2149,
+   "gain_pct": 98.3,
    "name": "TRANSTELCO-INC - Transtelco Inc",
    "now": 2186
   },
@@ -105,12 +105,12 @@
    "now": 1645
   },
   {
-   "aggregated": 86,
+   "aggregated": 87,
    "asn": 12479,
-   "gain": 1255,
-   "gain_pct": 93.6,
+   "gain": 1253,
+   "gain_pct": 93.5,
    "name": "UNI2-AS Orange Espagne SA",
-   "now": 1341
+   "now": 1340
   },
   {
    "aggregated": 21,
@@ -145,12 +145,12 @@
    "now": 1272
   },
   {
-   "aggregated": 216,
+   "aggregated": 219,
    "asn": 25019,
    "gain": 1184,
-   "gain_pct": 84.6,
+   "gain_pct": 84.4,
    "name": "SAUDINETSTC-AS Saudi Telecom Company JSC",
-   "now": 1400
+   "now": 1403
   },
   {
    "aggregated": 87,
@@ -161,10 +161,10 @@
    "now": 1222
   },
   {
-   "aggregated": 13,
+   "aggregated": 4,
    "asn": 5416,
-   "gain": 1030,
-   "gain_pct": 98.8,
+   "gain": 1039,
+   "gain_pct": 99.6,
    "name": "BEYON B.S.C.",
    "now": 1043
   },
@@ -185,12 +185,12 @@
    "now": 1270
   },
   {
-   "aggregated": 422,
+   "aggregated": 430,
    "asn": 38266,
    "gain": 964,
-   "gain_pct": 69.6,
+   "gain_pct": 69.2,
    "name": "VIL-AS-AP - Vodafone Idea Ltd",
-   "now": 1386
+   "now": 1394
   },
   {
    "aggregated": 286,
@@ -217,12 +217,12 @@
    "now": 1469
   },
   {
-   "aggregated": 462,
+   "aggregated": 463,
    "asn": 30036,
-   "gain": 835,
+   "gain": 836,
    "gain_pct": 64.4,
    "name": "MEDIACOM-ENTERPRISE-BUSINESS - Mediacom Communications Corp",
-   "now": 1297
+   "now": 1299
   },
   {
    "aggregated": 151,
@@ -233,20 +233,20 @@
    "now": 913
   },
   {
-   "aggregated": 923,
+   "aggregated": 922,
    "asn": 6167,
    "gain": 762,
    "gain_pct": 45.2,
    "name": "CELLCO-PART - Verizon Business",
-   "now": 1685
+   "now": 1684
   }
  ],
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "table": {
-  "aggregated": 130520,
-  "gain": 137981,
-  "gain_pct": 51.4,
-  "now": 268501
+  "aggregated": 130713,
+  "gain": 137673,
+  "gain_pct": 51.3,
+  "now": 268386
  },
  "url": "https://www.cidr-report.org/v6/as2.0/"
 }
