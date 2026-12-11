@@ -1,12 +1,12 @@
 {
  "ases": [
   {
-   "aggregated": 697,
+   "aggregated": 699,
    "asn": 9808,
    "gain": 6537,
-   "gain_pct": 90.4,
+   "gain_pct": 90.3,
    "name": "CHINAMOBILE-CN - China Mobile Communications Group Co., Ltd.",
-   "now": 7234
+   "now": 7236
   },
   {
    "aggregated": 6,
@@ -25,36 +25,36 @@
    "now": 3707
   },
   {
-   "aggregated": 728,
+   "aggregated": 730,
    "asn": 11172,
-   "gain": 3004,
+   "gain": 3005,
    "gain_pct": 80.5,
    "name": "AS11172 - Alestra, S. de R.L. de C.V.",
-   "now": 3732
+   "now": 3735
   },
   {
-   "aggregated": 815,
+   "aggregated": 841,
    "asn": 45609,
-   "gain": 2756,
-   "gain_pct": 77.2,
+   "gain": 2729,
+   "gain_pct": 76.4,
    "name": "BHARTI-MOBILITY-AS-AP - Bharti Airtel Ltd. AS for GPRS Service",
-   "now": 3571
+   "now": 3570
   },
   {
-   "aggregated": 877,
+   "aggregated": 870,
    "asn": 4538,
-   "gain": 2682,
-   "gain_pct": 75.4,
+   "gain": 2703,
+   "gain_pct": 75.7,
    "name": "ERX-CERNET-BKB - China Education and Research Network Center",
-   "now": 3559
+   "now": 3573
   },
   {
-   "aggregated": 3844,
+   "aggregated": 3854,
    "asn": 16509,
-   "gain": 2443,
-   "gain_pct": 38.9,
+   "gain": 2437,
+   "gain_pct": 38.7,
    "name": "AMAZON-02 - Amazon.com, Inc.",
-   "now": 6287
+   "now": 6291
   },
   {
    "aggregated": 40,
@@ -81,12 +81,12 @@
    "now": 2135
   },
   {
-   "aggregated": 196,
+   "aggregated": 203,
    "asn": 32098,
-   "gain": 1998,
-   "gain_pct": 91.1,
+   "gain": 1993,
+   "gain_pct": 90.8,
    "name": "TRANSTELCO-INC - Transtelco Inc",
-   "now": 2194
+   "now": 2196
   },
   {
    "aggregated": 46,
@@ -97,17 +97,17 @@
    "now": 1603
   },
   {
-   "aggregated": 50,
+   "aggregated": 53,
    "asn": 22773,
-   "gain": 1413,
-   "gain_pct": 96.6,
+   "gain": 1412,
+   "gain_pct": 96.4,
    "name": "ASN-CXA-ALL-CCI-22773-RDC - Cox Communications Inc.",
-   "now": 1463
+   "now": 1465
   },
   {
-   "aggregated": 242,
+   "aggregated": 241,
    "asn": 28573,
-   "gain": 1399,
+   "gain": 1400,
    "gain_pct": 85.3,
    "name": "AS28573 - Claro NXT Telecomunicacoes Ltda",
    "now": 1641
@@ -161,20 +161,28 @@
    "now": 1222
   },
   {
-   "aggregated": 19,
+   "aggregated": 4,
    "asn": 5416,
-   "gain": 1024,
-   "gain_pct": 98.2,
+   "gain": 1039,
+   "gain_pct": 99.6,
    "name": "BEYON B.S.C.",
    "now": 1043
   },
   {
-   "aggregated": 303,
+   "aggregated": 287,
    "asn": 45271,
-   "gain": 967,
-   "gain_pct": 76.1,
+   "gain": 983,
+   "gain_pct": 77.4,
    "name": "VIL-AS-AP - Vodafone Idea Ltd",
    "now": 1270
+  },
+  {
+   "aggregated": 413,
+   "asn": 38266,
+   "gain": 981,
+   "gain_pct": 70.4,
+   "name": "VIL-AS-AP - Vodafone Idea Ltd",
+   "now": 1394
   },
   {
    "aggregated": 150,
@@ -183,14 +191,6 @@
    "gain_pct": 86.6,
    "name": "Clouvider Clouvider Limited",
    "now": 1117
-  },
-  {
-   "aggregated": 429,
-   "asn": 38266,
-   "gain": 965,
-   "gain_pct": 69.2,
-   "name": "VIL-AS-AP - Vodafone Idea Ltd",
-   "now": 1394
   },
   {
    "aggregated": 288,
@@ -203,26 +203,26 @@
   {
    "aggregated": 1560,
    "asn": 20115,
-   "gain": 864,
-   "gain_pct": 35.6,
+   "gain": 865,
+   "gain_pct": 35.7,
    "name": "CHARTER-20115 - Charter Communications LLC",
-   "now": 2424
+   "now": 2425
   },
   {
-   "aggregated": 612,
+   "aggregated": 614,
    "asn": 11664,
-   "gain": 858,
-   "gain_pct": 58.4,
+   "gain": 856,
+   "gain_pct": 58.2,
    "name": "AS11664 - Techtel LMDS Comunicaciones Interactivas S.A.",
    "now": 1470
   },
   {
-   "aggregated": 528,
+   "aggregated": 529,
    "asn": 12479,
    "gain": 813,
    "gain_pct": 60.6,
    "name": "UNI2-AS Orange Espagne SA",
-   "now": 1341
+   "now": 1342
   },
   {
    "aggregated": 153,
@@ -233,20 +233,20 @@
    "now": 915
   },
   {
-   "aggregated": 111,
-   "asn": 812,
+   "aggregated": 53,
+   "asn": 56047,
    "gain": 672,
-   "gain_pct": 85.8,
-   "name": "ROGERS-COMMUNICATIONS - Rogers Communications Canada Inc.",
-   "now": 783
+   "gain_pct": 92.7,
+   "name": "CMNET-Hunan-AP - China Mobile communications corporation",
+   "now": 725
   }
  ],
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "table": {
-  "aggregated": 130409,
-  "gain": 139466,
+  "aggregated": 130582,
+  "gain": 139501,
   "gain_pct": 51.7,
-  "now": 269875
+  "now": 270083
  },
  "url": "https://www.cidr-report.org/v6/as2.0/"
 }
