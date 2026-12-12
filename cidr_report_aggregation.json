@@ -1,9 +1,9 @@
 {
  "ases": [
   {
-   "aggregated": 699,
+   "aggregated": 701,
    "asn": 9808,
-   "gain": 6537,
+   "gain": 6535,
    "gain_pct": 90.3,
    "name": "CHINAMOBILE-CN - China Mobile Communications Group Co., Ltd.",
    "now": 7236
@@ -27,34 +27,34 @@
   {
    "aggregated": 730,
    "asn": 11172,
-   "gain": 3005,
+   "gain": 3006,
    "gain_pct": 80.5,
    "name": "AS11172 - Alestra, S. de R.L. de C.V.",
-   "now": 3735
+   "now": 3736
   },
   {
-   "aggregated": 841,
+   "aggregated": 862,
    "asn": 45609,
-   "gain": 2729,
-   "gain_pct": 76.4,
+   "gain": 2708,
+   "gain_pct": 75.9,
    "name": "BHARTI-MOBILITY-AS-AP - Bharti Airtel Ltd. AS for GPRS Service",
    "now": 3570
   },
   {
-   "aggregated": 870,
+   "aggregated": 864,
    "asn": 4538,
-   "gain": 2703,
+   "gain": 2698,
    "gain_pct": 75.7,
    "name": "ERX-CERNET-BKB - China Education and Research Network Center",
-   "now": 3573
+   "now": 3562
   },
   {
-   "aggregated": 3854,
+   "aggregated": 3863,
    "asn": 16509,
-   "gain": 2437,
-   "gain_pct": 38.7,
+   "gain": 2432,
+   "gain_pct": 38.6,
    "name": "AMAZON-02 - Amazon.com, Inc.",
-   "now": 6291
+   "now": 6295
   },
   {
    "aggregated": 40,
@@ -81,12 +81,12 @@
    "now": 2135
   },
   {
-   "aggregated": 203,
+   "aggregated": 217,
    "asn": 32098,
-   "gain": 1993,
-   "gain_pct": 90.8,
+   "gain": 1980,
+   "gain_pct": 90.1,
    "name": "TRANSTELCO-INC - Transtelco Inc",
-   "now": 2196
+   "now": 2197
   },
   {
    "aggregated": 46,
@@ -107,16 +107,16 @@
   {
    "aggregated": 241,
    "asn": 28573,
-   "gain": 1400,
+   "gain": 1401,
    "gain_pct": 85.3,
    "name": "AS28573 - Claro NXT Telecomunicacoes Ltda",
-   "now": 1641
+   "now": 1642
   },
   {
-   "aggregated": 406,
+   "aggregated": 415,
    "asn": 36992,
-   "gain": 1310,
-   "gain_pct": 76.3,
+   "gain": 1301,
+   "gain_pct": 75.8,
    "name": "ETISALAT MISR - ETISALAT MISR",
    "now": 1716
   },
@@ -145,12 +145,12 @@
    "now": 1272
   },
   {
-   "aggregated": 216,
+   "aggregated": 215,
    "asn": 25019,
    "gain": 1194,
    "gain_pct": 84.7,
    "name": "SAUDINETSTC-AS Saudi Telecom Company JSC",
-   "now": 1410
+   "now": 1409
   },
   {
    "aggregated": 92,
@@ -201,28 +201,28 @@
    "now": 1218
   },
   {
-   "aggregated": 1560,
+   "aggregated": 1563,
    "asn": 20115,
    "gain": 865,
-   "gain_pct": 35.7,
+   "gain_pct": 35.6,
    "name": "CHARTER-20115 - Charter Communications LLC",
-   "now": 2425
+   "now": 2428
   },
   {
-   "aggregated": 614,
+   "aggregated": 615,
    "asn": 11664,
-   "gain": 856,
+   "gain": 855,
    "gain_pct": 58.2,
    "name": "AS11664 - Techtel LMDS Comunicaciones Interactivas S.A.",
    "now": 1470
   },
   {
-   "aggregated": 529,
+   "aggregated": 530,
    "asn": 12479,
    "gain": 813,
-   "gain_pct": 60.6,
+   "gain_pct": 60.5,
    "name": "UNI2-AS Orange Espagne SA",
-   "now": 1342
+   "now": 1343
   },
   {
    "aggregated": 153,
@@ -241,12 +241,12 @@
    "now": 725
   }
  ],
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "table": {
-  "aggregated": 130582,
-  "gain": 139501,
-  "gain_pct": 51.7,
-  "now": 270083
+  "aggregated": 130651,
+  "gain": 139486,
+  "gain_pct": 51.6,
+  "now": 270137
  },
  "url": "https://www.cidr-report.org/v6/as2.0/"
 }
