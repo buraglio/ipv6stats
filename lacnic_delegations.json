@@ -1,27 +1,27 @@
 {
  "by_country": {
-  "AR": 5325.1,
+  "AR": 5329.1,
   "AW": 2.0,
   "BO": 37.0,
   "BQ": 5,
-  "BR": 8483.55,
+  "BR": 8493.68,
   "BZ": 21,
-  "CL": 294.0,
-  "CO": 430.84,
+  "CL": 294.07,
+  "CO": 437.84,
   "CR": 99.06,
   "CU": 6,
   "CW": 14.0,
-  "DO": 205.01,
-  "EC": 257.01,
+  "DO": 209.01,
+  "EC": 260.01,
   "GF": 6,
   "GT": 72.0,
   "GY": 7.0,
-  "HN": 102.0,
+  "HN": 103.0,
   "HT": 5.0,
-  "MX": 772.08,
+  "MX": 781.08,
   "NI": 20.0,
   "PA": 64.07,
-  "PE": 220.0,
+  "PE": 222.0,
   "PY": 95.0,
   "SR": 4.0,
   "SV": 44.0,
@@ -29,10 +29,10 @@
   "TT": 32.0,
   "US": 10,
   "UY": 41.06,
-  "VE": 514.0
+  "VE": 515.0
  },
  "countries": 30,
- "file_date": "2026-11-13",
+ "file_date": "2026-12-12",
  "history": [
   {
    "blocks_32": 5.0,
@@ -63,126 +63,126 @@
    "year": 2009
   },
   {
-   "blocks_32": 392.0,
+   "blocks_32": 391.0,
    "year": 2010
   },
   {
-   "blocks_32": 1286.01,
+   "blocks_32": 1285.01,
    "year": 2011
   },
   {
-   "blocks_32": 5832.07,
+   "blocks_32": 5831.07,
    "year": 2012
   },
   {
-   "blocks_32": 6340.34,
+   "blocks_32": 6337.34,
    "year": 2013
   },
   {
-   "blocks_32": 7245.54,
+   "blocks_32": 7240.54,
    "year": 2014
   },
   {
-   "blocks_32": 8052.69,
+   "blocks_32": 8046.69,
    "year": 2015
   },
   {
-   "blocks_32": 8967.89,
+   "blocks_32": 8961.89,
    "year": 2016
   },
   {
-   "blocks_32": 10161.91,
+   "blocks_32": 10154.91,
    "year": 2017
   },
   {
-   "blocks_32": 11331.94,
+   "blocks_32": 11323.94,
    "year": 2018
   },
   {
-   "blocks_32": 12666.17,
+   "blocks_32": 12657.17,
    "year": 2019
   },
   {
-   "blocks_32": 14148.27,
+   "blocks_32": 14137.27,
    "year": 2020
   },
   {
-   "blocks_32": 14683.3,
+   "blocks_32": 14671.3,
    "year": 2021
   },
   {
-   "blocks_32": 15129.44,
+   "blocks_32": 15116.44,
    "year": 2022
   },
   {
-   "blocks_32": 15542.67,
+   "blocks_32": 15525.67,
    "year": 2023
   },
   {
-   "blocks_32": 16076.7,
+   "blocks_32": 16057.7,
    "year": 2024
   },
   {
-   "blocks_32": 16626.78,
+   "blocks_32": 16605.78,
    "year": 2025
   },
   {
-   "blocks_32": 17193.79,
+   "blocks_32": 17234.98,
    "year": 2026
   }
  ],
  "top_countries": [
   {
-   "blocks_32": 8483.55,
+   "blocks_32": 8493.68,
    "code": "BR",
-   "share": 49.34
+   "share": 49.28
   },
   {
-   "blocks_32": 5325.1,
+   "blocks_32": 5329.1,
    "code": "AR",
-   "share": 30.97
+   "share": 30.92
   },
   {
-   "blocks_32": 772.08,
+   "blocks_32": 781.08,
    "code": "MX",
-   "share": 4.49
+   "share": 4.53
   },
   {
-   "blocks_32": 514.0,
+   "blocks_32": 515.0,
    "code": "VE",
    "share": 2.99
   },
   {
-   "blocks_32": 430.84,
+   "blocks_32": 437.84,
    "code": "CO",
-   "share": 2.51
+   "share": 2.54
   },
   {
-   "blocks_32": 294.0,
+   "blocks_32": 294.07,
    "code": "CL",
    "share": 1.71
   },
   {
-   "blocks_32": 257.01,
+   "blocks_32": 260.01,
    "code": "EC",
-   "share": 1.49
+   "share": 1.51
   },
   {
-   "blocks_32": 220.0,
+   "blocks_32": 222.0,
    "code": "PE",
-   "share": 1.28
+   "share": 1.29
   },
   {
-   "blocks_32": 205.01,
+   "blocks_32": 209.01,
    "code": "DO",
-   "share": 1.19
+   "share": 1.21
   },
   {
-   "blocks_32": 102.0,
+   "blocks_32": 103.0,
    "code": "HN",
-   "share": 0.59
+   "share": 0.6
   }
  ],
- "total_blocks_32": 17193.79,
+ "total_blocks_32": 17234.98,
  "url": "https://ftp.lacnic.net/pub/stats/lacnic/delegated-lacnic-latest"
 }

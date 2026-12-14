@@ -1,132 +1,132 @@
 {
  "domains": {
-  "a": 243756104,
-  "a_glue": 3903625,
-  "aaaa": 53507184,
-  "aaaa_glue": 278818,
-  "domains": 317331016
+  "a": 246372079,
+  "a_glue": 3912020,
+  "aaaa": 55254966,
+  "aaaa_glue": 279368,
+  "domains": 319328804
  },
- "root_zone_processed": "2026-11-13",
- "tlds": 1436,
- "tlds_ipv6_glue": 1418,
- "tlds_ipv6_ns": 1420,
+ "root_zone_processed": "2026-12-13",
+ "tlds": 1435,
+ "tlds_ipv6_glue": 1419,
+ "tlds_ipv6_ns": 1421,
  "top_tlds": [
   {
-   "aaaa": 31671654,
-   "domains": 169024659,
-   "downloaded": "2026-11-13",
+   "aaaa": 32735651,
+   "domains": 170319122,
+   "downloaded": "2026-12-13",
    "tld": "com"
   },
   {
-   "aaaa": 416742,
+   "aaaa": 427583,
    "domains": 18904556,
    "downloaded": "2020-06-24",
    "tld": "cn"
   },
   {
-   "aaaa": 2335500,
+   "aaaa": 2370392,
    "domains": 13155766,
    "downloaded": "2010-01-20",
    "tld": "de"
   },
   {
-   "aaaa": 1973674,
-   "domains": 12463616,
-   "downloaded": "2026-11-13",
+   "aaaa": 2000113,
+   "domains": 12489289,
+   "downloaded": "2026-12-13",
    "tld": "net"
   },
   {
-   "aaaa": 2204714,
-   "domains": 12245547,
-   "downloaded": "2026-11-13",
+   "aaaa": 2264717,
+   "domains": 12293120,
+   "downloaded": "2026-12-13",
    "tld": "org"
   },
   {
-   "aaaa": 719796,
-   "domains": 11244999,
-   "downloaded": "2026-11-13",
+   "aaaa": 727730,
+   "domains": 11659806,
+   "downloaded": "2026-12-13",
    "tld": "xyz"
   },
   {
-   "aaaa": 689567,
-   "domains": 6317261,
-   "downloaded": "2026-11-13",
+   "aaaa": 662499,
+   "domains": 6328793,
+   "downloaded": "2026-12-13",
    "tld": "top"
   },
   {
-   "aaaa": 317239,
+   "aaaa": 324459,
    "domains": 5231672,
    "downloaded": "2017-06-18",
    "tld": "ru"
   },
   {
-   "aaaa": 1209286,
-   "domains": 4964608,
-   "downloaded": "2026-11-13",
+   "aaaa": 1190358,
+   "domains": 4636367,
+   "downloaded": "2026-12-13",
    "tld": "info"
   },
   {
-   "aaaa": 948310,
-   "domains": 4173236,
-   "downloaded": "2026-11-13",
+   "aaaa": 982109,
+   "domains": 3976501,
+   "downloaded": "2026-12-13",
    "tld": "shop"
   },
   {
-   "aaaa": 982690,
-   "domains": 3673521,
-   "downloaded": "2026-11-13",
+   "aaaa": 1011071,
+   "domains": 3764605,
+   "downloaded": "2026-12-13",
    "tld": "online"
   },
   {
-   "aaaa": 74,
-   "domains": 3276320,
-   "downloaded": "2020-03-18",
-   "tld": "xn--fiqz9s"
-  },
-  {
-   "aaaa": 4221,
+   "aaaa": 4222,
    "domains": 3276320,
    "downloaded": "2020-03-18",
    "tld": "xn--fiqs8s"
   },
   {
-   "aaaa": 55634,
+   "aaaa": 73,
+   "domains": 3276320,
+   "downloaded": "2020-03-18",
+   "tld": "xn--fiqz9s"
+  },
+  {
+   "aaaa": 56484,
    "domains": 2590213,
    "downloaded": "2017-10-03",
    "tld": "us"
   },
   {
-   "aaaa": 702007,
-   "domains": 2077445,
-   "downloaded": "2026-11-13",
+   "aaaa": 719654,
+   "domains": 2099685,
+   "downloaded": "2026-12-13",
    "tld": "store"
   },
   {
-   "aaaa": 640608,
-   "domains": 1979572,
-   "downloaded": "2026-11-13",
-   "tld": "site"
-  },
-  {
-   "aaaa": 261260,
-   "domains": 1950475,
-   "downloaded": "2026-11-13",
-   "tld": "vip"
-  },
-  {
-   "aaaa": 522356,
-   "domains": 1855387,
-   "downloaded": "2026-11-13",
+   "aaaa": 603536,
+   "domains": 1986926,
+   "downloaded": "2026-12-13",
    "tld": "app"
   },
   {
-   "aaaa": 65838,
+   "aaaa": 660413,
+   "domains": 1981403,
+   "downloaded": "2026-12-13",
+   "tld": "site"
+  },
+  {
+   "aaaa": 267927,
+   "domains": 1943852,
+   "downloaded": "2026-12-13",
+   "tld": "vip"
+  },
+  {
+   "aaaa": 67608,
    "domains": 1420247,
    "downloaded": "2010-07-14",
    "tld": "ca"
   },
   {
-   "aaaa": 23292,
+   "aaaa": 24491,
    "domains": 1375153,
    "downloaded": "2023-08-15",
    "tld": "ir"

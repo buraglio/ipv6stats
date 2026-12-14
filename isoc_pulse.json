@@ -2,8 +2,8 @@
  "url": "https://pulse.internetsociety.org/",
  "users_ipv6": {
   "latest": {
-   "date": "2026-11-01",
-   "value": 44.55
+   "date": "2026-12-01",
+   "value": 44.59
   },
   "series": [
    {
@@ -19817,6 +19817,10 @@
    {
     "date": "2026-11-01",
     "value": 44.55
+   },
+   {
+    "date": "2026-12-01",
+    "value": 44.59
    }
   ]
  },

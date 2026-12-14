@@ -138,7 +138,7 @@
     },
     {
      "domain": "austrade.gov.au",
-     "status": "ipv4_only"
+     "status": "ipv6"
     },
     {
      "domain": "defence.gov.au",
@@ -146,7 +146,7 @@
     }
    ],
    "name": "Australia",
-   "with_ipv6": 4
+   "with_ipv6": 5
   }
  ],
  "total": 30,

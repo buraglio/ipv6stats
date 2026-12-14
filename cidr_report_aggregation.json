@@ -19,10 +19,10 @@
   {
    "aggregated": 1,
    "asn": 18403,
-   "gain": 3706,
+   "gain": 3692,
    "gain_pct": 100.0,
    "name": "FPT-VN - FPT Telecom Company",
-   "now": 3707
+   "now": 3693
   },
   {
    "aggregated": 730,
@@ -33,28 +33,28 @@
    "now": 3736
   },
   {
-   "aggregated": 862,
-   "asn": 45609,
-   "gain": 2708,
-   "gain_pct": 75.9,
-   "name": "BHARTI-MOBILITY-AS-AP - Bharti Airtel Ltd. AS for GPRS Service",
-   "now": 3570
-  },
-  {
-   "aggregated": 864,
+   "aggregated": 866,
    "asn": 4538,
-   "gain": 2698,
+   "gain": 2705,
    "gain_pct": 75.7,
    "name": "ERX-CERNET-BKB - China Education and Research Network Center",
-   "now": 3562
+   "now": 3571
   },
   {
-   "aggregated": 3863,
+   "aggregated": 862,
+   "asn": 45609,
+   "gain": 2704,
+   "gain_pct": 75.8,
+   "name": "BHARTI-MOBILITY-AS-AP - Bharti Airtel Ltd. AS for GPRS Service",
+   "now": 3566
+  },
+  {
+   "aggregated": 3855,
    "asn": 16509,
-   "gain": 2432,
-   "gain_pct": 38.6,
+   "gain": 2434,
+   "gain_pct": 38.7,
    "name": "AMAZON-02 - Amazon.com, Inc.",
-   "now": 6295
+   "now": 6289
   },
   {
    "aggregated": 40,
@@ -81,10 +81,10 @@
    "now": 2135
   },
   {
-   "aggregated": 217,
+   "aggregated": 230,
    "asn": 32098,
-   "gain": 1980,
-   "gain_pct": 90.1,
+   "gain": 1967,
+   "gain_pct": 89.5,
    "name": "TRANSTELCO-INC - Transtelco Inc",
    "now": 2197
   },
@@ -101,16 +101,16 @@
    "asn": 22773,
    "gain": 1412,
    "gain_pct": 96.4,
-   "name": "ASN-CXA-ALL-CCI-22773-RDC - Cox Communications Inc.",
+   "name": "ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC",
    "now": 1465
   },
   {
    "aggregated": 241,
    "asn": 28573,
-   "gain": 1401,
+   "gain": 1397,
    "gain_pct": 85.3,
    "name": "AS28573 - Claro NXT Telecomunicacoes Ltda",
-   "now": 1642
+   "now": 1638
   },
   {
    "aggregated": 415,
@@ -145,9 +145,9 @@
    "now": 1272
   },
   {
-   "aggregated": 215,
+   "aggregated": 216,
    "asn": 25019,
-   "gain": 1194,
+   "gain": 1193,
    "gain_pct": 84.7,
    "name": "SAUDINETSTC-AS Saudi Telecom Company JSC",
    "now": 1409
@@ -161,28 +161,28 @@
    "now": 1222
   },
   {
-   "aggregated": 4,
+   "aggregated": 3,
    "asn": 5416,
-   "gain": 1039,
-   "gain_pct": 99.6,
+   "gain": 1040,
+   "gain_pct": 99.7,
    "name": "BEYON B.S.C.",
    "now": 1043
   },
   {
-   "aggregated": 287,
-   "asn": 45271,
-   "gain": 983,
-   "gain_pct": 77.4,
+   "aggregated": 417,
+   "asn": 38266,
+   "gain": 978,
+   "gain_pct": 70.1,
    "name": "VIL-AS-AP - Vodafone Idea Ltd",
-   "now": 1270
+   "now": 1395
   },
   {
-   "aggregated": 413,
-   "asn": 38266,
-   "gain": 981,
-   "gain_pct": 70.4,
+   "aggregated": 294,
+   "asn": 45271,
+   "gain": 976,
+   "gain_pct": 76.9,
    "name": "VIL-AS-AP - Vodafone Idea Ltd",
-   "now": 1394
+   "now": 1270
   },
   {
    "aggregated": 150,
@@ -193,20 +193,20 @@
    "now": 1117
   },
   {
-   "aggregated": 288,
+   "aggregated": 286,
    "asn": 9829,
-   "gain": 930,
-   "gain_pct": 76.4,
+   "gain": 932,
+   "gain_pct": 76.5,
    "name": "BSNL-NIB - National Internet Backbone",
    "now": 1218
   },
   {
-   "aggregated": 1563,
+   "aggregated": 1562,
    "asn": 20115,
-   "gain": 865,
-   "gain_pct": 35.6,
+   "gain": 867,
+   "gain_pct": 35.7,
    "name": "CHARTER-20115 - Charter Communications LLC",
-   "now": 2428
+   "now": 2429
   },
   {
    "aggregated": 615,
@@ -217,12 +217,12 @@
    "now": 1470
   },
   {
-   "aggregated": 530,
+   "aggregated": 529,
    "asn": 12479,
-   "gain": 813,
-   "gain_pct": 60.5,
+   "gain": 815,
+   "gain_pct": 60.6,
    "name": "UNI2-AS Orange Espagne SA",
-   "now": 1343
+   "now": 1344
   },
   {
    "aggregated": 153,
@@ -241,12 +241,12 @@
    "now": 725
   }
  ],
- "date": "2026-12-12",
+ "date": "2026-12-14",
  "table": {
-  "aggregated": 130651,
-  "gain": 139486,
-  "gain_pct": 51.6,
-  "now": 270137
+  "aggregated": 130849,
+  "gain": 139151,
+  "gain_pct": 51.5,
+  "now": 270000
  },
  "url": "https://www.cidr-report.org/v6/as2.0/"
 }

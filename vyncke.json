@@ -15,18 +15,18 @@
    "weighted_pct": 90.83
   },
   {
+   "code": "GG",
+   "green_pct": 96.0,
+   "name": "Guernsey",
+   "sites": 50,
+   "weighted_pct": 90.36
+  },
+  {
    "code": "FI",
    "green_pct": 96.0,
    "name": "Finland",
    "sites": 50,
    "weighted_pct": 90.85
-  },
-  {
-   "code": "GG",
-   "green_pct": 96.0,
-   "name": "Guernsey",
-   "sites": 50,
-   "weighted_pct": 90.18
   },
   {
    "code": "AU",
@@ -36,25 +36,18 @@
    "weighted_pct": 90.24
   },
   {
-   "code": "JP",
-   "green_pct": 94.0,
-   "name": "Japan",
-   "sites": 50,
-   "weighted_pct": 64.82
-  },
-  {
-   "code": "NL",
-   "green_pct": 94.0,
-   "name": "Netherlands",
-   "sites": 50,
-   "weighted_pct": 89.8
-  },
-  {
    "code": "LT",
    "green_pct": 94.0,
    "name": "Lithuania",
    "sites": 50,
    "weighted_pct": 90.61
+  },
+  {
+   "code": "JP",
+   "green_pct": 94.0,
+   "name": "Japan",
+   "sites": 50,
+   "weighted_pct": 64.94
   },
   {
    "code": "NO",
@@ -64,25 +57,18 @@
    "weighted_pct": 90.63
   },
   {
+   "code": "NL",
+   "green_pct": 94.0,
+   "name": "Netherlands",
+   "sites": 50,
+   "weighted_pct": 89.8
+  },
+  {
    "code": "CZ",
    "green_pct": 92.0,
    "name": "Czech Republic",
    "sites": 50,
    "weighted_pct": 79.43
-  },
-  {
-   "code": "US",
-   "green_pct": 92.0,
-   "name": "United States of America",
-   "sites": 50,
-   "weighted_pct": 84.85
-  },
-  {
-   "code": "NZ",
-   "green_pct": 92.0,
-   "name": "New Zealand",
-   "sites": 50,
-   "weighted_pct": 86.25
   },
   {
    "code": "IE",
@@ -92,11 +78,32 @@
    "weighted_pct": 86.45
   },
   {
+   "code": "US",
+   "green_pct": 92.0,
+   "name": "United States of America",
+   "sites": 50,
+   "weighted_pct": 84.85
+  },
+  {
    "code": "AI",
    "green_pct": 92.0,
    "name": "Anguilla",
    "sites": 50,
    "weighted_pct": 56.1
+  },
+  {
+   "code": "NZ",
+   "green_pct": 92.0,
+   "name": "New Zealand",
+   "sites": 50,
+   "weighted_pct": 86.25
+  },
+  {
+   "code": "SE",
+   "green_pct": 90.0,
+   "name": "Sweden",
+   "sites": 50,
+   "weighted_pct": 85.96
   },
   {
    "code": "LU",
@@ -113,18 +120,11 @@
    "weighted_pct": 85.65
   },
   {
-   "code": "SE",
-   "green_pct": 90.0,
-   "name": "Sweden",
-   "sites": 50,
-   "weighted_pct": 85.96
-  },
-  {
-   "code": "SG",
+   "code": "LK",
    "green_pct": 88.0,
-   "name": "Singapore",
+   "name": "Sri Lanka",
    "sites": 50,
-   "weighted_pct": 87.66
+   "weighted_pct": 86.86
   },
   {
    "code": "GB",
@@ -134,11 +134,11 @@
    "weighted_pct": 87.5
   },
   {
-   "code": "RO",
+   "code": "DO",
    "green_pct": 88.0,
-   "name": "Romania",
+   "name": "Dominican Republic",
    "sites": 50,
-   "weighted_pct": 62.23
+   "weighted_pct": 80.98
   },
   {
    "code": "CH",
@@ -148,18 +148,11 @@
    "weighted_pct": 88.26
   },
   {
-   "code": "DO",
+   "code": "SG",
    "green_pct": 88.0,
-   "name": "Dominican Republic",
+   "name": "Singapore",
    "sites": 50,
-   "weighted_pct": 80.79
-  },
-  {
-   "code": "LK",
-   "green_pct": 88.0,
-   "name": "Sri Lanka",
-   "sites": 50,
-   "weighted_pct": 86.86
+   "weighted_pct": 87.66
   },
   {
    "code": "ES",
@@ -167,6 +160,13 @@
    "name": "Spain",
    "sites": 50,
    "weighted_pct": 87.77
+  },
+  {
+   "code": "RO",
+   "green_pct": 88.0,
+   "name": "Romania",
+   "sites": 50,
+   "weighted_pct": 62.23
   },
   {
    "code": "EE",
@@ -183,18 +183,11 @@
    "weighted_pct": 83.58
   },
   {
-   "code": "ZA",
+   "code": "FR",
    "green_pct": 84.0,
-   "name": "South Africa",
+   "name": "France",
    "sites": 50,
-   "weighted_pct": 67.16
-  },
-  {
-   "code": "GR",
-   "green_pct": 84.0,
-   "name": "Greece",
-   "sites": 50,
-   "weighted_pct": 85.43
+   "weighted_pct": 80.84
   },
   {
    "code": "CL",
@@ -204,46 +197,25 @@
    "weighted_pct": 83.7
   },
   {
-   "code": "FR",
+   "code": "ZA",
    "green_pct": 84.0,
-   "name": "France",
+   "name": "South Africa",
    "sites": 50,
-   "weighted_pct": 80.68
-  },
-  {
-   "code": "SH",
-   "green_pct": 84.0,
-   "name": "Saint Helena",
-   "sites": 50,
-   "weighted_pct": 80.83
+   "weighted_pct": 66.99
   },
   {
    "code": "MU",
-   "green_pct": 82.0,
+   "green_pct": 84.0,
    "name": "Mauritius",
    "sites": 50,
-   "weighted_pct": 71.64
+   "weighted_pct": 72.01
   },
   {
-   "code": "GT",
-   "green_pct": 80.0,
-   "name": "Guatemala",
+   "code": "SH",
+   "green_pct": 82.0,
+   "name": "Saint Helena",
    "sites": 50,
-   "weighted_pct": 82.69
-  },
-  {
-   "code": "MS",
-   "green_pct": 80.0,
-   "name": "Montserrat",
-   "sites": 50,
-   "weighted_pct": 81.06
-  },
-  {
-   "code": "CO",
-   "green_pct": 80.0,
-   "name": "Colombia",
-   "sites": 50,
-   "weighted_pct": 81.6
+   "weighted_pct": 80.57
   },
   {
    "code": "BR",
@@ -260,25 +232,46 @@
    "weighted_pct": 83.4
   },
   {
-   "code": "BA",
-   "green_pct": 78.0,
-   "name": "Bosnia and Herzegovina",
+   "code": "PL",
+   "green_pct": 80.0,
+   "name": "Poland",
    "sites": 50,
-   "weighted_pct": 82.4
+   "weighted_pct": 71.72
   },
   {
-   "code": "CA",
-   "green_pct": 78.0,
-   "name": "Canada",
+   "code": "CO",
+   "green_pct": 80.0,
+   "name": "Colombia",
    "sites": 50,
-   "weighted_pct": 86.43
+   "weighted_pct": 81.6
+  },
+  {
+   "code": "GT",
+   "green_pct": 80.0,
+   "name": "Guatemala",
+   "sites": 50,
+   "weighted_pct": 82.69
+  },
+  {
+   "code": "SK",
+   "green_pct": 78.0,
+   "name": "Slovakia",
+   "sites": 50,
+   "weighted_pct": 78.87
   },
   {
    "code": "SI",
    "green_pct": 78.0,
    "name": "Slovenia",
    "sites": 50,
-   "weighted_pct": 80.8
+   "weighted_pct": 80.56
+  },
+  {
+   "code": "GR",
+   "green_pct": 78.0,
+   "name": "Greece",
+   "sites": 50,
+   "weighted_pct": 82.94
   },
   {
    "code": "HK",
@@ -288,39 +281,46 @@
    "weighted_pct": 66.21
   },
   {
-   "code": "NG",
-   "green_pct": 76.0,
-   "name": "Nigeria",
+   "code": "IN",
+   "green_pct": 78.0,
+   "name": "India",
    "sites": 50,
-   "weighted_pct": 81.4
+   "weighted_pct": 82.89
   },
   {
-   "code": "LV",
-   "green_pct": 76.0,
-   "name": "Latvia",
+   "code": "MS",
+   "green_pct": 78.0,
+   "name": "Montserrat",
    "sites": 50,
-   "weighted_pct": 50.6
+   "weighted_pct": 80.46
   },
   {
-   "code": "MX",
-   "green_pct": 76.0,
-   "name": "Mexico",
+   "code": "CA",
+   "green_pct": 78.0,
+   "name": "Canada",
    "sites": 50,
-   "weighted_pct": 55.81
+   "weighted_pct": 86.43
+  },
+  {
+   "code": "BA",
+   "green_pct": 78.0,
+   "name": "Bosnia and Herzegovina",
+   "sites": 50,
+   "weighted_pct": 82.4
   },
   {
    "code": "BZ",
-   "green_pct": 76.0,
+   "green_pct": 78.0,
    "name": "Belize",
    "sites": 50,
-   "weighted_pct": 70.3
+   "weighted_pct": 73.87
   },
   {
-   "code": "BG",
-   "green_pct": 76.0,
-   "name": "Bulgaria",
+   "code": "AM",
+   "green_pct": 78.0,
+   "name": "Armenia",
    "sites": 50,
-   "weighted_pct": 74.95
+   "weighted_pct": 75.18
   },
   {
    "code": "TW",
@@ -330,25 +330,32 @@
    "weighted_pct": 81.0
   },
   {
+   "code": "LV",
+   "green_pct": 76.0,
+   "name": "Latvia",
+   "sites": 50,
+   "weighted_pct": 50.6
+  },
+  {
    "code": "AG",
    "green_pct": 76.0,
    "name": "Antigua and Barbuda",
    "sites": 50,
-   "weighted_pct": 80.75
+   "weighted_pct": 80.6
   },
   {
-   "code": "SK",
+   "code": "MX",
    "green_pct": 76.0,
-   "name": "Slovakia",
+   "name": "Mexico",
    "sites": 50,
-   "weighted_pct": 78.08
+   "weighted_pct": 55.81
   },
   {
-   "code": "PL",
-   "green_pct": 74.0,
-   "name": "Poland",
+   "code": "NG",
+   "green_pct": 76.0,
+   "name": "Nigeria",
    "sites": 50,
-   "weighted_pct": 67.18
+   "weighted_pct": 81.4
   },
   {
    "code": "SV",
@@ -358,13 +365,6 @@
    "weighted_pct": 72.61
   },
   {
-   "code": "HR",
-   "green_pct": 74.0,
-   "name": "Croatia",
-   "sites": 50,
-   "weighted_pct": 77.76
-  },
-  {
    "code": "IT",
    "green_pct": 74.0,
    "name": "Italy",
@@ -372,25 +372,32 @@
    "weighted_pct": 73.84
   },
   {
-   "code": "IN",
+   "code": "HR",
    "green_pct": 74.0,
-   "name": "India",
+   "name": "Croatia",
    "sites": 50,
-   "weighted_pct": 80.9
-  },
-  {
-   "code": "LY",
-   "green_pct": 72.0,
-   "name": "Libya",
-   "sites": 50,
-   "weighted_pct": 78.68
+   "weighted_pct": 77.37
   },
   {
    "code": "MY",
    "green_pct": 72.0,
    "name": "Malaysia",
    "sites": 50,
-   "weighted_pct": 78.63
+   "weighted_pct": 78.86
+  },
+  {
+   "code": "LY",
+   "green_pct": 72.0,
+   "name": "Libya",
+   "sites": 50,
+   "weighted_pct": 78.51
+  },
+  {
+   "code": "VC",
+   "green_pct": 72.0,
+   "name": "Saint Vincent and the Grenadines",
+   "sites": 50,
+   "weighted_pct": 35.54
   },
   {
    "code": "CY",
@@ -404,42 +411,21 @@
    "green_pct": 72.0,
    "name": "Thailand",
    "sites": 50,
-   "weighted_pct": 79.84
+   "weighted_pct": 78.8
   },
   {
-   "code": "AM",
-   "green_pct": 72.0,
-   "name": "Armenia",
-   "sites": 50,
-   "weighted_pct": 73.09
-  },
-  {
-   "code": "BH",
+   "code": "PY",
    "green_pct": 70.0,
-   "name": "Bahrain",
+   "name": "Paraguay",
    "sites": 50,
-   "weighted_pct": 56.4
+   "weighted_pct": 49.12
   },
   {
-   "code": "BY",
+   "code": "ME",
    "green_pct": 70.0,
-   "name": "Belarus",
+   "name": "Montenegro",
    "sites": 50,
-   "weighted_pct": 77.79
-  },
-  {
-   "code": "AL",
-   "green_pct": 70.0,
-   "name": "Albania",
-   "sites": 50,
-   "weighted_pct": 47.46
-  },
-  {
-   "code": "PH",
-   "green_pct": 70.0,
-   "name": "Philippines",
-   "sites": 50,
-   "weighted_pct": 76.13
+   "weighted_pct": 67.01
   },
   {
    "code": "PK",
@@ -449,11 +435,11 @@
    "weighted_pct": 80.05
   },
   {
-   "code": "ME",
+   "code": "PH",
    "green_pct": 70.0,
-   "name": "Montenegro",
+   "name": "Philippines",
    "sites": 50,
-   "weighted_pct": 67.25
+   "weighted_pct": 76.13
   },
   {
    "code": "PT",
@@ -463,46 +449,32 @@
    "weighted_pct": 38.45
   },
   {
-   "code": "SO",
+   "code": "BH",
    "green_pct": 70.0,
-   "name": "Somalia",
+   "name": "Bahrain",
    "sites": 50,
-   "weighted_pct": 76.39
-  },
-  {
-   "code": "PY",
-   "green_pct": 68.0,
-   "name": "Paraguay",
-   "sites": 50,
-   "weighted_pct": 44.19
+   "weighted_pct": 56.4
   },
   {
    "code": "IQ",
-   "green_pct": 68.0,
+   "green_pct": 70.0,
    "name": "Iraq",
    "sites": 50,
-   "weighted_pct": 71.36
+   "weighted_pct": 73.24
   },
   {
-   "code": "PA",
-   "green_pct": 68.0,
-   "name": "Panama",
+   "code": "AL",
+   "green_pct": 70.0,
+   "name": "Albania",
    "sites": 50,
-   "weighted_pct": 70.79
+   "weighted_pct": 47.46
   },
   {
-   "code": "JO",
-   "green_pct": 68.0,
-   "name": "Jordan",
+   "code": "BY",
+   "green_pct": 70.0,
+   "name": "Belarus",
    "sites": 50,
-   "weighted_pct": 65.27
-  },
-  {
-   "code": "CR",
-   "green_pct": 68.0,
-   "name": "Costa Rica",
-   "sites": 50,
-   "weighted_pct": 63.31
+   "weighted_pct": 77.79
   },
   {
    "code": "VN",
@@ -512,18 +484,11 @@
    "weighted_pct": 72.27
   },
   {
-   "code": "WS",
+   "code": "CR",
    "green_pct": 68.0,
-   "name": "Samoa",
+   "name": "Costa Rica",
    "sites": 50,
-   "weighted_pct": 46.3
-  },
-  {
-   "code": "VC",
-   "green_pct": 68.0,
-   "name": "Saint Vincent and the Grenadines",
-   "sites": 50,
-   "weighted_pct": 33.85
+   "weighted_pct": 63.47
   },
   {
    "code": "AZ",
@@ -533,11 +498,39 @@
    "weighted_pct": 78.78
   },
   {
+   "code": "JO",
+   "green_pct": 68.0,
+   "name": "Jordan",
+   "sites": 50,
+   "weighted_pct": 65.27
+  },
+  {
+   "code": "SO",
+   "green_pct": 68.0,
+   "name": "Somalia",
+   "sites": 50,
+   "weighted_pct": 63.66
+  },
+  {
+   "code": "PA",
+   "green_pct": 68.0,
+   "name": "Panama",
+   "sites": 50,
+   "weighted_pct": 70.79
+  },
+  {
    "code": "HN",
    "green_pct": 66.0,
    "name": "Honduras",
    "sites": 50,
    "weighted_pct": 69.96
+  },
+  {
+   "code": "ID",
+   "green_pct": 66.0,
+   "name": "Indonesia",
+   "sites": 50,
+   "weighted_pct": 76.09
   },
   {
    "code": "HU",
@@ -547,18 +540,39 @@
    "weighted_pct": 76.3
   },
   {
-   "code": "ID",
+   "code": "TZ",
    "green_pct": 66.0,
-   "name": "Indonesia",
+   "name": "Tanzania",
    "sites": 50,
-   "weighted_pct": 76.03
+   "weighted_pct": 45.59
+  },
+  {
+   "code": "LI",
+   "green_pct": 66.0,
+   "name": "Liechtenstein",
+   "sites": 50,
+   "weighted_pct": 71.29
+  },
+  {
+   "code": "RS",
+   "green_pct": 66.0,
+   "name": "Serbia",
+   "sites": 50,
+   "weighted_pct": 62.84
+  },
+  {
+   "code": "WS",
+   "green_pct": 66.0,
+   "name": "Samoa",
+   "sites": 50,
+   "weighted_pct": 46.39
   },
   {
    "code": "IS",
    "green_pct": 66.0,
    "name": "Iceland",
    "sites": 50,
-   "weighted_pct": 78.98
+   "weighted_pct": 78.66
   },
   {
    "code": "MD",
@@ -568,11 +582,11 @@
    "weighted_pct": 80.86
   },
   {
-   "code": "TZ",
-   "green_pct": 64.0,
-   "name": "Tanzania",
+   "code": "BG",
+   "green_pct": 66.0,
+   "name": "Bulgaria",
    "sites": 50,
-   "weighted_pct": 45.32
+   "weighted_pct": 64.54
   },
   {
    "code": "PS",
@@ -589,34 +603,6 @@
    "weighted_pct": 60.01
   },
   {
-   "code": "EC",
-   "green_pct": 64.0,
-   "name": "Ecuador",
-   "sites": 50,
-   "weighted_pct": 60.48
-  },
-  {
-   "code": "LA",
-   "green_pct": 64.0,
-   "name": "Laos",
-   "sites": 50,
-   "weighted_pct": 72.79
-  },
-  {
-   "code": "LI",
-   "green_pct": 64.0,
-   "name": "Liechtenstein",
-   "sites": 50,
-   "weighted_pct": 70.61
-  },
-  {
-   "code": "RE",
-   "green_pct": 62.0,
-   "name": "Reunion",
-   "sites": 50,
-   "weighted_pct": 69.51
-  },
-  {
    "code": "PE",
    "green_pct": 62.0,
    "name": "Peru",
@@ -624,18 +610,18 @@
    "weighted_pct": 71.16
   },
   {
-   "code": "RS",
+   "code": "EC",
    "green_pct": 62.0,
-   "name": "Serbia",
+   "name": "Ecuador",
    "sites": 50,
-   "weighted_pct": 61.68
+   "weighted_pct": 58.61
   },
   {
-   "code": "SC",
-   "green_pct": 60.0,
-   "name": "Seychelles",
+   "code": "LA",
+   "green_pct": 62.0,
+   "name": "Laos",
    "sites": 50,
-   "weighted_pct": 58.88
+   "weighted_pct": 72.89
   },
   {
    "code": "CN",
@@ -645,6 +631,20 @@
    "weighted_pct": 66.2
   },
   {
+   "code": "SC",
+   "green_pct": 60.0,
+   "name": "Seychelles",
+   "sites": 50,
+   "weighted_pct": 58.88
+  },
+  {
+   "code": "RE",
+   "green_pct": 60.0,
+   "name": "Reunion",
+   "sites": 50,
+   "weighted_pct": 68.39
+  },
+  {
    "code": "UY",
    "green_pct": 58.0,
    "name": "Uruguay",
@@ -652,60 +652,60 @@
    "weighted_pct": 67.73
   },
   {
-   "code": "ZW",
-   "green_pct": 56.0,
-   "name": "Zimbabwe",
-   "sites": 50,
-   "weighted_pct": 58.49
-  },
-  {
-   "code": "UG",
-   "green_pct": 56.0,
-   "name": "Uganda",
-   "sites": 50,
-   "weighted_pct": 58.71
-  },
-  {
-   "code": "SA",
-   "green_pct": 56.0,
-   "name": "Saudi Arabia",
-   "sites": 50,
-   "weighted_pct": 58.82
-  },
-  {
    "code": "TR",
-   "green_pct": 56.0,
+   "green_pct": 58.0,
    "name": "Turkey",
    "sites": 50,
-   "weighted_pct": 59.55
+   "weighted_pct": 66.38
+  },
+  {
+   "code": "ZW",
+   "green_pct": 58.0,
+   "name": "Zimbabwe",
+   "sites": 50,
+   "weighted_pct": 59.15
   },
   {
    "code": "MK",
    "green_pct": 56.0,
    "name": "Macedonia",
    "sites": 50,
-   "weighted_pct": 69.85
+   "weighted_pct": 70.01
   },
   {
    "code": "TO",
-   "green_pct": 54.0,
+   "green_pct": 56.0,
    "name": "Tonga",
    "sites": 50,
-   "weighted_pct": 46.96
-  },
-  {
-   "code": "KE",
-   "green_pct": 54.0,
-   "name": "Kenya",
-   "sites": 50,
-   "weighted_pct": 64.73
+   "weighted_pct": 47.0
   },
   {
    "code": "AR",
-   "green_pct": 52.0,
+   "green_pct": 54.0,
    "name": "Argentina",
    "sites": 50,
-   "weighted_pct": 70.99
+   "weighted_pct": 72.87
+  },
+  {
+   "code": "UG",
+   "green_pct": 54.0,
+   "name": "Uganda",
+   "sites": 50,
+   "weighted_pct": 58.4
+  },
+  {
+   "code": "KE",
+   "green_pct": 52.0,
+   "name": "Kenya",
+   "sites": 50,
+   "weighted_pct": 63.69
+  },
+  {
+   "code": "SA",
+   "green_pct": 52.0,
+   "name": "Saudi Arabia",
+   "sites": 50,
+   "weighted_pct": 57.6
   },
   {
    "code": "KZ",
@@ -715,11 +715,11 @@
    "weighted_pct": 59.68
   },
   {
-   "code": "AE",
-   "green_pct": 50.0,
-   "name": "United Arab Emirates",
+   "code": "BD",
+   "green_pct": 52.0,
+   "name": "Bangladesh",
    "sites": 50,
-   "weighted_pct": 61.41
+   "weighted_pct": 62.62
   },
   {
    "code": "KW",
@@ -729,25 +729,25 @@
    "weighted_pct": 53.25
   },
   {
-   "code": "BD",
+   "code": "AE",
    "green_pct": 50.0,
-   "name": "Bangladesh",
+   "name": "United Arab Emirates",
    "sites": 50,
-   "weighted_pct": 58.71
+   "weighted_pct": 61.41
+  },
+  {
+   "code": "TN",
+   "green_pct": 50.0,
+   "name": "Tunisia",
+   "sites": 50,
+   "weighted_pct": 55.7
   },
   {
    "code": "MA",
    "green_pct": 48.0,
    "name": "Morocco",
    "sites": 50,
-   "weighted_pct": 64.92
-  },
-  {
-   "code": "TN",
-   "green_pct": 48.0,
-   "name": "Tunisia",
-   "sites": 50,
-   "weighted_pct": 55.38
+   "weighted_pct": 64.63
   },
   {
    "code": "LB",
@@ -758,10 +758,10 @@
   },
   {
    "code": "MN",
-   "green_pct": 46.0,
+   "green_pct": 48.0,
    "name": "Mongolia",
    "sites": 50,
-   "weighted_pct": 30.04
+   "weighted_pct": 31.0
   },
   {
    "code": "MM",
@@ -775,35 +775,7 @@
    "green_pct": 46.0,
    "name": "Egypt",
    "sites": 50,
-   "weighted_pct": 65.63
-  },
-  {
-   "code": "GH",
-   "green_pct": 44.0,
-   "name": "Ghana",
-   "sites": 50,
-   "weighted_pct": 61.8
-  },
-  {
-   "code": "QA",
-   "green_pct": 44.0,
-   "name": "Qatar",
-   "sites": 50,
-   "weighted_pct": 32.96
-  },
-  {
-   "code": "KG",
-   "green_pct": 44.0,
-   "name": "Kyrgyzstan",
-   "sites": 50,
-   "weighted_pct": 31.27
-  },
-  {
-   "code": "CI",
-   "green_pct": 44.0,
-   "name": "Cote d'Ivoire",
-   "sites": 50,
-   "weighted_pct": 53.7
+   "weighted_pct": 65.09
   },
   {
    "code": "BO",
@@ -813,11 +785,46 @@
    "weighted_pct": 62.59
   },
   {
+   "code": "KG",
+   "green_pct": 44.0,
+   "name": "Kyrgyzstan",
+   "sites": 50,
+   "weighted_pct": 31.27
+  },
+  {
+   "code": "GH",
+   "green_pct": 44.0,
+   "name": "Ghana",
+   "sites": 50,
+   "weighted_pct": 61.8
+  },
+  {
    "code": "NP",
-   "green_pct": 42.0,
+   "green_pct": 44.0,
    "name": "Nepal",
    "sites": 50,
-   "weighted_pct": 61.31
+   "weighted_pct": 61.86
+  },
+  {
+   "code": "QA",
+   "green_pct": 44.0,
+   "name": "Qatar",
+   "sites": 50,
+   "weighted_pct": 33.08
+  },
+  {
+   "code": "UZ",
+   "green_pct": 42.0,
+   "name": "Uzbekistan",
+   "sites": 50,
+   "weighted_pct": 33.81
+  },
+  {
+   "code": "CI",
+   "green_pct": 42.0,
+   "name": "Cote d'Ivoire",
+   "sites": 50,
+   "weighted_pct": 53.37
   },
   {
    "code": "CM",
@@ -831,14 +838,7 @@
    "green_pct": 38.0,
    "name": "South Korea",
    "sites": 50,
-   "weighted_pct": 29.36
-  },
-  {
-   "code": "UZ",
-   "green_pct": 38.0,
-   "name": "Uzbekistan",
-   "sites": 50,
-   "weighted_pct": 22.51
+   "weighted_pct": 29.61
   },
   {
    "code": "OM",
@@ -855,18 +855,18 @@
    "weighted_pct": 32.28
   },
   {
+   "code": "ML",
+   "green_pct": 20.0,
+   "name": "Mali",
+   "sites": 50,
+   "weighted_pct": 13.84
+  },
+  {
    "code": "RW",
    "green_pct": 20.0,
    "name": "Rwanda",
    "sites": 50,
    "weighted_pct": 9.7
-  },
-  {
-   "code": "ML",
-   "green_pct": 18.0,
-   "name": "Mali",
-   "sites": 50,
-   "weighted_pct": 13.48
   },
   {
    "code": "TK",
@@ -894,7 +894,7 @@
    "green_pct": 8.0,
    "name": "Iran",
    "sites": 50,
-   "weighted_pct": 3.54
+   "weighted_pct": 3.73
   },
   {
    "code": "CF",
@@ -920,32 +920,25 @@
    "weighted_pct": 45.9
   },
   {
-   "code": "GH",
-   "green_pct": 72.0,
-   "name": "Ghana",
-   "sites": 50,
-   "weighted_pct": 78.55
-  },
-  {
    "code": "NO",
    "green_pct": 72.0,
    "name": "Norway",
    "sites": 50,
-   "weighted_pct": 57.11
+   "weighted_pct": 56.96
   },
   {
    "code": "NL",
    "green_pct": 72.0,
    "name": "Netherlands",
    "sites": 50,
-   "weighted_pct": 54.64
+   "weighted_pct": 54.52
   },
   {
-   "code": "SV",
+   "code": "GH",
    "green_pct": 70.0,
-   "name": "El Salvador",
+   "name": "Ghana",
    "sites": 50,
-   "weighted_pct": 74.5
+   "weighted_pct": 77.88
   },
   {
    "code": "FI",
@@ -955,11 +948,11 @@
    "weighted_pct": 78.26
   },
   {
-   "code": "LT",
-   "green_pct": 68.0,
-   "name": "Lithuania",
+   "code": "SV",
+   "green_pct": 70.0,
+   "name": "El Salvador",
    "sites": 50,
-   "weighted_pct": 77.75
+   "weighted_pct": 74.5
   },
   {
    "code": "CZ",
@@ -969,18 +962,11 @@
    "weighted_pct": 66.65
   },
   {
-   "code": "IT",
+   "code": "LT",
    "green_pct": 68.0,
-   "name": "Italy",
+   "name": "Lithuania",
    "sites": 50,
-   "weighted_pct": 44.15
-  },
-  {
-   "code": "VN",
-   "green_pct": 66.0,
-   "name": "Vietnam",
-   "sites": 50,
-   "weighted_pct": 73.94
+   "weighted_pct": 77.75
   },
   {
    "code": "SK",
@@ -988,6 +974,20 @@
    "name": "Slovakia",
    "sites": 50,
    "weighted_pct": 59.63
+  },
+  {
+   "code": "IT",
+   "green_pct": 66.0,
+   "name": "Italy",
+   "sites": 50,
+   "weighted_pct": 43.75
+  },
+  {
+   "code": "VN",
+   "green_pct": 64.0,
+   "name": "Vietnam",
+   "sites": 50,
+   "weighted_pct": 73.34
   },
   {
    "code": "IE",
@@ -1005,10 +1005,10 @@
   },
   {
    "code": "GR",
-   "green_pct": 64.0,
+   "green_pct": 62.0,
    "name": "Greece",
    "sites": 50,
-   "weighted_pct": 77.83
+   "weighted_pct": 77.28
   },
   {
    "code": "DK",
@@ -1018,11 +1018,25 @@
    "weighted_pct": 67.2
   },
   {
+   "code": "DO",
+   "green_pct": 60.0,
+   "name": "Dominican Republic",
+   "sites": 50,
+   "weighted_pct": 72.61
+  },
+  {
    "code": "HN",
    "green_pct": 60.0,
    "name": "Honduras",
    "sites": 50,
    "weighted_pct": 52.56
+  },
+  {
+   "code": "ES",
+   "green_pct": 60.0,
+   "name": "Spain",
+   "sites": 50,
+   "weighted_pct": 62.8
   },
   {
    "code": "BH",
@@ -1032,20 +1046,6 @@
    "weighted_pct": 40.29
   },
   {
-   "code": "ES",
-   "green_pct": 60.0,
-   "name": "Spain",
-   "sites": 50,
-   "weighted_pct": 62.67
-  },
-  {
-   "code": "DO",
-   "green_pct": 60.0,
-   "name": "Dominican Republic",
-   "sites": 50,
-   "weighted_pct": 72.61
-  },
-  {
    "code": "GG",
    "green_pct": 58.0,
    "name": "Guernsey",
@@ -1053,11 +1053,25 @@
    "weighted_pct": 76.43
   },
   {
+   "code": "CL",
+   "green_pct": 58.0,
+   "name": "Chile",
+   "sites": 50,
+   "weighted_pct": 32.81
+  },
+  {
+   "code": "EE",
+   "green_pct": 58.0,
+   "name": "Estonia",
+   "sites": 50,
+   "weighted_pct": 65.23
+  },
+  {
    "code": "CH",
    "green_pct": 56.0,
    "name": "Switzerland",
    "sites": 50,
-   "weighted_pct": 58.12
+   "weighted_pct": 58.29
   },
   {
    "code": "PT",
@@ -1067,13 +1081,6 @@
    "weighted_pct": 56.31
   },
   {
-   "code": "CL",
-   "green_pct": 56.0,
-   "name": "Chile",
-   "sites": 50,
-   "weighted_pct": 32.36
-  },
-  {
    "code": "MY",
    "green_pct": 56.0,
    "name": "Malaysia",
@@ -1081,11 +1088,11 @@
    "weighted_pct": 53.13
   },
   {
-   "code": "EE",
-   "green_pct": 56.0,
-   "name": "Estonia",
+   "code": "PL",
+   "green_pct": 54.0,
+   "name": "Poland",
    "sites": 50,
-   "weighted_pct": 64.63
+   "weighted_pct": 24.64
   },
   {
    "code": "IQ",
@@ -1099,35 +1106,7 @@
    "green_pct": 54.0,
    "name": "Brazil",
    "sites": 50,
-   "weighted_pct": 31.9
-  },
-  {
-   "code": "PL",
-   "green_pct": 54.0,
-   "name": "Poland",
-   "sites": 50,
-   "weighted_pct": 24.64
-  },
-  {
-   "code": "EC",
-   "green_pct": 54.0,
-   "name": "Ecuador",
-   "sites": 50,
-   "weighted_pct": 52.22
-  },
-  {
-   "code": "US",
-   "green_pct": 52.0,
-   "name": "United States of America",
-   "sites": 50,
-   "weighted_pct": 69.89
-  },
-  {
-   "code": "HU",
-   "green_pct": 52.0,
-   "name": "Hungary",
-   "sites": 50,
-   "weighted_pct": 72.22
+   "weighted_pct": 31.74
   },
   {
    "code": "SI",
@@ -1148,7 +1127,42 @@
    "green_pct": 52.0,
    "name": "Philippines",
    "sites": 50,
-   "weighted_pct": 37.17
+   "weighted_pct": 37.21
+  },
+  {
+   "code": "ZW",
+   "green_pct": 52.0,
+   "name": "Zimbabwe",
+   "sites": 50,
+   "weighted_pct": 38.23
+  },
+  {
+   "code": "HU",
+   "green_pct": 52.0,
+   "name": "Hungary",
+   "sites": 50,
+   "weighted_pct": 72.22
+  },
+  {
+   "code": "SE",
+   "green_pct": 52.0,
+   "name": "Sweden",
+   "sites": 50,
+   "weighted_pct": 34.19
+  },
+  {
+   "code": "EC",
+   "green_pct": 52.0,
+   "name": "Ecuador",
+   "sites": 50,
+   "weighted_pct": 51.32
+  },
+  {
+   "code": "US",
+   "green_pct": 52.0,
+   "name": "United States of America",
+   "sites": 50,
+   "weighted_pct": 69.89
   },
   {
    "code": "NG",
@@ -1165,25 +1179,18 @@
    "weighted_pct": 61.82
   },
   {
-   "code": "ZW",
-   "green_pct": 50.0,
-   "name": "Zimbabwe",
-   "sites": 50,
-   "weighted_pct": 37.88
-  },
-  {
-   "code": "SE",
-   "green_pct": 50.0,
-   "name": "Sweden",
-   "sites": 50,
-   "weighted_pct": 33.85
-  },
-  {
    "code": "LV",
    "green_pct": 48.0,
    "name": "Latvia",
    "sites": 50,
    "weighted_pct": 31.76
+  },
+  {
+   "code": "CY",
+   "green_pct": 48.0,
+   "name": "Cyprus",
+   "sites": 50,
+   "weighted_pct": 40.11
   },
   {
    "code": "ID",
@@ -1193,32 +1200,11 @@
    "weighted_pct": 35.45
   },
   {
-   "code": "KE",
-   "green_pct": 48.0,
-   "name": "Kenya",
-   "sites": 50,
-   "weighted_pct": 57.1
-  },
-  {
-   "code": "KW",
-   "green_pct": 48.0,
-   "name": "Kuwait",
-   "sites": 50,
-   "weighted_pct": 45.58
-  },
-  {
-   "code": "TH",
-   "green_pct": 48.0,
-   "name": "Thailand",
-   "sites": 50,
-   "weighted_pct": 56.2
-  },
-  {
-   "code": "CY",
+   "code": "MU",
    "green_pct": 46.0,
-   "name": "Cyprus",
+   "name": "Mauritius",
    "sites": 50,
-   "weighted_pct": 39.75
+   "weighted_pct": 34.38
   },
   {
    "code": "RO",
@@ -1228,11 +1214,25 @@
    "weighted_pct": 36.2
   },
   {
-   "code": "BG",
+   "code": "VC",
    "green_pct": 46.0,
-   "name": "Bulgaria",
+   "name": "Saint Vincent and the Grenadines",
    "sites": 50,
-   "weighted_pct": 49.57
+   "weighted_pct": 16.83
+  },
+  {
+   "code": "TH",
+   "green_pct": 46.0,
+   "name": "Thailand",
+   "sites": 50,
+   "weighted_pct": 55.94
+  },
+  {
+   "code": "KW",
+   "green_pct": 46.0,
+   "name": "Kuwait",
+   "sites": 50,
+   "weighted_pct": 45.26
   },
   {
    "code": "MX",
@@ -1242,25 +1242,11 @@
    "weighted_pct": 34.99
   },
   {
-   "code": "MU",
+   "code": "KE",
    "green_pct": 46.0,
-   "name": "Mauritius",
+   "name": "Kenya",
    "sites": 50,
-   "weighted_pct": 34.38
-  },
-  {
-   "code": "VC",
-   "green_pct": 46.0,
-   "name": "Saint Vincent and the Grenadines",
-   "sites": 50,
-   "weighted_pct": 16.83
-  },
-  {
-   "code": "PA",
-   "green_pct": 46.0,
-   "name": "Panama",
-   "sites": 50,
-   "weighted_pct": 65.3
+   "weighted_pct": 56.06
   },
   {
    "code": "DE",
@@ -1270,11 +1256,11 @@
    "weighted_pct": 60.4
   },
   {
-   "code": "RS",
-   "green_pct": 44.0,
-   "name": "Serbia",
+   "code": "PA",
+   "green_pct": 46.0,
+   "name": "Panama",
    "sites": 50,
-   "weighted_pct": 30.44
+   "weighted_pct": 65.17
   },
   {
    "code": "GT",
@@ -1284,13 +1270,6 @@
    "weighted_pct": 54.9
   },
   {
-   "code": "AR",
-   "green_pct": 44.0,
-   "name": "Argentina",
-   "sites": 50,
-   "weighted_pct": 64.01
-  },
-  {
    "code": "AM",
    "green_pct": 44.0,
    "name": "Armenia",
@@ -1298,18 +1277,18 @@
    "weighted_pct": 49.79
   },
   {
-   "code": "EG",
+   "code": "AR",
    "green_pct": 44.0,
-   "name": "Egypt",
+   "name": "Argentina",
    "sites": 50,
-   "weighted_pct": 57.34
+   "weighted_pct": 64.01
   },
   {
-   "code": "IL",
+   "code": "BG",
    "green_pct": 44.0,
-   "name": "Israel",
+   "name": "Bulgaria",
    "sites": 50,
-   "weighted_pct": 58.68
+   "weighted_pct": 49.16
   },
   {
    "code": "HR",
@@ -1319,25 +1298,39 @@
    "weighted_pct": 43.18
   },
   {
-   "code": "GB",
-   "green_pct": 42.0,
-   "name": "United-Kingdom",
+   "code": "IL",
+   "green_pct": 44.0,
+   "name": "Israel",
    "sites": 50,
-   "weighted_pct": 49.45
+   "weighted_pct": 58.68
   },
   {
-   "code": "AZ",
-   "green_pct": 42.0,
-   "name": "Azerbaijan",
+   "code": "RS",
+   "green_pct": 44.0,
+   "name": "Serbia",
    "sites": 50,
-   "weighted_pct": 44.56
+   "weighted_pct": 30.44
   },
   {
-   "code": "CA",
-   "green_pct": 42.0,
-   "name": "Canada",
+   "code": "EG",
+   "green_pct": 44.0,
+   "name": "Egypt",
    "sites": 50,
-   "weighted_pct": 39.38
+   "weighted_pct": 57.21
+  },
+  {
+   "code": "OM",
+   "green_pct": 42.0,
+   "name": "Oman",
+   "sites": 50,
+   "weighted_pct": 42.91
+  },
+  {
+   "code": "BA",
+   "green_pct": 42.0,
+   "name": "Bosnia and Herzegovina",
+   "sites": 50,
+   "weighted_pct": 50.67
   },
   {
    "code": "PS",
@@ -1347,67 +1340,25 @@
    "weighted_pct": 17.92
   },
   {
-   "code": "CI",
+   "code": "AZ",
    "green_pct": 42.0,
-   "name": "Cote d'Ivoire",
+   "name": "Azerbaijan",
    "sites": 50,
-   "weighted_pct": 26.38
+   "weighted_pct": 44.33
   },
   {
-   "code": "AL",
+   "code": "CA",
    "green_pct": 42.0,
-   "name": "Albania",
+   "name": "Canada",
    "sites": 50,
-   "weighted_pct": 25.97
+   "weighted_pct": 39.38
   },
   {
-   "code": "TW",
-   "green_pct": 40.0,
-   "name": "Taiwan",
+   "code": "GB",
+   "green_pct": 42.0,
+   "name": "United-Kingdom",
    "sites": 50,
-   "weighted_pct": 64.06
-  },
-  {
-   "code": "TR",
-   "green_pct": 40.0,
-   "name": "Turkey",
-   "sites": 50,
-   "weighted_pct": 59.48
-  },
-  {
-   "code": "LK",
-   "green_pct": 40.0,
-   "name": "Sri Lanka",
-   "sites": 50,
-   "weighted_pct": 50.57
-  },
-  {
-   "code": "PK",
-   "green_pct": 40.0,
-   "name": "Pakistan",
-   "sites": 50,
-   "weighted_pct": 50.85
-  },
-  {
-   "code": "BY",
-   "green_pct": 40.0,
-   "name": "Belarus",
-   "sites": 50,
-   "weighted_pct": 60.78
-  },
-  {
-   "code": "BA",
-   "green_pct": 40.0,
-   "name": "Bosnia and Herzegovina",
-   "sites": 50,
-   "weighted_pct": 50.07
-  },
-  {
-   "code": "ZA",
-   "green_pct": 40.0,
-   "name": "South Africa",
-   "sites": 50,
-   "weighted_pct": 46.3
+   "weighted_pct": 49.45
   },
   {
    "code": "NZ",
@@ -1417,25 +1368,60 @@
    "weighted_pct": 33.1
   },
   {
-   "code": "OM",
+   "code": "ZA",
    "green_pct": 40.0,
-   "name": "Oman",
+   "name": "South Africa",
    "sites": 50,
-   "weighted_pct": 41.79
+   "weighted_pct": 46.14
   },
   {
-   "code": "UG",
-   "green_pct": 38.0,
-   "name": "Uganda",
+   "code": "LK",
+   "green_pct": 40.0,
+   "name": "Sri Lanka",
    "sites": 50,
-   "weighted_pct": 43.13
+   "weighted_pct": 50.57
   },
   {
-   "code": "LB",
-   "green_pct": 38.0,
-   "name": "Lebanon",
+   "code": "BY",
+   "green_pct": 40.0,
+   "name": "Belarus",
    "sites": 50,
-   "weighted_pct": 56.87
+   "weighted_pct": 60.78
+  },
+  {
+   "code": "TW",
+   "green_pct": 40.0,
+   "name": "Taiwan",
+   "sites": 50,
+   "weighted_pct": 64.06
+  },
+  {
+   "code": "CI",
+   "green_pct": 40.0,
+   "name": "Cote d'Ivoire",
+   "sites": 50,
+   "weighted_pct": 26.01
+  },
+  {
+   "code": "PK",
+   "green_pct": 40.0,
+   "name": "Pakistan",
+   "sites": 50,
+   "weighted_pct": 50.85
+  },
+  {
+   "code": "AL",
+   "green_pct": 40.0,
+   "name": "Albania",
+   "sites": 50,
+   "weighted_pct": 25.65
+  },
+  {
+   "code": "TR",
+   "green_pct": 38.0,
+   "name": "Turkey",
+   "sites": 50,
+   "weighted_pct": 58.99
   },
   {
    "code": "GE",
@@ -1445,6 +1431,20 @@
    "weighted_pct": 28.85
   },
   {
+   "code": "TN",
+   "green_pct": 38.0,
+   "name": "Tunisia",
+   "sites": 50,
+   "weighted_pct": 47.81
+  },
+  {
+   "code": "LB",
+   "green_pct": 38.0,
+   "name": "Lebanon",
+   "sites": 50,
+   "weighted_pct": 56.87
+  },
+  {
    "code": "JO",
    "green_pct": 38.0,
    "name": "Jordan",
@@ -1452,60 +1452,11 @@
    "weighted_pct": 56.25
   },
   {
-   "code": "HK",
-   "green_pct": 36.0,
-   "name": "Hong Kong",
-   "sites": 50,
-   "weighted_pct": 55.07
-  },
-  {
-   "code": "SH",
-   "green_pct": 36.0,
-   "name": "Saint Helena",
-   "sites": 50,
-   "weighted_pct": 49.68
-  },
-  {
-   "code": "CO",
-   "green_pct": 36.0,
-   "name": "Colombia",
-   "sites": 50,
-   "weighted_pct": 33.96
-  },
-  {
-   "code": "MN",
-   "green_pct": 36.0,
-   "name": "Mongolia",
-   "sites": 50,
-   "weighted_pct": 23.75
-  },
-  {
-   "code": "TN",
-   "green_pct": 36.0,
-   "name": "Tunisia",
-   "sites": 50,
-   "weighted_pct": 47.31
-  },
-  {
-   "code": "JP",
-   "green_pct": 36.0,
-   "name": "Japan",
-   "sites": 50,
-   "weighted_pct": 28.05
-  },
-  {
-   "code": "SG",
-   "green_pct": 36.0,
-   "name": "Singapore",
-   "sites": 50,
-   "weighted_pct": 48.42
-  },
-  {
    "code": "QA",
    "green_pct": 36.0,
    "name": "Qatar",
    "sites": 50,
-   "weighted_pct": 32.97
+   "weighted_pct": 32.7
   },
   {
    "code": "FR",
@@ -1515,11 +1466,53 @@
    "weighted_pct": 53.24
   },
   {
-   "code": "CR",
-   "green_pct": 34.0,
-   "name": "Costa Rica",
+   "code": "HK",
+   "green_pct": 36.0,
+   "name": "Hong Kong",
    "sites": 50,
-   "weighted_pct": 19.49
+   "weighted_pct": 55.07
+  },
+  {
+   "code": "CO",
+   "green_pct": 36.0,
+   "name": "Colombia",
+   "sites": 50,
+   "weighted_pct": 33.96
+  },
+  {
+   "code": "SG",
+   "green_pct": 36.0,
+   "name": "Singapore",
+   "sites": 50,
+   "weighted_pct": 48.42
+  },
+  {
+   "code": "MN",
+   "green_pct": 36.0,
+   "name": "Mongolia",
+   "sites": 50,
+   "weighted_pct": 23.75
+  },
+  {
+   "code": "SH",
+   "green_pct": 36.0,
+   "name": "Saint Helena",
+   "sites": 50,
+   "weighted_pct": 49.8
+  },
+  {
+   "code": "JP",
+   "green_pct": 36.0,
+   "name": "Japan",
+   "sites": 50,
+   "weighted_pct": 28.22
+  },
+  {
+   "code": "PY",
+   "green_pct": 34.0,
+   "name": "Paraguay",
+   "sites": 50,
+   "weighted_pct": 35.11
   },
   {
    "code": "BO",
@@ -1529,18 +1522,18 @@
    "weighted_pct": 42.99
   },
   {
-   "code": "PY",
+   "code": "UG",
    "green_pct": 34.0,
-   "name": "Paraguay",
+   "name": "Uganda",
    "sites": 50,
-   "weighted_pct": 34.91
+   "weighted_pct": 42.33
   },
   {
-   "code": "AU",
+   "code": "CR",
    "green_pct": 34.0,
-   "name": "Australia",
+   "name": "Costa Rica",
    "sites": 50,
-   "weighted_pct": 24.88
+   "weighted_pct": 19.49
   },
   {
    "code": "MM",
@@ -1550,25 +1543,18 @@
    "weighted_pct": 17.36
   },
   {
-   "code": "UY",
+   "code": "AG",
    "green_pct": 32.0,
-   "name": "Uruguay",
+   "name": "Antigua and Barbuda",
    "sites": 50,
-   "weighted_pct": 52.22
+   "weighted_pct": 37.3
   },
   {
    "code": "SO",
    "green_pct": 32.0,
    "name": "Somalia",
    "sites": 50,
-   "weighted_pct": 18.91
-  },
-  {
-   "code": "KZ",
-   "green_pct": 32.0,
-   "name": "Kazakhstan",
-   "sites": 50,
-   "weighted_pct": 53.69
+   "weighted_pct": 18.97
   },
   {
    "code": "LU",
@@ -1585,25 +1571,32 @@
    "weighted_pct": 34.84
   },
   {
+   "code": "MD",
+   "green_pct": 32.0,
+   "name": "Moldova",
+   "sites": 50,
+   "weighted_pct": 25.2
+  },
+  {
+   "code": "AU",
+   "green_pct": 32.0,
+   "name": "Australia",
+   "sites": 50,
+   "weighted_pct": 24.38
+  },
+  {
+   "code": "UY",
+   "green_pct": 32.0,
+   "name": "Uruguay",
+   "sites": 50,
+   "weighted_pct": 52.22
+  },
+  {
    "code": "SC",
    "green_pct": 30.0,
    "name": "Seychelles",
    "sites": 50,
    "weighted_pct": 49.25
-  },
-  {
-   "code": "MD",
-   "green_pct": 30.0,
-   "name": "Moldova",
-   "sites": 50,
-   "weighted_pct": 24.62
-  },
-  {
-   "code": "AG",
-   "green_pct": 30.0,
-   "name": "Antigua and Barbuda",
-   "sites": 50,
-   "weighted_pct": 13.3
   },
   {
    "code": "MS",
@@ -1613,18 +1606,25 @@
    "weighted_pct": 13.81
   },
   {
-   "code": "DZ",
-   "green_pct": 28.0,
-   "name": "Algeria",
+   "code": "KZ",
+   "green_pct": 30.0,
+   "name": "Kazakhstan",
    "sites": 50,
-   "weighted_pct": 34.14
+   "weighted_pct": 53.02
   },
   {
-   "code": "IN",
+   "code": "NP",
    "green_pct": 28.0,
-   "name": "India",
+   "name": "Nepal",
    "sites": 50,
-   "weighted_pct": 23.82
+   "weighted_pct": 17.5
+  },
+  {
+   "code": "AT",
+   "green_pct": 28.0,
+   "name": "Austria",
+   "sites": 50,
+   "weighted_pct": 34.78
   },
   {
    "code": "KR",
@@ -1634,11 +1634,32 @@
    "weighted_pct": 16.72
   },
   {
-   "code": "NP",
+   "code": "IN",
    "green_pct": 28.0,
-   "name": "Nepal",
+   "name": "India",
    "sites": 50,
-   "weighted_pct": 17.96
+   "weighted_pct": 23.7
+  },
+  {
+   "code": "MA",
+   "green_pct": 28.0,
+   "name": "Morocco",
+   "sites": 50,
+   "weighted_pct": 31.34
+  },
+  {
+   "code": "TZ",
+   "green_pct": 28.0,
+   "name": "Tanzania",
+   "sites": 50,
+   "weighted_pct": 17.11
+  },
+  {
+   "code": "DZ",
+   "green_pct": 28.0,
+   "name": "Algeria",
+   "sites": 50,
+   "weighted_pct": 34.14
   },
   {
    "code": "RE",
@@ -1648,32 +1669,11 @@
    "weighted_pct": 33.02
   },
   {
-   "code": "MA",
-   "green_pct": 26.0,
-   "name": "Morocco",
-   "sites": 50,
-   "weighted_pct": 30.55
-  },
-  {
    "code": "VE",
    "green_pct": 26.0,
    "name": "Venezuela",
    "sites": 50,
-   "weighted_pct": 25.41
-  },
-  {
-   "code": "TZ",
-   "green_pct": 26.0,
-   "name": "Tanzania",
-   "sites": 50,
-   "weighted_pct": 16.78
-  },
-  {
-   "code": "AT",
-   "green_pct": 26.0,
-   "name": "Austria",
-   "sites": 50,
-   "weighted_pct": 30.09
+   "weighted_pct": 25.54
   },
   {
    "code": "IS",
@@ -1690,25 +1690,25 @@
    "weighted_pct": 40.29
   },
   {
+   "code": "UZ",
+   "green_pct": 24.0,
+   "name": "Uzbekistan",
+   "sites": 50,
+   "weighted_pct": 26.74
+  },
+  {
    "code": "AE",
    "green_pct": 22.0,
    "name": "United Arab Emirates",
    "sites": 50,
-   "weighted_pct": 15.66
+   "weighted_pct": 15.43
   },
   {
-   "code": "ME",
-   "green_pct": 22.0,
-   "name": "Montenegro",
+   "code": "WS",
+   "green_pct": 20.0,
+   "name": "Samoa",
    "sites": 50,
-   "weighted_pct": 13.69
-  },
-  {
-   "code": "UZ",
-   "green_pct": 22.0,
-   "name": "Uzbekistan",
-   "sites": 50,
-   "weighted_pct": 25.95
+   "weighted_pct": 15.23
   },
   {
    "code": "KG",
@@ -1725,18 +1725,18 @@
    "weighted_pct": 14.83
   },
   {
-   "code": "WS",
+   "code": "ME",
    "green_pct": 20.0,
-   "name": "Samoa",
+   "name": "Montenegro",
    "sites": 50,
-   "weighted_pct": 15.23
+   "weighted_pct": 13.06
   },
   {
    "code": "SA",
-   "green_pct": 16.0,
+   "green_pct": 18.0,
    "name": "Saudi Arabia",
    "sites": 50,
-   "weighted_pct": 35.32
+   "weighted_pct": 35.72
   },
   {
    "code": "CM",
@@ -1747,10 +1747,10 @@
   },
   {
    "code": "LI",
-   "green_pct": 14.0,
+   "green_pct": 12.0,
    "name": "Liechtenstein",
    "sites": 50,
-   "weighted_pct": 5.7
+   "weighted_pct": 5.43
   },
   {
    "code": "TO",
@@ -1767,18 +1767,18 @@
    "weighted_pct": 14.88
   },
   {
+   "code": "BZ",
+   "green_pct": 8.0,
+   "name": "Belize",
+   "sites": 50,
+   "weighted_pct": 7.3
+  },
+  {
    "code": "CN",
    "green_pct": 8.0,
    "name": "China",
    "sites": 50,
    "weighted_pct": 18.97
-  },
-  {
-   "code": "BZ",
-   "green_pct": 8.0,
-   "name": "Belize",
-   "sites": 50,
-   "weighted_pct": 7.21
   },
   {
    "code": "ML",
@@ -1806,7 +1806,7 @@
    "green_pct": 2.0,
    "name": "Iran",
    "sites": 50,
-   "weighted_pct": 1.61
+   "weighted_pct": 1.49
   }
  ],
  "url": "https://www.vyncke.org/ipv6status/",
@@ -1823,14 +1823,7 @@
    "green_pct": 66.0,
    "name": "Greece",
    "sites": 50,
-   "weighted_pct": 79.3
-  },
-  {
-   "code": "NL",
-   "green_pct": 62.0,
-   "name": "Netherlands",
-   "sites": 50,
-   "weighted_pct": 40.15
+   "weighted_pct": 79.15
   },
   {
    "code": "AZ",
@@ -1840,53 +1833,46 @@
    "weighted_pct": 76.61
   },
   {
+   "code": "NL",
+   "green_pct": 60.0,
+   "name": "Netherlands",
+   "sites": 50,
+   "weighted_pct": 39.88
+  },
+  {
    "code": "AI",
-   "green_pct": 58.0,
+   "green_pct": 60.0,
    "name": "Anguilla",
    "sites": 50,
-   "weighted_pct": 41.28
+   "weighted_pct": 42.65
+  },
+  {
+   "code": "SE",
+   "green_pct": 58.0,
+   "name": "Sweden",
+   "sites": 50,
+   "weighted_pct": 68.07
   },
   {
    "code": "DE",
    "green_pct": 58.0,
    "name": "Germany",
    "sites": 50,
-   "weighted_pct": 71.9
+   "weighted_pct": 72.04
   },
   {
    "code": "GG",
-   "green_pct": 56.0,
+   "green_pct": 58.0,
    "name": "Guernsey",
    "sites": 50,
-   "weighted_pct": 43.15
-  },
-  {
-   "code": "DO",
-   "green_pct": 56.0,
-   "name": "Dominican Republic",
-   "sites": 50,
-   "weighted_pct": 71.07
-  },
-  {
-   "code": "CH",
-   "green_pct": 56.0,
-   "name": "Switzerland",
-   "sites": 50,
-   "weighted_pct": 38.19
-  },
-  {
-   "code": "SE",
-   "green_pct": 56.0,
-   "name": "Sweden",
-   "sites": 50,
-   "weighted_pct": 67.5
+   "weighted_pct": 46.15
   },
   {
    "code": "NG",
-   "green_pct": 56.0,
+   "green_pct": 58.0,
    "name": "Nigeria",
    "sites": 50,
-   "weighted_pct": 68.52
+   "weighted_pct": 69.01
   },
   {
    "code": "ZA",
@@ -1894,6 +1880,34 @@
    "name": "South Africa",
    "sites": 50,
    "weighted_pct": 49.05
+  },
+  {
+   "code": "DO",
+   "green_pct": 56.0,
+   "name": "Dominican Republic",
+   "sites": 50,
+   "weighted_pct": 71.26
+  },
+  {
+   "code": "CH",
+   "green_pct": 56.0,
+   "name": "Switzerland",
+   "sites": 50,
+   "weighted_pct": 38.43
+  },
+  {
+   "code": "GT",
+   "green_pct": 54.0,
+   "name": "Guatemala",
+   "sites": 50,
+   "weighted_pct": 64.77
+  },
+  {
+   "code": "TH",
+   "green_pct": 54.0,
+   "name": "Thailand",
+   "sites": 50,
+   "weighted_pct": 50.98
   },
   {
    "code": "CZ",
@@ -1910,11 +1924,11 @@
    "weighted_pct": 43.4
   },
   {
-   "code": "TH",
+   "code": "IN",
    "green_pct": 54.0,
-   "name": "Thailand",
+   "name": "India",
    "sites": 50,
-   "weighted_pct": 50.98
+   "weighted_pct": 64.01
   },
   {
    "code": "LT",
@@ -1931,25 +1945,18 @@
    "weighted_pct": 52.27
   },
   {
-   "code": "BA",
+   "code": "AM",
    "green_pct": 52.0,
+   "name": "Armenia",
+   "sites": 50,
+   "weighted_pct": 58.03
+  },
+  {
+   "code": "BA",
+   "green_pct": 50.0,
    "name": "Bosnia and Herzegovina",
    "sites": 50,
-   "weighted_pct": 45.04
-  },
-  {
-   "code": "IN",
-   "green_pct": 52.0,
-   "name": "India",
-   "sites": 50,
-   "weighted_pct": 63.26
-  },
-  {
-   "code": "PS",
-   "green_pct": 50.0,
-   "name": "Palestinian Territory",
-   "sites": 50,
-   "weighted_pct": 34.74
+   "weighted_pct": 44.69
   },
   {
    "code": "US",
@@ -1959,25 +1966,11 @@
    "weighted_pct": 70.4
   },
   {
-   "code": "GT",
+   "code": "PS",
    "green_pct": 50.0,
-   "name": "Guatemala",
+   "name": "Palestinian Territory",
    "sites": 50,
-   "weighted_pct": 61.37
-  },
-  {
-   "code": "IQ",
-   "green_pct": 48.0,
-   "name": "Iraq",
-   "sites": 50,
-   "weighted_pct": 62.88
-  },
-  {
-   "code": "RO",
-   "green_pct": 48.0,
-   "name": "Romania",
-   "sites": 50,
-   "weighted_pct": 32.29
+   "weighted_pct": 34.78
   },
   {
    "code": "AL",
@@ -1987,46 +1980,32 @@
    "weighted_pct": 25.42
   },
   {
+   "code": "RO",
+   "green_pct": 48.0,
+   "name": "Romania",
+   "sites": 50,
+   "weighted_pct": 32.42
+  },
+  {
    "code": "BR",
    "green_pct": 48.0,
    "name": "Brazil",
    "sites": 50,
-   "weighted_pct": 51.26
+   "weighted_pct": 51.38
   },
   {
-   "code": "AM",
-   "green_pct": 46.0,
-   "name": "Armenia",
+   "code": "IQ",
+   "green_pct": 48.0,
+   "name": "Iraq",
    "sites": 50,
-   "weighted_pct": 55.71
+   "weighted_pct": 62.88
   },
   {
    "code": "SO",
    "green_pct": 46.0,
    "name": "Somalia",
    "sites": 50,
-   "weighted_pct": 56.43
-  },
-  {
-   "code": "FI",
-   "green_pct": 46.0,
-   "name": "Finland",
-   "sites": 50,
-   "weighted_pct": 65.45
-  },
-  {
-   "code": "CO",
-   "green_pct": 46.0,
-   "name": "Colombia",
-   "sites": 50,
-   "weighted_pct": 36.06
-  },
-  {
-   "code": "NZ",
-   "green_pct": 46.0,
-   "name": "New Zealand",
-   "sites": 50,
-   "weighted_pct": 51.7
+   "weighted_pct": 53.37
   },
   {
    "code": "AU",
@@ -2036,11 +2015,46 @@
    "weighted_pct": 38.08
   },
   {
+   "code": "AT",
+   "green_pct": 46.0,
+   "name": "Austria",
+   "sites": 50,
+   "weighted_pct": 65.23
+  },
+  {
+   "code": "FI",
+   "green_pct": 46.0,
+   "name": "Finland",
+   "sites": 50,
+   "weighted_pct": 65.58
+  },
+  {
+   "code": "SK",
+   "green_pct": 46.0,
+   "name": "Slovakia",
+   "sites": 50,
+   "weighted_pct": 57.19
+  },
+  {
    "code": "ME",
    "green_pct": 46.0,
    "name": "Montenegro",
    "sites": 50,
-   "weighted_pct": 63.79
+   "weighted_pct": 63.42
+  },
+  {
+   "code": "NZ",
+   "green_pct": 46.0,
+   "name": "New Zealand",
+   "sites": 50,
+   "weighted_pct": 51.7
+  },
+  {
+   "code": "CO",
+   "green_pct": 46.0,
+   "name": "Colombia",
+   "sites": 50,
+   "weighted_pct": 36.18
   },
   {
    "code": "PH",
@@ -2064,11 +2078,11 @@
    "weighted_pct": 54.63
   },
   {
-   "code": "SK",
+   "code": "EE",
    "green_pct": 44.0,
-   "name": "Slovakia",
+   "name": "Estonia",
    "sites": 50,
-   "weighted_pct": 56.92
+   "weighted_pct": 25.15
   },
   {
    "code": "MU",
@@ -2078,18 +2092,25 @@
    "weighted_pct": 24.46
   },
   {
-   "code": "AT",
+   "code": "IT",
    "green_pct": 44.0,
-   "name": "Austria",
+   "name": "Italy",
    "sites": 50,
-   "weighted_pct": 63.86
+   "weighted_pct": 53.95
+  },
+  {
+   "code": "SH",
+   "green_pct": 44.0,
+   "name": "Saint Helena",
+   "sites": 50,
+   "weighted_pct": 63.38
   },
   {
    "code": "UA",
    "green_pct": 44.0,
    "name": "Ukraine",
    "sites": 50,
-   "weighted_pct": 56.01
+   "weighted_pct": 56.26
   },
   {
    "code": "CN",
@@ -2106,53 +2127,25 @@
    "weighted_pct": 36.19
   },
   {
-   "code": "WS",
+   "code": "ZW",
    "green_pct": 42.0,
-   "name": "Samoa",
+   "name": "Zimbabwe",
    "sites": 50,
-   "weighted_pct": 28.49
+   "weighted_pct": 52.87
   },
   {
-   "code": "SG",
+   "code": "MA",
    "green_pct": 42.0,
-   "name": "Singapore",
+   "name": "Morocco",
    "sites": 50,
-   "weighted_pct": 40.67
+   "weighted_pct": 65.25
   },
   {
-   "code": "SH",
+   "code": "HU",
    "green_pct": 42.0,
-   "name": "Saint Helena",
+   "name": "Hungary",
    "sites": 50,
-   "weighted_pct": 62.29
-  },
-  {
-   "code": "IT",
-   "green_pct": 42.0,
-   "name": "Italy",
-   "sites": 50,
-   "weighted_pct": 53.42
-  },
-  {
-   "code": "KE",
-   "green_pct": 42.0,
-   "name": "Kenya",
-   "sites": 50,
-   "weighted_pct": 46.79
-  },
-  {
-   "code": "EE",
-   "green_pct": 42.0,
-   "name": "Estonia",
-   "sites": 50,
-   "weighted_pct": 24.36
-  },
-  {
-   "code": "IL",
-   "green_pct": 40.0,
-   "name": "Israel",
-   "sites": 50,
-   "weighted_pct": 33.83
+   "weighted_pct": 71.08
   },
   {
    "code": "PE",
@@ -2162,39 +2155,11 @@
    "weighted_pct": 52.58
   },
   {
-   "code": "IS",
-   "green_pct": 40.0,
-   "name": "Iceland",
-   "sites": 50,
-   "weighted_pct": 54.0
-  },
-  {
-   "code": "SV",
-   "green_pct": 40.0,
-   "name": "El Salvador",
-   "sites": 50,
-   "weighted_pct": 56.27
-  },
-  {
-   "code": "VC",
-   "green_pct": 40.0,
-   "name": "Saint Vincent and the Grenadines",
-   "sites": 50,
-   "weighted_pct": 18.82
-  },
-  {
-   "code": "MK",
-   "green_pct": 40.0,
-   "name": "Macedonia",
-   "sites": 50,
-   "weighted_pct": 55.18
-  },
-  {
    "code": "LY",
    "green_pct": 40.0,
    "name": "Libya",
    "sites": 50,
-   "weighted_pct": 28.91
+   "weighted_pct": 28.87
   },
   {
    "code": "PA",
@@ -2211,53 +2176,53 @@
    "weighted_pct": 28.67
   },
   {
-   "code": "HU",
+   "code": "WS",
    "green_pct": 40.0,
-   "name": "Hungary",
+   "name": "Samoa",
    "sites": 50,
-   "weighted_pct": 70.73
+   "weighted_pct": 28.15
+  },
+  {
+   "code": "MK",
+   "green_pct": 40.0,
+   "name": "Macedonia",
+   "sites": 50,
+   "weighted_pct": 55.18
+  },
+  {
+   "code": "VC",
+   "green_pct": 40.0,
+   "name": "Saint Vincent and the Grenadines",
+   "sites": 50,
+   "weighted_pct": 18.82
+  },
+  {
+   "code": "SV",
+   "green_pct": 40.0,
+   "name": "El Salvador",
+   "sites": 50,
+   "weighted_pct": 56.27
+  },
+  {
+   "code": "SG",
+   "green_pct": 40.0,
+   "name": "Singapore",
+   "sites": 50,
+   "weighted_pct": 37.85
+  },
+  {
+   "code": "IL",
+   "green_pct": 38.0,
+   "name": "Israel",
+   "sites": 50,
+   "weighted_pct": 33.27
   },
   {
    "code": "MY",
    "green_pct": 38.0,
    "name": "Malaysia",
    "sites": 50,
-   "weighted_pct": 31.21
-  },
-  {
-   "code": "DK",
-   "green_pct": 38.0,
-   "name": "Denmark",
-   "sites": 50,
-   "weighted_pct": 55.45
-  },
-  {
-   "code": "MA",
-   "green_pct": 38.0,
-   "name": "Morocco",
-   "sites": 50,
-   "weighted_pct": 64.25
-  },
-  {
-   "code": "BG",
-   "green_pct": 38.0,
-   "name": "Bulgaria",
-   "sites": 50,
-   "weighted_pct": 51.39
-  },
-  {
-   "code": "ZW",
-   "green_pct": 38.0,
-   "name": "Zimbabwe",
-   "sites": 50,
-   "weighted_pct": 50.05
-  },
-  {
-   "code": "HN",
-   "green_pct": 38.0,
-   "name": "Honduras",
-   "sites": 50,
-   "weighted_pct": 18.23
+   "weighted_pct": 31.33
   },
   {
    "code": "MM",
@@ -2274,18 +2239,74 @@
    "weighted_pct": 38.63
   },
   {
+   "code": "BG",
+   "green_pct": 38.0,
+   "name": "Bulgaria",
+   "sites": 50,
+   "weighted_pct": 51.51
+  },
+  {
+   "code": "PY",
+   "green_pct": 38.0,
+   "name": "Paraguay",
+   "sites": 50,
+   "weighted_pct": 30.36
+  },
+  {
+   "code": "RS",
+   "green_pct": 38.0,
+   "name": "Serbia",
+   "sites": 50,
+   "weighted_pct": 29.77
+  },
+  {
+   "code": "HN",
+   "green_pct": 38.0,
+   "name": "Honduras",
+   "sites": 50,
+   "weighted_pct": 18.23
+  },
+  {
+   "code": "DK",
+   "green_pct": 38.0,
+   "name": "Denmark",
+   "sites": 50,
+   "weighted_pct": 55.45
+  },
+  {
    "code": "SI",
    "green_pct": 38.0,
    "name": "Slovenia",
    "sites": 50,
-   "weighted_pct": 33.88
+   "weighted_pct": 34.03
   },
   {
-   "code": "PT",
-   "green_pct": 36.0,
-   "name": "Portugal",
+   "code": "IS",
+   "green_pct": 38.0,
+   "name": "Iceland",
    "sites": 50,
-   "weighted_pct": 23.37
+   "weighted_pct": 53.62
+  },
+  {
+   "code": "KE",
+   "green_pct": 38.0,
+   "name": "Kenya",
+   "sites": 50,
+   "weighted_pct": 45.41
+  },
+  {
+   "code": "GB",
+   "green_pct": 36.0,
+   "name": "United-Kingdom",
+   "sites": 50,
+   "weighted_pct": 66.98
+  },
+  {
+   "code": "KW",
+   "green_pct": 36.0,
+   "name": "Kuwait",
+   "sites": 50,
+   "weighted_pct": 38.37
   },
   {
    "code": "UY",
@@ -2295,25 +2316,25 @@
    "weighted_pct": 34.27
   },
   {
-   "code": "PY",
+   "code": "ES",
    "green_pct": 36.0,
-   "name": "Paraguay",
+   "name": "Spain",
    "sites": 50,
-   "weighted_pct": 30.0
+   "weighted_pct": 33.72
   },
   {
-   "code": "RS",
-   "green_pct": 36.0,
-   "name": "Serbia",
+   "code": "TN",
+   "green_pct": 34.0,
+   "name": "Tunisia",
    "sites": 50,
-   "weighted_pct": 28.11
+   "weighted_pct": 43.17
   },
   {
-   "code": "TO",
-   "green_pct": 36.0,
-   "name": "Tonga",
+   "code": "CR",
+   "green_pct": 34.0,
+   "name": "Costa Rica",
    "sites": 50,
-   "weighted_pct": 30.87
+   "weighted_pct": 48.67
   },
   {
    "code": "MD",
@@ -2323,60 +2344,25 @@
    "weighted_pct": 49.37
   },
   {
+   "code": "PT",
+   "green_pct": 34.0,
+   "name": "Portugal",
+   "sites": 50,
+   "weighted_pct": 22.86
+  },
+  {
+   "code": "TO",
+   "green_pct": 34.0,
+   "name": "Tonga",
+   "sites": 50,
+   "weighted_pct": 27.86
+  },
+  {
    "code": "LV",
    "green_pct": 34.0,
    "name": "Latvia",
    "sites": 50,
    "weighted_pct": 20.2
-  },
-  {
-   "code": "ES",
-   "green_pct": 34.0,
-   "name": "Spain",
-   "sites": 50,
-   "weighted_pct": 33.09
-  },
-  {
-   "code": "UG",
-   "green_pct": 34.0,
-   "name": "Uganda",
-   "sites": 50,
-   "weighted_pct": 46.49
-  },
-  {
-   "code": "GB",
-   "green_pct": 34.0,
-   "name": "United-Kingdom",
-   "sites": 50,
-   "weighted_pct": 66.14
-  },
-  {
-   "code": "KW",
-   "green_pct": 34.0,
-   "name": "Kuwait",
-   "sites": 50,
-   "weighted_pct": 38.11
-  },
-  {
-   "code": "TN",
-   "green_pct": 32.0,
-   "name": "Tunisia",
-   "sites": 50,
-   "weighted_pct": 42.85
-  },
-  {
-   "code": "CR",
-   "green_pct": 32.0,
-   "name": "Costa Rica",
-   "sites": 50,
-   "weighted_pct": 47.46
-  },
-  {
-   "code": "ID",
-   "green_pct": 32.0,
-   "name": "Indonesia",
-   "sites": 50,
-   "weighted_pct": 44.01
   },
   {
    "code": "MX",
@@ -2386,25 +2372,18 @@
    "weighted_pct": 36.32
   },
   {
+   "code": "ID",
+   "green_pct": 32.0,
+   "name": "Indonesia",
+   "sites": 50,
+   "weighted_pct": 44.01
+  },
+  {
    "code": "AE",
    "green_pct": 32.0,
    "name": "United Arab Emirates",
    "sites": 50,
    "weighted_pct": 40.95
-  },
-  {
-   "code": "RE",
-   "green_pct": 32.0,
-   "name": "Reunion",
-   "sites": 50,
-   "weighted_pct": 22.92
-  },
-  {
-   "code": "LA",
-   "green_pct": 32.0,
-   "name": "Laos",
-   "sites": 50,
-   "weighted_pct": 55.42
   },
   {
    "code": "CA",
@@ -2414,18 +2393,25 @@
    "weighted_pct": 53.06
   },
   {
-   "code": "LB",
+   "code": "UG",
    "green_pct": 32.0,
-   "name": "Lebanon",
+   "name": "Uganda",
    "sites": 50,
-   "weighted_pct": 47.18
+   "weighted_pct": 46.47
   },
   {
-   "code": "SA",
-   "green_pct": 30.0,
-   "name": "Saudi Arabia",
+   "code": "RE",
+   "green_pct": 32.0,
+   "name": "Reunion",
    "sites": 50,
-   "weighted_pct": 43.93
+   "weighted_pct": 22.92
+  },
+  {
+   "code": "BD",
+   "green_pct": 32.0,
+   "name": "Bangladesh",
+   "sites": 50,
+   "weighted_pct": 31.2
   },
   {
    "code": "TR",
@@ -2435,11 +2421,39 @@
    "weighted_pct": 52.39
   },
   {
-   "code": "BD",
+   "code": "BZ",
    "green_pct": 30.0,
-   "name": "Bangladesh",
+   "name": "Belize",
    "sites": 50,
-   "weighted_pct": 27.3
+   "weighted_pct": 23.98
+  },
+  {
+   "code": "LA",
+   "green_pct": 30.0,
+   "name": "Laos",
+   "sites": 50,
+   "weighted_pct": 54.8
+  },
+  {
+   "code": "LB",
+   "green_pct": 30.0,
+   "name": "Lebanon",
+   "sites": 50,
+   "weighted_pct": 46.48
+  },
+  {
+   "code": "LI",
+   "green_pct": 30.0,
+   "name": "Liechtenstein",
+   "sites": 50,
+   "weighted_pct": 15.49
+  },
+  {
+   "code": "BO",
+   "green_pct": 30.0,
+   "name": "Bolivia",
+   "sites": 50,
+   "weighted_pct": 58.25
   },
   {
    "code": "EG",
@@ -2456,46 +2470,25 @@
    "weighted_pct": 17.52
   },
   {
-   "code": "LI",
-   "green_pct": 30.0,
-   "name": "Liechtenstein",
+   "code": "TW",
+   "green_pct": 28.0,
+   "name": "Taiwan",
    "sites": 50,
-   "weighted_pct": 15.66
+   "weighted_pct": 35.85
   },
   {
-   "code": "BZ",
-   "green_pct": 30.0,
-   "name": "Belize",
+   "code": "GE",
+   "green_pct": 28.0,
+   "name": "Georgia",
    "sites": 50,
-   "weighted_pct": 23.89
+   "weighted_pct": 38.78
   },
   {
    "code": "AG",
    "green_pct": 28.0,
    "name": "Antigua and Barbuda",
    "sites": 50,
-   "weighted_pct": 19.58
-  },
-  {
-   "code": "JO",
-   "green_pct": 28.0,
-   "name": "Jordan",
-   "sites": 50,
-   "weighted_pct": 39.98
-  },
-  {
-   "code": "CI",
-   "green_pct": 28.0,
-   "name": "Cote d'Ivoire",
-   "sites": 50,
-   "weighted_pct": 51.51
-  },
-  {
-   "code": "QA",
-   "green_pct": 28.0,
-   "name": "Qatar",
-   "sites": 50,
-   "weighted_pct": 23.99
+   "weighted_pct": 19.52
   },
   {
    "code": "LU",
@@ -2505,46 +2498,53 @@
    "weighted_pct": 47.52
   },
   {
-   "code": "BO",
+   "code": "JO",
    "green_pct": 28.0,
-   "name": "Bolivia",
+   "name": "Jordan",
    "sites": 50,
-   "weighted_pct": 51.54
+   "weighted_pct": 39.98
+  },
+  {
+   "code": "SA",
+   "green_pct": 28.0,
+   "name": "Saudi Arabia",
+   "sites": 50,
+   "weighted_pct": 43.34
+  },
+  {
+   "code": "QA",
+   "green_pct": 28.0,
+   "name": "Qatar",
+   "sites": 50,
+   "weighted_pct": 24.11
   },
   {
    "code": "MS",
    "green_pct": 26.0,
    "name": "Montserrat",
    "sites": 50,
-   "weighted_pct": 13.53
-  },
-  {
-   "code": "SC",
-   "green_pct": 26.0,
-   "name": "Seychelles",
-   "sites": 50,
-   "weighted_pct": 20.53
+   "weighted_pct": 12.47
   },
   {
    "code": "MN",
    "green_pct": 26.0,
    "name": "Mongolia",
    "sites": 50,
-   "weighted_pct": 12.8
+   "weighted_pct": 11.94
   },
   {
-   "code": "TW",
+   "code": "RW",
    "green_pct": 26.0,
-   "name": "Taiwan",
+   "name": "Rwanda",
    "sites": 50,
-   "weighted_pct": 35.59
+   "weighted_pct": 11.33
   },
   {
-   "code": "GE",
+   "code": "CI",
    "green_pct": 26.0,
-   "name": "Georgia",
+   "name": "Cote d'Ivoire",
    "sites": 50,
-   "weighted_pct": 37.97
+   "weighted_pct": 51.13
   },
   {
    "code": "CM",
@@ -2554,11 +2554,18 @@
    "weighted_pct": 41.58
   },
   {
+   "code": "NP",
+   "green_pct": 24.0,
+   "name": "Nepal",
+   "sites": 50,
+   "weighted_pct": 13.49
+  },
+  {
    "code": "VN",
    "green_pct": 24.0,
    "name": "Vietnam",
    "sites": 50,
-   "weighted_pct": 25.67
+   "weighted_pct": 25.42
   },
   {
    "code": "BH",
@@ -2568,18 +2575,18 @@
    "weighted_pct": 17.66
   },
   {
+   "code": "SC",
+   "green_pct": 24.0,
+   "name": "Seychelles",
+   "sites": 50,
+   "weighted_pct": 20.01
+  },
+  {
    "code": "GH",
    "green_pct": 24.0,
    "name": "Ghana",
    "sites": 50,
    "weighted_pct": 46.96
-  },
-  {
-   "code": "NP",
-   "green_pct": 24.0,
-   "name": "Nepal",
-   "sites": 50,
-   "weighted_pct": 13.49
   },
   {
    "code": "PL",
@@ -2589,18 +2596,11 @@
    "weighted_pct": 12.86
   },
   {
-   "code": "KG",
-   "green_pct": 22.0,
-   "name": "Kyrgyzstan",
-   "sites": 50,
-   "weighted_pct": 9.33
-  },
-  {
    "code": "TZ",
    "green_pct": 22.0,
    "name": "Tanzania",
    "sites": 50,
-   "weighted_pct": 11.24
+   "weighted_pct": 10.94
   },
   {
    "code": "HK",
@@ -2617,11 +2617,18 @@
    "weighted_pct": 30.51
   },
   {
-   "code": "RW",
-   "green_pct": 18.0,
-   "name": "Rwanda",
+   "code": "KG",
+   "green_pct": 20.0,
+   "name": "Kyrgyzstan",
    "sites": 50,
-   "weighted_pct": 8.47
+   "weighted_pct": 9.06
+  },
+  {
+   "code": "KZ",
+   "green_pct": 18.0,
+   "name": "Kazakhstan",
+   "sites": 50,
+   "weighted_pct": 41.09
   },
   {
    "code": "JP",
@@ -2629,13 +2636,6 @@
    "name": "Japan",
    "sites": 50,
    "weighted_pct": 19.72
-  },
-  {
-   "code": "KZ",
-   "green_pct": 16.0,
-   "name": "Kazakhstan",
-   "sites": 50,
-   "weighted_pct": 40.09
   },
   {
    "code": "OM",
@@ -2646,10 +2646,17 @@
   },
   {
    "code": "UZ",
-   "green_pct": 14.0,
+   "green_pct": 16.0,
    "name": "Uzbekistan",
    "sites": 50,
-   "weighted_pct": 9.79
+   "weighted_pct": 10.16
+  },
+  {
+   "code": "BY",
+   "green_pct": 14.0,
+   "name": "Belarus",
+   "sites": 50,
+   "weighted_pct": 28.56
   },
   {
    "code": "VE",
@@ -2659,18 +2666,11 @@
    "weighted_pct": 15.4
   },
   {
-   "code": "BY",
-   "green_pct": 12.0,
-   "name": "Belarus",
-   "sites": 50,
-   "weighted_pct": 28.04
-  },
-  {
    "code": "ML",
-   "green_pct": 8.0,
+   "green_pct": 12.0,
    "name": "Mali",
    "sites": 50,
-   "weighted_pct": 4.24
+   "weighted_pct": 5.01
   },
   {
    "code": "GA",
@@ -2680,11 +2680,11 @@
    "weighted_pct": 27.09
   },
   {
-   "code": "TK",
+   "code": "DZ",
    "green_pct": 6.0,
-   "name": "Tokelau",
+   "name": "Algeria",
    "sites": 50,
-   "weighted_pct": 2.03
+   "weighted_pct": 25.29
   },
   {
    "code": "KR",
@@ -2694,11 +2694,11 @@
    "weighted_pct": 5.15
   },
   {
-   "code": "DZ",
+   "code": "TK",
    "green_pct": 6.0,
-   "name": "Algeria",
+   "name": "Tokelau",
    "sites": 50,
-   "weighted_pct": 25.29
+   "weighted_pct": 2.03
   },
   {
    "code": "CF",
@@ -2708,18 +2708,18 @@
    "weighted_pct": 1.34
   },
   {
-   "code": "IR",
-   "green_pct": 2.0,
-   "name": "Iran",
-   "sites": 50,
-   "weighted_pct": 0.42
-  },
-  {
    "code": "GQ",
    "green_pct": 2.0,
    "name": "Equatorial Guinea",
    "sites": 50,
    "weighted_pct": 0.79
+  },
+  {
+   "code": "IR",
+   "green_pct": 2.0,
+   "name": "Iran",
+   "sites": 50,
+   "weighted_pct": 0.42
   }
  ]
 }

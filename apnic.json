@@ -1,1864 +1,1871 @@
 {
  "economies": [
   {
-   "capable": 0.16,
+   "capable": 0.15,
    "code": "AD",
    "name": "Andorra",
-   "preferred": 0.15,
-   "samples": 44001
+   "preferred": 0.13,
+   "samples": 40113
   },
   {
-   "capable": 50.5,
+   "capable": 51.2,
    "code": "AE",
    "name": "United Arab Emirates",
-   "preferred": 48.24,
-   "samples": 1730991
+   "preferred": 48.8,
+   "samples": 1502552
   },
   {
-   "capable": 11.76,
+   "capable": 10.66,
    "code": "AF",
    "name": "Afghanistan",
-   "preferred": 11.27,
-   "samples": 623213
+   "preferred": 10.2,
+   "samples": 564776
   },
   {
-   "capable": 1.45,
+   "capable": 2.57,
    "code": "AG",
    "name": "Antigua and Barbuda",
-   "preferred": 1.4,
-   "samples": 64849
+   "preferred": 2.45,
+   "samples": 72048
   },
   {
-   "capable": 29.6,
+   "capable": 33.08,
    "code": "AI",
    "name": "Anguilla",
-   "preferred": 29.1,
-   "samples": 13036
+   "preferred": 32.58,
+   "samples": 9650
   },
   {
-   "capable": 8.39,
+   "capable": 9.21,
    "code": "AL",
    "name": "Albania",
-   "preferred": 5.78,
-   "samples": 1323478
+   "preferred": 6.6,
+   "samples": 1268532
   },
   {
-   "capable": 9.3,
+   "capable": 9.63,
    "code": "AM",
    "name": "Armenia",
-   "preferred": 8.77,
-   "samples": 1077221
+   "preferred": 9.23,
+   "samples": 967555
   },
   {
-   "capable": 15.07,
+   "capable": 15.65,
    "code": "AO",
    "name": "Angola",
-   "preferred": 14.54,
-   "samples": 1020469
+   "preferred": 14.96,
+   "samples": 1061258
   },
   {
-   "capable": 4.27,
-   "code": "AQ",
-   "name": "Antartica",
-   "preferred": 0.61,
-   "samples": 164
-  },
-  {
-   "capable": 34.51,
+   "capable": 34.7,
    "code": "AR",
    "name": "Argentina",
-   "preferred": 32.05,
-   "samples": 12629566
+   "preferred": 31.54,
+   "samples": 13781315
   },
   {
-   "capable": 2.08,
+   "capable": 2.89,
    "code": "AS",
    "name": "American Samoa",
-   "preferred": 2.0,
-   "samples": 23465
+   "preferred": 2.79,
+   "samples": 22113
   },
   {
-   "capable": 45.71,
+   "capable": 46.97,
    "code": "AT",
    "name": "Austria",
-   "preferred": 43.12,
-   "samples": 2093112
+   "preferred": 42.98,
+   "samples": 1917289
   },
   {
-   "capable": 49.27,
+   "capable": 52.45,
    "code": "AU",
    "name": "Australia",
-   "preferred": 45.47,
-   "samples": 5900281
+   "preferred": 46.85,
+   "samples": 6266638
   },
   {
-   "capable": 0.18,
+   "capable": 0.59,
    "code": "AW",
    "name": "Aruba",
-   "preferred": 0.16,
-   "samples": 49621
+   "preferred": 0.57,
+   "samples": 48946
   },
   {
-   "capable": 72.24,
+   "capable": 72.93,
    "code": "AX",
    "name": "Aland Islands",
-   "preferred": 71.18,
-   "samples": 11792
+   "preferred": 71.37,
+   "samples": 11676
   },
   {
-   "capable": 0.35,
+   "capable": 0.21,
    "code": "AZ",
    "name": "Azerbaijan",
-   "preferred": 0.31,
-   "samples": 1489169
+   "preferred": 0.18,
+   "samples": 1537518
   },
   {
-   "capable": 11.63,
+   "capable": 12.75,
    "code": "BA",
    "name": "Bosnia and Herzegovina",
-   "preferred": 10.96,
-   "samples": 806844
+   "preferred": 11.63,
+   "samples": 664349
   },
   {
-   "capable": 22.57,
+   "capable": 20.46,
    "code": "BB",
    "name": "Barbados",
-   "preferred": 22.21,
-   "samples": 239444
+   "preferred": 19.82,
+   "samples": 235599
   },
   {
-   "capable": 17.69,
+   "capable": 17.77,
    "code": "BD",
    "name": "Bangladesh",
-   "preferred": 17.43,
-   "samples": 8702005
+   "preferred": 17.54,
+   "samples": 8297502
   },
   {
-   "capable": 72.61,
+   "capable": 72.89,
    "code": "BE",
    "name": "Belgium",
-   "preferred": 70.61,
-   "samples": 3704439
+   "preferred": 70.65,
+   "samples": 3452176
   },
   {
-   "capable": 10.78,
+   "capable": 8.92,
    "code": "BF",
    "name": "Burkina Faso",
-   "preferred": 10.3,
-   "samples": 752748
+   "preferred": 8.54,
+   "samples": 961004
   },
   {
-   "capable": 24.83,
+   "capable": 24.82,
    "code": "BG",
    "name": "Bulgaria",
-   "preferred": 23.77,
-   "samples": 2356316
+   "preferred": 23.23,
+   "samples": 2107558
   },
   {
-   "capable": 19.58,
+   "capable": 19.92,
    "code": "BH",
    "name": "Bahrain",
-   "preferred": 19.09,
-   "samples": 398787
+   "preferred": 19.24,
+   "samples": 362721
   },
   {
-   "capable": 2.33,
+   "capable": 2.61,
    "code": "BI",
    "name": "Burundi",
-   "preferred": 2.29,
-   "samples": 165013
+   "preferred": 2.57,
+   "samples": 181782
   },
   {
-   "capable": 4.63,
+   "capable": 4.19,
    "code": "BJ",
    "name": "Benin",
-   "preferred": 4.45,
-   "samples": 832359
+   "preferred": 4.03,
+   "samples": 821330
   },
   {
-   "capable": 97.31,
+   "capable": 90.53,
    "code": "BL",
    "name": "Saint Barthelemy",
-   "preferred": 94.17,
-   "samples": 3313
+   "preferred": 87.55,
+   "samples": 3061
   },
   {
-   "capable": 22.09,
+   "capable": 16.67,
    "code": "BM",
    "name": "Bermuda",
-   "preferred": 21.43,
-   "samples": 43126
+   "preferred": 16.16,
+   "samples": 42135
   },
   {
-   "capable": 0.3,
+   "capable": 0.19,
    "code": "BN",
    "name": "Brunei Darussalam",
-   "preferred": 0.27,
-   "samples": 222732
+   "preferred": 0.16,
+   "samples": 197302
   },
   {
-   "capable": 45.51,
+   "capable": 44.35,
    "code": "BO",
    "name": "Bolivia",
-   "preferred": 45.14,
-   "samples": 2344612
+   "preferred": 43.92,
+   "samples": 2277328
   },
   {
-   "capable": 1.22,
+   "capable": 0.55,
    "code": "BQ",
    "name": "Bonaire, Sint Eustatius and Saba",
-   "preferred": 1.17,
-   "samples": 12008
+   "preferred": 0.52,
+   "samples": 17017
   },
   {
-   "capable": 60.56,
+   "capable": 61.86,
    "code": "BR",
    "name": "Brazil",
-   "preferred": 58.57,
-   "samples": 39353485
+   "preferred": 59.07,
+   "samples": 36300008
   },
   {
-   "capable": 40.94,
+   "capable": 40.55,
    "code": "BS",
    "name": "Bahamas",
-   "preferred": 39.24,
-   "samples": 170061
+   "preferred": 38.6,
+   "samples": 167705
   },
   {
-   "capable": 41.13,
+   "capable": 38.75,
    "code": "BT",
    "name": "Bhutan",
-   "preferred": 39.72,
-   "samples": 103012
+   "preferred": 36.71,
+   "samples": 130035
   },
   {
-   "capable": 8.0,
+   "capable": 8.03,
    "code": "BW",
    "name": "Botswana",
-   "preferred": 7.85,
-   "samples": 285413
+   "preferred": 7.86,
+   "samples": 240563
   },
   {
-   "capable": 14.98,
+   "capable": 15.71,
    "code": "BY",
    "name": "Belarus",
-   "preferred": 13.71,
-   "samples": 2910183
+   "preferred": 13.45,
+   "samples": 2706218
   },
   {
-   "capable": 41.94,
+   "capable": 41.09,
    "code": "BZ",
    "name": "Belize",
-   "preferred": 41.24,
-   "samples": 137876
+   "preferred": 40.34,
+   "samples": 124338
   },
   {
-   "capable": 47.07,
+   "capable": 50.12,
    "code": "CA",
    "name": "Canada",
-   "preferred": 43.44,
-   "samples": 15082407
+   "preferred": 43.27,
+   "samples": 14224265
   },
   {
-   "capable": 5.1,
+   "capable": 4.72,
    "code": "CD",
    "name": "Democratic Republic of the Congo",
-   "preferred": 5.02,
-   "samples": 3073094
+   "preferred": 4.65,
+   "samples": 2860492
   },
   {
-   "capable": 17.06,
+   "capable": 15.56,
    "code": "CF",
    "name": "Central African Republic",
-   "preferred": 16.59,
-   "samples": 53310
+   "preferred": 14.97,
+   "samples": 64160
   },
   {
-   "capable": 24.53,
+   "capable": 19.59,
    "code": "CG",
    "name": "Congo",
-   "preferred": 24.29,
-   "samples": 286839
+   "preferred": 19.38,
+   "samples": 305456
   },
   {
-   "capable": 48.61,
+   "capable": 46.39,
    "code": "CH",
    "name": "Switzerland",
-   "preferred": 47.71,
-   "samples": 2080674
+   "preferred": 45.58,
+   "samples": 1856329
   },
   {
-   "capable": 18.97,
+   "capable": 18.03,
    "code": "CI",
    "name": "Cote d'Ivoire",
-   "preferred": 18.34,
-   "samples": 3875289
+   "preferred": 17.24,
+   "samples": 3836034
   },
   {
-   "capable": 61.96,
+   "capable": 60.81,
    "code": "CK",
    "name": "Cook Islands",
-   "preferred": 60.94,
-   "samples": 7589
+   "preferred": 58.6,
+   "samples": 6805
   },
   {
-   "capable": 23.11,
+   "capable": 22.96,
    "code": "CL",
    "name": "Chile",
-   "preferred": 22.43,
-   "samples": 6105895
+   "preferred": 22.29,
+   "samples": 5297476
   },
   {
-   "capable": 1.9,
+   "capable": 1.93,
    "code": "CM",
    "name": "Cameroon",
-   "preferred": 1.74,
-   "samples": 1367070
+   "preferred": 1.77,
+   "samples": 1270891
   },
   {
-   "capable": 49.1,
+   "capable": 23.82,
    "code": "CN",
    "name": "China",
-   "preferred": 38.76,
-   "samples": 30888382
+   "preferred": 18.97,
+   "samples": 23400162
   },
   {
-   "capable": 22.66,
+   "capable": 25.61,
    "code": "CO",
    "name": "Colombia",
-   "preferred": 21.53,
-   "samples": 10088881
+   "preferred": 24.12,
+   "samples": 10132661
   },
   {
-   "capable": 13.72,
+   "capable": 14.73,
    "code": "CR",
    "name": "Costa Rica",
-   "preferred": 12.81,
-   "samples": 1446058
+   "preferred": 13.35,
+   "samples": 1267435
   },
   {
    "capable": 0.04,
    "code": "CU",
    "name": "Cuba",
-   "preferred": 0.03,
-   "samples": 409332
+   "preferred": 0.04,
+   "samples": 542421
   },
   {
-   "capable": 4.62,
+   "capable": 3.97,
    "code": "CV",
    "name": "Cape Verde",
-   "preferred": 4.53,
-   "samples": 86909
+   "preferred": 3.84,
+   "samples": 91410
   },
   {
-   "capable": 8.98,
+   "capable": 9.59,
    "code": "CW",
    "name": "Curacao",
-   "preferred": 8.94,
-   "samples": 98237
+   "preferred": 9.51,
+   "samples": 95803
   },
   {
-   "capable": 21.92,
+   "capable": 25.81,
    "code": "CY",
    "name": "Cyprus",
-   "preferred": 19.85,
-   "samples": 508241
+   "preferred": 22.74,
+   "samples": 343279
   },
   {
-   "capable": 38.58,
+   "capable": 40.37,
    "code": "CZ",
    "name": "Czech Republic",
-   "preferred": 34.65,
-   "samples": 2891127
+   "preferred": 35.02,
+   "samples": 2489954
   },
   {
-   "capable": 72.82,
+   "capable": 73.28,
    "code": "DE",
    "name": "Germany",
-   "preferred": 69.92,
-   "samples": 14008806
+   "preferred": 69.58,
+   "samples": 14126178
   },
   {
-   "capable": 0.17,
+   "capable": 0.14,
    "code": "DJ",
    "name": "Djibouti",
-   "preferred": 0.16,
-   "samples": 74799
+   "preferred": 0.13,
+   "samples": 82561
   },
   {
-   "capable": 30.07,
+   "capable": 34.98,
    "code": "DK",
    "name": "Denmark",
-   "preferred": 24.46,
-   "samples": 2531954
+   "preferred": 25.69,
+   "samples": 2247847
   },
   {
-   "capable": 40.18,
+   "capable": 40.8,
    "code": "DM",
    "name": "Dominica",
-   "preferred": 40.07,
-   "samples": 40751
+   "preferred": 40.52,
+   "samples": 36919
   },
   {
-   "capable": 39.64,
+   "capable": 40.12,
    "code": "DO",
    "name": "Dominican Republic",
-   "preferred": 38.23,
-   "samples": 1769901
+   "preferred": 38.2,
+   "samples": 1441637
   },
   {
-   "capable": 0.32,
+   "capable": 0.29,
    "code": "DZ",
    "name": "Algeria",
-   "preferred": 0.26,
-   "samples": 5236912
+   "preferred": 0.23,
+   "samples": 6632869
   },
   {
-   "capable": 38.73,
+   "capable": 38.95,
    "code": "EC",
    "name": "Ecuador",
-   "preferred": 38.24,
-   "samples": 3617894
+   "preferred": 38.39,
+   "samples": 3702864
   },
   {
-   "capable": 50.8,
+   "capable": 51.62,
    "code": "EE",
    "name": "Estonia",
-   "preferred": 46.79,
-   "samples": 396162
+   "preferred": 45.21,
+   "samples": 357986
   },
   {
-   "capable": 5.56,
+   "capable": 5.35,
    "code": "EG",
    "name": "Egypt",
-   "preferred": 5.4,
-   "samples": 12607070
+   "preferred": 5.11,
+   "samples": 11129324
   },
   {
-   "capable": 11.25,
+   "capable": 32.74,
    "code": "ER",
    "name": "Eritrea",
-   "preferred": 11.25,
-   "samples": 329
+   "preferred": 29.5,
+   "samples": 339
   },
   {
-   "capable": 12.2,
+   "capable": 13.55,
    "code": "ES",
    "name": "Spain",
-   "preferred": 10.32,
-   "samples": 12389955
+   "preferred": 10.34,
+   "samples": 11296945
   },
   {
-   "capable": 0.43,
+   "capable": 0.4,
    "code": "ET",
    "name": "Ethiopia",
-   "preferred": 0.41,
-   "samples": 1144210
+   "preferred": 0.38,
+   "samples": 1314114
   },
   {
-   "capable": 52.98,
+   "capable": 55.72,
    "code": "FI",
    "name": "Finland",
-   "preferred": 49.91,
-   "samples": 1804306
+   "preferred": 50.33,
+   "samples": 1660215
   },
   {
-   "capable": 42.92,
+   "capable": 42.91,
    "code": "FJ",
    "name": "Fiji",
-   "preferred": 41.96,
-   "samples": 170525
+   "preferred": 41.8,
+   "samples": 166120
   },
   {
-   "capable": 56.08,
+   "capable": 55.16,
    "code": "FK",
    "name": "Falkland Islands",
-   "preferred": 55.02,
-   "samples": 1612
+   "preferred": 53.33,
+   "samples": 2730
   },
   {
-   "capable": 23.4,
+   "capable": 23.85,
    "code": "FM",
    "name": "Micronesia (Federated States of)",
-   "preferred": 22.54,
-   "samples": 19988
+   "preferred": 23.25,
+   "samples": 23220
   },
   {
-   "capable": 0.86,
+   "capable": 0.37,
    "code": "FO",
    "name": "Faeroe Islands",
-   "preferred": 0.84,
-   "samples": 28257
+   "preferred": 0.32,
+   "samples": 22363
   },
   {
-   "capable": 84.59,
+   "capable": 86.08,
    "code": "FR",
    "name": "France",
-   "preferred": 83.31,
-   "samples": 21907644
+   "preferred": 83.96,
+   "samples": 21176024
   },
   {
-   "capable": 25.14,
+   "capable": 20.12,
    "code": "GA",
    "name": "Gabon",
-   "preferred": 24.3,
-   "samples": 243095
+   "preferred": 19.37,
+   "samples": 382520
   },
   {
-   "capable": 55.24,
+   "capable": 56.05,
    "code": "GB",
    "name": "United Kingdom of Great Britain and Northern Ireland",
-   "preferred": 53.5,
-   "samples": 14651810
+   "preferred": 53.37,
+   "samples": 13502685
   },
   {
-   "capable": 5.89,
+   "capable": 8.87,
    "code": "GD",
    "name": "Grenada",
-   "preferred": 5.82,
-   "samples": 72828
+   "preferred": 8.8,
+   "samples": 61208
   },
   {
-   "capable": 12.64,
+   "capable": 12.95,
    "code": "GE",
    "name": "Georgia",
-   "preferred": 12.33,
-   "samples": 1008772
+   "preferred": 12.53,
+   "samples": 819693
   },
   {
-   "capable": 43.22,
+   "capable": 35.19,
    "code": "GF",
    "name": "French Guiana",
-   "preferred": 42.1,
-   "samples": 81250
+   "preferred": 33.51,
+   "samples": 69871
   },
   {
-   "capable": 1.02,
+   "capable": 1.51,
    "code": "GG",
    "name": "Guernsey",
-   "preferred": 1.01,
-   "samples": 31713
+   "preferred": 1.48,
+   "samples": 25895
   },
   {
-   "capable": 1.96,
+   "capable": 2.01,
    "code": "GH",
    "name": "Ghana",
-   "preferred": 1.79,
-   "samples": 4121358
+   "preferred": 1.81,
+   "samples": 4846868
   },
   {
-   "capable": 0.2,
+   "capable": 0.26,
    "code": "GI",
    "name": "Gibraltar",
-   "preferred": 0.12,
-   "samples": 21955
+   "preferred": 0.24,
+   "samples": 17542
   },
   {
    "capable": 0.13,
    "code": "GL",
    "name": "Greenland",
-   "preferred": 0.12,
-   "samples": 46919
-  },
-  {
-   "capable": 0.4,
-   "code": "GM",
-   "name": "Gambia",
-   "preferred": 0.38,
-   "samples": 450475
-  },
-  {
-   "capable": 1.0,
-   "code": "GN",
-   "name": "Guinea",
-   "preferred": 0.98,
-   "samples": 1475807
-  },
-  {
-   "capable": 44.34,
-   "code": "GP",
-   "name": "Guadeloupe",
-   "preferred": 42.72,
-   "samples": 237371
-  },
-  {
-   "capable": 0.69,
-   "code": "GQ",
-   "name": "Equatorial Guinea",
-   "preferred": 0.64,
-   "samples": 53597
-  },
-  {
-   "capable": 58.84,
-   "code": "GR",
-   "name": "Greece",
-   "preferred": 57.55,
-   "samples": 2931943
-  },
-  {
-   "capable": 57.74,
-   "code": "GT",
-   "name": "Guatemala",
-   "preferred": 56.62,
-   "samples": 1218728
-  },
-  {
-   "capable": 1.43,
-   "code": "GU",
-   "name": "Guam",
-   "preferred": 1.37,
-   "samples": 88278
-  },
-  {
-   "capable": 12.56,
-   "code": "GW",
-   "name": "Guinea-Bissau",
-   "preferred": 12.41,
-   "samples": 31780
-  },
-  {
-   "capable": 27.29,
-   "code": "GY",
-   "name": "Guyana",
-   "preferred": 26.37,
-   "samples": 404724
-  },
-  {
-   "capable": 8.55,
-   "code": "HK",
-   "name": "Hong Kong Special Administrative Region of China",
-   "preferred": 2.66,
-   "samples": 4077207
-  },
-  {
-   "capable": 22.6,
-   "code": "HN",
-   "name": "Honduras",
-   "preferred": 21.92,
-   "samples": 867425
-  },
-  {
-   "capable": 6.05,
-   "code": "HR",
-   "name": "Croatia",
-   "preferred": 5.95,
-   "samples": 1312556
-  },
-  {
-   "capable": 9.26,
-   "code": "HT",
-   "name": "Haiti",
-   "preferred": 9.1,
-   "samples": 866352
-  },
-  {
-   "capable": 56.12,
-   "code": "HU",
-   "name": "Hungary",
-   "preferred": 53.04,
-   "samples": 3220059
-  },
-  {
-   "capable": 29.97,
-   "code": "ID",
-   "name": "Indonesia",
-   "preferred": 28.92,
-   "samples": 40700117
-  },
-  {
-   "capable": 47.88,
-   "code": "IE",
-   "name": "Ireland",
-   "preferred": 46.49,
-   "samples": 1463968
-  },
-  {
-   "capable": 66.23,
-   "code": "IL",
-   "name": "Israel",
-   "preferred": 59.94,
-   "samples": 2843624
-  },
-  {
-   "capable": 31.84,
-   "code": "IM",
-   "name": "Isle of Man",
-   "preferred": 31.15,
-   "samples": 53661
-  },
-  {
-   "capable": 76.82,
-   "code": "IN",
-   "name": "India",
-   "preferred": 73.86,
-   "samples": 113547372
-  },
-  {
-   "capable": 2.19,
-   "code": "IO",
-   "name": "British Indian Ocean Territory",
-   "preferred": 2.19,
-   "samples": 684
-  },
-  {
-   "capable": 1.28,
-   "code": "IQ",
-   "name": "Iraq",
-   "preferred": 1.22,
-   "samples": 6283612
-  },
-  {
-   "capable": 20.86,
-   "code": "IR",
-   "name": "Iran (Islamic Republic of)",
-   "preferred": 19.24,
-   "samples": 80407
-  },
-  {
-   "capable": 15.36,
-   "code": "IS",
-   "name": "Iceland",
-   "preferred": 13.6,
-   "samples": 171779
-  },
-  {
-   "capable": 20.16,
-   "code": "IT",
-   "name": "Italy",
-   "preferred": 18.14,
-   "samples": 13113841
-  },
-  {
-   "capable": 0.55,
-   "code": "JE",
-   "name": "Jersey",
-   "preferred": 0.53,
-   "samples": 54791
-  },
-  {
-   "capable": 17.59,
-   "code": "JM",
-   "name": "Jamaica",
-   "preferred": 17.3,
-   "samples": 715333
-  },
-  {
-   "capable": 20.39,
-   "code": "JO",
-   "name": "Jordan",
-   "preferred": 19.66,
-   "samples": 2313969
-  },
-  {
-   "capable": 63.56,
-   "code": "JP",
-   "name": "Japan",
-   "preferred": 59.53,
-   "samples": 98620958
-  },
-  {
-   "capable": 16.8,
-   "code": "KE",
-   "name": "Kenya",
-   "preferred": 16.6,
-   "samples": 3387408
-  },
-  {
-   "capable": 1.68,
-   "code": "KG",
-   "name": "Kyrgyzstan",
-   "preferred": 1.61,
-   "samples": 1079463
+   "preferred": 0.11,
+   "samples": 49333
   },
   {
    "capable": 0.46,
+   "code": "GM",
+   "name": "Gambia",
+   "preferred": 0.43,
+   "samples": 457813
+  },
+  {
+   "capable": 1.05,
+   "code": "GN",
+   "name": "Guinea",
+   "preferred": 1.03,
+   "samples": 1381301
+  },
+  {
+   "capable": 40.79,
+   "code": "GP",
+   "name": "Guadeloupe",
+   "preferred": 38.89,
+   "samples": 204530
+  },
+  {
+   "capable": 1.09,
+   "code": "GQ",
+   "name": "Equatorial Guinea",
+   "preferred": 1.03,
+   "samples": 52337
+  },
+  {
+   "capable": 59.69,
+   "code": "GR",
+   "name": "Greece",
+   "preferred": 58.14,
+   "samples": 2389773
+  },
+  {
+   "capable": 0.0,
+   "code": "GS",
+   "name": "South Georgia and South Sandwich Islands",
+   "preferred": 0.0,
+   "samples": 214
+  },
+  {
+   "capable": 57.45,
+   "code": "GT",
+   "name": "Guatemala",
+   "preferred": 56.25,
+   "samples": 1294592
+  },
+  {
+   "capable": 2.33,
+   "code": "GU",
+   "name": "Guam",
+   "preferred": 2.25,
+   "samples": 80781
+  },
+  {
+   "capable": 11.45,
+   "code": "GW",
+   "name": "Guinea-Bissau",
+   "preferred": 11.32,
+   "samples": 40839
+  },
+  {
+   "capable": 28.54,
+   "code": "GY",
+   "name": "Guyana",
+   "preferred": 27.59,
+   "samples": 418440
+  },
+  {
+   "capable": 4.17,
+   "code": "HK",
+   "name": "Hong Kong Special Administrative Region of China",
+   "preferred": 1.4,
+   "samples": 3974301
+  },
+  {
+   "capable": 23.05,
+   "code": "HN",
+   "name": "Honduras",
+   "preferred": 22.2,
+   "samples": 952819
+  },
+  {
+   "capable": 5.94,
+   "code": "HR",
+   "name": "Croatia",
+   "preferred": 5.81,
+   "samples": 958406
+  },
+  {
+   "capable": 9.08,
+   "code": "HT",
+   "name": "Haiti",
+   "preferred": 8.89,
+   "samples": 922376
+  },
+  {
+   "capable": 56.75,
+   "code": "HU",
+   "name": "Hungary",
+   "preferred": 52.73,
+   "samples": 2606674
+  },
+  {
+   "capable": 29.93,
+   "code": "ID",
+   "name": "Indonesia",
+   "preferred": 28.73,
+   "samples": 38257622
+  },
+  {
+   "capable": 47.81,
+   "code": "IE",
+   "name": "Ireland",
+   "preferred": 46.12,
+   "samples": 1226107
+  },
+  {
+   "capable": 68.94,
+   "code": "IL",
+   "name": "Israel",
+   "preferred": 58.62,
+   "samples": 2537352
+  },
+  {
+   "capable": 32.6,
+   "code": "IM",
+   "name": "Isle of Man",
+   "preferred": 31.84,
+   "samples": 41891
+  },
+  {
+   "capable": 79.45,
+   "code": "IN",
+   "name": "India",
+   "preferred": 77.36,
+   "samples": 119151851
+  },
+  {
+   "capable": 0.95,
+   "code": "IO",
+   "name": "British Indian Ocean Territory",
+   "preferred": 0.95,
+   "samples": 317
+  },
+  {
+   "capable": 1.92,
+   "code": "IQ",
+   "name": "Iraq",
+   "preferred": 1.83,
+   "samples": 5619267
+  },
+  {
+   "capable": 26.67,
+   "code": "IR",
+   "name": "Iran (Islamic Republic of)",
+   "preferred": 23.03,
+   "samples": 88467
+  },
+  {
+   "capable": 15.38,
+   "code": "IS",
+   "name": "Iceland",
+   "preferred": 12.4,
+   "samples": 133871
+  },
+  {
+   "capable": 21.29,
+   "code": "IT",
+   "name": "Italy",
+   "preferred": 18.5,
+   "samples": 12223485
+  },
+  {
+   "capable": 0.4,
+   "code": "JE",
+   "name": "Jersey",
+   "preferred": 0.4,
+   "samples": 42529
+  },
+  {
+   "capable": 17.73,
+   "code": "JM",
+   "name": "Jamaica",
+   "preferred": 17.4,
+   "samples": 617771
+  },
+  {
+   "capable": 20.55,
+   "code": "JO",
+   "name": "Jordan",
+   "preferred": 19.58,
+   "samples": 2325440
+  },
+  {
+   "capable": 65.78,
+   "code": "JP",
+   "name": "Japan",
+   "preferred": 59.72,
+   "samples": 94098825
+  },
+  {
+   "capable": 16.41,
+   "code": "KE",
+   "name": "Kenya",
+   "preferred": 16.24,
+   "samples": 2995648
+  },
+  {
+   "capable": 2.07,
+   "code": "KG",
+   "name": "Kyrgyzstan",
+   "preferred": 1.84,
+   "samples": 1224473
+  },
+  {
+   "capable": 0.44,
    "code": "KH",
    "name": "Cambodia",
-   "preferred": 0.42,
-   "samples": 1075551
+   "preferred": 0.4,
+   "samples": 1205964
   },
   {
-   "capable": 60.77,
+   "capable": 66.96,
    "code": "KI",
    "name": "Kiribati",
-   "preferred": 60.46,
-   "samples": 20187
+   "preferred": 66.5,
+   "samples": 19941
   },
   {
-   "capable": 0.45,
+   "capable": 0.33,
    "code": "KM",
    "name": "Comoros",
-   "preferred": 0.44,
-   "samples": 49342
+   "preferred": 0.32,
+   "samples": 55480
   },
   {
-   "capable": 0.59,
+   "capable": 0.22,
    "code": "KN",
    "name": "Saint Kitts and Nevis",
-   "preferred": 0.54,
-   "samples": 35284
+   "preferred": 0.21,
+   "samples": 30601
   },
   {
-   "capable": 30.63,
+   "capable": 32.54,
    "code": "KR",
    "name": "Republic of Korea",
-   "preferred": 28.42,
-   "samples": 15012497
+   "preferred": 27.58,
+   "samples": 14743527
   },
   {
-   "capable": 27.25,
+   "capable": 26.95,
    "code": "KW",
    "name": "Kuwait",
-   "preferred": 26.61,
-   "samples": 1082356
+   "preferred": 25.92,
+   "samples": 1076631
   },
   {
-   "capable": 1.86,
+   "capable": 4.82,
    "code": "KY",
    "name": "Cayman Islands",
-   "preferred": 1.82,
-   "samples": 33120
+   "preferred": 4.61,
+   "samples": 30636
   },
   {
-   "capable": 30.38,
+   "capable": 34.59,
    "code": "KZ",
    "name": "Kazakhstan",
-   "preferred": 28.2,
-   "samples": 6274170
+   "preferred": 32.22,
+   "samples": 5204361
   },
   {
-   "capable": 8.52,
+   "capable": 9.67,
    "code": "LA",
    "name": "Lao People's Democratic Republic",
-   "preferred": 8.36,
-   "samples": 743337
+   "preferred": 9.5,
+   "samples": 723950
   },
   {
-   "capable": 0.37,
+   "capable": 0.17,
    "code": "LB",
    "name": "Lebanon",
-   "preferred": 0.32,
-   "samples": 1875172
+   "preferred": 0.14,
+   "samples": 1722093
   },
   {
-   "capable": 13.21,
+   "capable": 14.92,
    "code": "LC",
    "name": "Saint Lucia",
-   "preferred": 13.1,
-   "samples": 89325
+   "preferred": 14.5,
+   "samples": 92346
   },
   {
-   "capable": 55.42,
+   "capable": 40.98,
    "code": "LI",
    "name": "Liechtenstein",
-   "preferred": 55.05,
-   "samples": 13610
+   "preferred": 39.51,
+   "samples": 12948
   },
   {
-   "capable": 61.43,
+   "capable": 61.52,
    "code": "LK",
    "name": "Sri Lanka",
-   "preferred": 60.89,
-   "samples": 1597950
+   "preferred": 60.84,
+   "samples": 1596557
   },
   {
-   "capable": 5.38,
+   "capable": 5.93,
    "code": "LR",
    "name": "Liberia",
-   "preferred": 5.07,
-   "samples": 545992
+   "preferred": 5.64,
+   "samples": 456106
   },
   {
-   "capable": 0.53,
+   "capable": 0.57,
    "code": "LS",
    "name": "Lesotho",
-   "preferred": 0.51,
-   "samples": 75308
+   "preferred": 0.56,
+   "samples": 63010
   },
   {
-   "capable": 31.01,
+   "capable": 32.14,
    "code": "LT",
    "name": "Lithuania",
-   "preferred": 27.22,
-   "samples": 802439
+   "preferred": 25.8,
+   "samples": 737322
   },
   {
-   "capable": 56.05,
+   "capable": 56.8,
    "code": "LU",
    "name": "Luxembourg",
-   "preferred": 54.92,
-   "samples": 200614
+   "preferred": 55.64,
+   "samples": 185182
   },
   {
-   "capable": 41.75,
+   "capable": 44.12,
    "code": "LV",
    "name": "Latvia",
-   "preferred": 38.74,
-   "samples": 785566
+   "preferred": 38.48,
+   "samples": 611393
   },
   {
-   "capable": 4.58,
+   "capable": 5.24,
    "code": "LY",
    "name": "Libya",
-   "preferred": 4.51,
-   "samples": 1637844
+   "preferred": 5.16,
+   "samples": 1358335
   },
   {
-   "capable": 3.82,
+   "capable": 4.14,
    "code": "MA",
    "name": "Morocco",
-   "preferred": 3.71,
-   "samples": 3641026
+   "preferred": 4.0,
+   "samples": 2863990
   },
   {
-   "capable": 6.42,
+   "capable": 10.03,
    "code": "MC",
    "name": "Monaco",
-   "preferred": 1.35,
-   "samples": 12177
+   "preferred": 0.65,
+   "samples": 12862
   },
   {
-   "capable": 19.13,
+   "capable": 18.44,
    "code": "MD",
    "name": "Republic of Moldova",
-   "preferred": 19.01,
-   "samples": 847490
+   "preferred": 18.33,
+   "samples": 813071
   },
   {
-   "capable": 0.07,
+   "capable": 0.1,
    "code": "ME",
    "name": "Montenegro",
-   "preferred": 0.07,
-   "samples": 305155
+   "preferred": 0.09,
+   "samples": 218557
   },
   {
-   "capable": 45.24,
+   "capable": 57.29,
    "code": "MF",
    "name": "Saint Martin (French part)",
-   "preferred": 44.42,
-   "samples": 7889
+   "preferred": 55.25,
+   "samples": 10145
   },
   {
-   "capable": 6.17,
+   "capable": 5.78,
    "code": "MG",
    "name": "Madagascar",
-   "preferred": 6.05,
-   "samples": 221447
+   "preferred": 5.65,
+   "samples": 212476
   },
   {
-   "capable": 37.43,
+   "capable": 50.08,
    "code": "MH",
    "name": "Marshall Islands",
-   "preferred": 36.68,
-   "samples": 12078
+   "preferred": 48.56,
+   "samples": 12575
   },
   {
-   "capable": 0.19,
+   "capable": 0.13,
    "code": "MK",
    "name": "North Macedonia",
-   "preferred": 0.17,
-   "samples": 637442
+   "preferred": 0.1,
+   "samples": 628240
   },
   {
-   "capable": 16.86,
+   "capable": 15.12,
    "code": "ML",
    "name": "Mali",
-   "preferred": 16.47,
-   "samples": 1108904
+   "preferred": 14.75,
+   "samples": 1496527
   },
   {
-   "capable": 7.66,
+   "capable": 6.9,
    "code": "MM",
    "name": "Myanmar",
-   "preferred": 7.51,
-   "samples": 705708
+   "preferred": 6.72,
+   "samples": 647982
   },
   {
-   "capable": 48.52,
+   "capable": 48.76,
    "code": "MN",
    "name": "Mongolia",
-   "preferred": 46.52,
-   "samples": 1097437
+   "preferred": 46.51,
+   "samples": 1101849
   },
   {
-   "capable": 46.47,
+   "capable": 46.62,
    "code": "MO",
    "name": "Macao Special Administrative Region of China",
-   "preferred": 42.12,
-   "samples": 297978
+   "preferred": 40.51,
+   "samples": 242127
   },
   {
-   "capable": 45.66,
+   "capable": 47.95,
    "code": "MP",
    "name": "Northern Mariana Islands",
-   "preferred": 44.51,
-   "samples": 5278
+   "preferred": 47.26,
+   "samples": 5969
   },
   {
-   "capable": 41.17,
+   "capable": 31.38,
    "code": "MQ",
    "name": "Martinique",
-   "preferred": 40.17,
-   "samples": 224604
+   "preferred": 30.25,
+   "samples": 181228
   },
   {
-   "capable": 4.87,
+   "capable": 5.29,
    "code": "MR",
    "name": "Mauritania",
-   "preferred": 4.81,
-   "samples": 364726
+   "preferred": 5.07,
+   "samples": 398337
   },
   {
-   "capable": 0.15,
+   "capable": 0.81,
+   "code": "MS",
+   "name": "Montserrat",
+   "preferred": 0.81,
+   "samples": 124
+  },
+  {
+   "capable": 0.18,
    "code": "MT",
    "name": "Malta",
-   "preferred": 0.12,
-   "samples": 155617
+   "preferred": 0.15,
+   "samples": 112819
   },
   {
-   "capable": 0.21,
+   "capable": 0.18,
    "code": "MU",
    "name": "Mauritius",
-   "preferred": 0.19,
-   "samples": 473766
+   "preferred": 0.14,
+   "samples": 396743
   },
   {
-   "capable": 16.73,
+   "capable": 17.46,
    "code": "MV",
    "name": "Maldives",
-   "preferred": 16.55,
-   "samples": 224921
+   "preferred": 17.26,
+   "samples": 226390
   },
   {
-   "capable": 1.06,
+   "capable": 1.35,
    "code": "MW",
    "name": "Malawi",
-   "preferred": 1.03,
-   "samples": 546747
+   "preferred": 1.31,
+   "samples": 468816
   },
   {
-   "capable": 57.47,
+   "capable": 57.35,
    "code": "MX",
    "name": "Mexico",
-   "preferred": 56.91,
-   "samples": 24148018
+   "preferred": 56.59,
+   "samples": 21976319
   },
   {
-   "capable": 72.79,
+   "capable": 73.91,
    "code": "MY",
    "name": "Malaysia",
-   "preferred": 71.7,
-   "samples": 8741455
+   "preferred": 72.22,
+   "samples": 8120722
   },
   {
-   "capable": 4.42,
+   "capable": 4.66,
    "code": "MZ",
    "name": "Mozambique",
-   "preferred": 4.34,
-   "samples": 766378
+   "preferred": 4.58,
+   "samples": 748873
   },
   {
    "capable": 0.1,
    "code": "NA",
    "name": "Namibia",
-   "preferred": 0.09,
-   "samples": 152257
+   "preferred": 0.08,
+   "samples": 150091
   },
   {
-   "capable": 12.0,
+   "capable": 9.43,
    "code": "NC",
    "name": "New Caledonia",
-   "preferred": 11.51,
-   "samples": 53670
+   "preferred": 8.82,
+   "samples": 75150
   },
   {
-   "capable": 12.48,
+   "capable": 11.53,
    "code": "NE",
    "name": "Niger",
-   "preferred": 12.1,
-   "samples": 365981
+   "preferred": 11.11,
+   "samples": 422773
   },
   {
-   "capable": 6.87,
+   "capable": 6.81,
    "code": "NG",
    "name": "Nigeria",
-   "preferred": 6.4,
-   "samples": 11940206
+   "preferred": 6.43,
+   "samples": 11286227
   },
   {
-   "capable": 34.92,
+   "capable": 36.58,
    "code": "NI",
    "name": "Nicaragua",
-   "preferred": 33.87,
-   "samples": 889362
+   "preferred": 35.3,
+   "samples": 859532
   },
   {
-   "capable": 52.77,
+   "capable": 53.27,
    "code": "NL",
    "name": "Netherlands",
-   "preferred": 50.99,
-   "samples": 5593847
+   "preferred": 51.22,
+   "samples": 5010632
   },
   {
-   "capable": 58.76,
+   "capable": 63.72,
    "code": "NO",
    "name": "Norway",
-   "preferred": 51.46,
-   "samples": 1883975
+   "preferred": 52.34,
+   "samples": 1753268
   },
   {
-   "capable": 59.41,
+   "capable": 61.49,
    "code": "NP",
    "name": "Nepal",
-   "preferred": 58.01,
-   "samples": 2520943
+   "preferred": 60.41,
+   "samples": 2649052
   },
   {
-   "capable": 43.06,
+   "capable": 45.29,
    "code": "NR",
    "name": "Nauru",
-   "preferred": 42.67,
-   "samples": 3084
+   "preferred": 43.28,
+   "samples": 5116
   },
   {
-   "capable": 6.01,
+   "capable": 25.39,
    "code": "NU",
    "name": "Niue",
-   "preferred": 5.83,
-   "samples": 1731
+   "preferred": 23.39,
+   "samples": 449
   },
   {
-   "capable": 33.35,
+   "capable": 34.18,
    "code": "NZ",
    "name": "New Zealand",
-   "preferred": 29.35,
-   "samples": 1848234
+   "preferred": 30.58,
+   "samples": 1738922
   },
   {
-   "capable": 30.45,
+   "capable": 32.52,
    "code": "OM",
    "name": "Oman",
-   "preferred": 29.65,
-   "samples": 1242270
+   "preferred": 31.36,
+   "samples": 1046122
   },
   {
-   "capable": 4.38,
+   "capable": 4.72,
    "code": "PA",
    "name": "Panama",
-   "preferred": 4.17,
-   "samples": 1170423
+   "preferred": 4.39,
+   "samples": 942414
   },
   {
-   "capable": 34.88,
+   "capable": 35.78,
    "code": "PE",
    "name": "Peru",
-   "preferred": 34.26,
-   "samples": 6134389
+   "preferred": 34.96,
+   "samples": 5336281
   },
   {
-   "capable": 16.57,
+   "capable": 9.96,
    "code": "PF",
    "name": "French Polynesia",
-   "preferred": 12.74,
-   "samples": 66959
+   "preferred": 9.79,
+   "samples": 58038
   },
   {
-   "capable": 26.89,
+   "capable": 27.66,
    "code": "PG",
    "name": "Papua New Guinea",
-   "preferred": 24.69,
-   "samples": 187414
+   "preferred": 27.34,
+   "samples": 169965
   },
   {
-   "capable": 22.07,
+   "capable": 22.19,
    "code": "PH",
    "name": "Philippines",
-   "preferred": 21.22,
-   "samples": 12906381
+   "preferred": 20.64,
+   "samples": 11456247
   },
   {
-   "capable": 23.97,
+   "capable": 24.19,
    "code": "PK",
    "name": "Pakistan",
-   "preferred": 23.19,
-   "samples": 12329014
-  },
-  {
-   "capable": 20.21,
-   "code": "PL",
-   "name": "Poland",
-   "preferred": 18.79,
-   "samples": 7045146
-  },
-  {
-   "capable": 0.32,
-   "code": "PM",
-   "name": "Saint Pierre and Miquelon",
-   "preferred": 0.32,
-   "samples": 3733
-  },
-  {
-   "capable": 56.51,
-   "code": "PR",
-   "name": "Puerto Rico",
-   "preferred": 53.32,
-   "samples": 958505
-  },
-  {
-   "capable": 0.62,
-   "code": "PS",
-   "name": "State of Palestine",
-   "preferred": 0.34,
-   "samples": 944202
-  },
-  {
-   "capable": 47.23,
-   "code": "PT",
-   "name": "Portugal",
-   "preferred": 46.37,
-   "samples": 4230590
-  },
-  {
-   "capable": 0.18,
-   "code": "PW",
-   "name": "Palau",
-   "preferred": 0.17,
-   "samples": 11084
-  },
-  {
-   "capable": 45.45,
-   "code": "PY",
-   "name": "Paraguay",
-   "preferred": 43.3,
-   "samples": 1303978
-  },
-  {
-   "capable": 52.74,
-   "code": "QA",
-   "name": "Qatar",
-   "preferred": 49.85,
-   "samples": 823319
-  },
-  {
-   "capable": 36.84,
-   "code": "RE",
-   "name": "Reunion",
-   "preferred": 36.04,
-   "samples": 366575
-  },
-  {
-   "capable": 34.98,
-   "code": "RO",
-   "name": "Romania",
-   "preferred": 34.64,
-   "samples": 3941656
-  },
-  {
-   "capable": 6.44,
-   "code": "RS",
-   "name": "Serbia",
-   "preferred": 6.13,
-   "samples": 2093079
-  },
-  {
-   "capable": 10.72,
-   "code": "RU",
-   "name": "Russian Federation",
-   "preferred": 7.44,
-   "samples": 61271
-  },
-  {
-   "capable": 8.72,
-   "code": "RW",
-   "name": "Rwanda",
-   "preferred": 8.61,
-   "samples": 538481
-  },
-  {
-   "capable": 74.97,
-   "code": "SA",
-   "name": "Saudi Arabia",
-   "preferred": 73.16,
-   "samples": 9303310
-  },
-  {
-   "capable": 14.86,
-   "code": "SB",
-   "name": "Solomon Islands",
-   "preferred": 14.63,
-   "samples": 27491
-  },
-  {
-   "capable": 4.59,
-   "code": "SC",
-   "name": "Seychelles",
-   "preferred": 1.94,
-   "samples": 109590
-  },
-  {
-   "capable": 8.99,
-   "code": "SD",
-   "name": "Sudan",
-   "preferred": 8.84,
-   "samples": 1125492
-  },
-  {
-   "capable": 38.71,
-   "code": "SE",
-   "name": "Sweden",
-   "preferred": 31.6,
-   "samples": 4238198
-  },
-  {
-   "capable": 22.02,
-   "code": "SG",
-   "name": "Singapore",
-   "preferred": 16.22,
-   "samples": 2415817
-  },
-  {
-   "capable": 27.78,
-   "code": "SH",
-   "name": "Saint Helena, Ascension, and Tristan da Cunha",
-   "preferred": 26.98,
-   "samples": 252
-  },
-  {
-   "capable": 9.01,
-   "code": "SI",
-   "name": "Slovenia",
-   "preferred": 8.88,
-   "samples": 491426
-  },
-  {
-   "capable": 14.88,
-   "code": "SK",
-   "name": "Slovakia",
-   "preferred": 13.81,
-   "samples": 1372918
-  },
-  {
-   "capable": 1.47,
-   "code": "SL",
-   "name": "Sierra Leone",
-   "preferred": 1.4,
-   "samples": 969281
-  },
-  {
-   "capable": 0.24,
-   "code": "SM",
-   "name": "San Marino",
-   "preferred": 0.04,
-   "samples": 15740
-  },
-  {
-   "capable": 32.97,
-   "code": "SN",
-   "name": "Senegal",
-   "preferred": 32.55,
-   "samples": 2689562
-  },
-  {
-   "capable": 0.46,
-   "code": "SO",
-   "name": "Somalia",
-   "preferred": 0.46,
-   "samples": 769260
-  },
-  {
-   "capable": 60.68,
-   "code": "SR",
-   "name": "Suriname",
-   "preferred": 59.72,
-   "samples": 228302
-  },
-  {
-   "capable": 26.16,
-   "code": "SS",
-   "name": "South Sudan",
-   "preferred": 25.72,
-   "samples": 87114
-  },
-  {
-   "capable": 6.18,
-   "code": "ST",
-   "name": "Sao Tome and Principe",
-   "preferred": 5.95,
-   "samples": 11448
-  },
-  {
-   "capable": 11.63,
-   "code": "SV",
-   "name": "El Salvador",
-   "preferred": 11.23,
-   "samples": 969941
-  },
-  {
-   "capable": 30.36,
-   "code": "SX",
-   "name": "Sint Maarten (Dutch part)",
-   "preferred": 29.38,
-   "samples": 23727
-  },
-  {
-   "capable": 0.67,
-   "code": "SY",
-   "name": "Syrian Arab Republic",
-   "preferred": 0.64,
-   "samples": 1876220
-  },
-  {
-   "capable": 2.52,
-   "code": "SZ",
-   "name": "Swaziland",
-   "preferred": 2.47,
-   "samples": 134687
-  },
-  {
-   "capable": 33.64,
-   "code": "TC",
-   "name": "Turks and Caicos Islands",
-   "preferred": 33.03,
-   "samples": 22068
-  },
-  {
-   "capable": 10.23,
-   "code": "TD",
-   "name": "Chad",
-   "preferred": 10.0,
-   "samples": 263821
-  },
-  {
-   "capable": 18.76,
-   "code": "TG",
-   "name": "Togo",
-   "preferred": 18.04,
-   "samples": 506167
-  },
-  {
-   "capable": 53.18,
-   "code": "TH",
-   "name": "Thailand",
-   "preferred": 51.54,
-   "samples": 13033451
-  },
-  {
-   "capable": 1.28,
-   "code": "TJ",
-   "name": "Tajikistan",
-   "preferred": 1.2,
-   "samples": 462947
-  },
-  {
-   "capable": 49.76,
-   "code": "TK",
-   "name": "Tokelau",
-   "preferred": 49.76,
-   "samples": 207
-  },
-  {
-   "capable": 8.3,
-   "code": "TL",
-   "name": "Timor-Leste",
-   "preferred": 8.04,
-   "samples": 89137
-  },
-  {
-   "capable": 2.13,
-   "code": "TM",
-   "name": "Turkmenistan",
-   "preferred": 1.57,
-   "samples": 3706
-  },
-  {
-   "capable": 29.29,
-   "code": "TN",
-   "name": "Tunisia",
-   "preferred": 28.23,
-   "samples": 3301917
-  },
-  {
-   "capable": 29.08,
-   "code": "TO",
-   "name": "Tonga",
-   "preferred": 28.06,
-   "samples": 18896
+   "preferred": 22.13,
+   "samples": 9645478
   },
   {
    "capable": 22.48,
+   "code": "PL",
+   "name": "Poland",
+   "preferred": 20.28,
+   "samples": 7485741
+  },
+  {
+   "capable": 0.09,
+   "code": "PM",
+   "name": "Saint Pierre and Miquelon",
+   "preferred": 0.09,
+   "samples": 4284
+  },
+  {
+   "capable": 70.36,
+   "code": "PR",
+   "name": "Puerto Rico",
+   "preferred": 64.73,
+   "samples": 920866
+  },
+  {
+   "capable": 0.88,
+   "code": "PS",
+   "name": "State of Palestine",
+   "preferred": 0.4,
+   "samples": 869481
+  },
+  {
+   "capable": 47.99,
+   "code": "PT",
+   "name": "Portugal",
+   "preferred": 46.98,
+   "samples": 4004106
+  },
+  {
+   "capable": 0.17,
+   "code": "PW",
+   "name": "Palau",
+   "preferred": 0.14,
+   "samples": 8636
+  },
+  {
+   "capable": 45.35,
+   "code": "PY",
+   "name": "Paraguay",
+   "preferred": 42.73,
+   "samples": 1382634
+  },
+  {
+   "capable": 55.04,
+   "code": "QA",
+   "name": "Qatar",
+   "preferred": 51.22,
+   "samples": 765670
+  },
+  {
+   "capable": 33.93,
+   "code": "RE",
+   "name": "Reunion",
+   "preferred": 31.83,
+   "samples": 283775
+  },
+  {
+   "capable": 35.68,
+   "code": "RO",
+   "name": "Romania",
+   "preferred": 35.34,
+   "samples": 3789587
+  },
+  {
+   "capable": 7.56,
+   "code": "RS",
+   "name": "Serbia",
+   "preferred": 7.32,
+   "samples": 2077681
+  },
+  {
+   "capable": 5.33,
+   "code": "RU",
+   "name": "Russian Federation",
+   "preferred": 3.24,
+   "samples": 45796
+  },
+  {
+   "capable": 7.8,
+   "code": "RW",
+   "name": "Rwanda",
+   "preferred": 7.69,
+   "samples": 511727
+  },
+  {
+   "capable": 74.75,
+   "code": "SA",
+   "name": "Saudi Arabia",
+   "preferred": 72.75,
+   "samples": 7145310
+  },
+  {
+   "capable": 14.81,
+   "code": "SB",
+   "name": "Solomon Islands",
+   "preferred": 14.56,
+   "samples": 26124
+  },
+  {
+   "capable": 7.29,
+   "code": "SC",
+   "name": "Seychelles",
+   "preferred": 1.59,
+   "samples": 121161
+  },
+  {
+   "capable": 8.81,
+   "code": "SD",
+   "name": "Sudan",
+   "preferred": 8.66,
+   "samples": 1055425
+  },
+  {
+   "capable": 44.68,
+   "code": "SE",
+   "name": "Sweden",
+   "preferred": 32.85,
+   "samples": 3995769
+  },
+  {
+   "capable": 22.78,
+   "code": "SG",
+   "name": "Singapore",
+   "preferred": 17.32,
+   "samples": 2346723
+  },
+  {
+   "capable": 37.78,
+   "code": "SH",
+   "name": "Saint Helena, Ascension, and Tristan da Cunha",
+   "preferred": 34.81,
+   "samples": 135
+  },
+  {
+   "capable": 9.07,
+   "code": "SI",
+   "name": "Slovenia",
+   "preferred": 8.92,
+   "samples": 362106
+  },
+  {
+   "capable": 16.13,
+   "code": "SK",
+   "name": "Slovakia",
+   "preferred": 14.42,
+   "samples": 1245491
+  },
+  {
+   "capable": 1.3,
+   "code": "SL",
+   "name": "Sierra Leone",
+   "preferred": 1.22,
+   "samples": 1083962
+  },
+  {
+   "capable": 0.16,
+   "code": "SM",
+   "name": "San Marino",
+   "preferred": 0.1,
+   "samples": 10227
+  },
+  {
+   "capable": 31.55,
+   "code": "SN",
+   "name": "Senegal",
+   "preferred": 31.01,
+   "samples": 2913575
+  },
+  {
+   "capable": 0.42,
+   "code": "SO",
+   "name": "Somalia",
+   "preferred": 0.41,
+   "samples": 748678
+  },
+  {
+   "capable": 62.11,
+   "code": "SR",
+   "name": "Suriname",
+   "preferred": 61.07,
+   "samples": 230850
+  },
+  {
+   "capable": 27.3,
+   "code": "SS",
+   "name": "South Sudan",
+   "preferred": 26.99,
+   "samples": 82813
+  },
+  {
+   "capable": 6.21,
+   "code": "ST",
+   "name": "Sao Tome and Principe",
+   "preferred": 5.7,
+   "samples": 12376
+  },
+  {
+   "capable": 12.69,
+   "code": "SV",
+   "name": "El Salvador",
+   "preferred": 12.2,
+   "samples": 867381
+  },
+  {
+   "capable": 26.01,
+   "code": "SX",
+   "name": "Sint Maarten (Dutch part)",
+   "preferred": 24.7,
+   "samples": 25783
+  },
+  {
+   "capable": 0.62,
+   "code": "SY",
+   "name": "Syrian Arab Republic",
+   "preferred": 0.58,
+   "samples": 1799879
+  },
+  {
+   "capable": 2.32,
+   "code": "SZ",
+   "name": "Swaziland",
+   "preferred": 2.27,
+   "samples": 109338
+  },
+  {
+   "capable": 37.42,
+   "code": "TC",
+   "name": "Turks and Caicos Islands",
+   "preferred": 36.25,
+   "samples": 17634
+  },
+  {
+   "capable": 9.02,
+   "code": "TD",
+   "name": "Chad",
+   "preferred": 8.68,
+   "samples": 340224
+  },
+  {
+   "capable": 15.78,
+   "code": "TG",
+   "name": "Togo",
+   "preferred": 15.12,
+   "samples": 502797
+  },
+  {
+   "capable": 54.14,
+   "code": "TH",
+   "name": "Thailand",
+   "preferred": 52.02,
+   "samples": 11222823
+  },
+  {
+   "capable": 1.13,
+   "code": "TJ",
+   "name": "Tajikistan",
+   "preferred": 1.06,
+   "samples": 524719
+  },
+  {
+   "capable": 26.35,
+   "code": "TK",
+   "name": "Tokelau",
+   "preferred": 23.35,
+   "samples": 167
+  },
+  {
+   "capable": 8.14,
+   "code": "TL",
+   "name": "Timor-Leste",
+   "preferred": 7.89,
+   "samples": 86452
+  },
+  {
+   "capable": 1.57,
+   "code": "TM",
+   "name": "Turkmenistan",
+   "preferred": 1.53,
+   "samples": 2483
+  },
+  {
+   "capable": 31.13,
+   "code": "TN",
+   "name": "Tunisia",
+   "preferred": 29.89,
+   "samples": 2778861
+  },
+  {
+   "capable": 31.61,
+   "code": "TO",
+   "name": "Tonga",
+   "preferred": 29.04,
+   "samples": 17155
+  },
+  {
+   "capable": 22.83,
    "code": "TR",
    "name": "Turkey",
-   "preferred": 21.45,
-   "samples": 15661383
+   "preferred": 21.64,
+   "samples": 15126292
   },
   {
-   "capable": 24.63,
+   "capable": 26.26,
    "code": "TT",
    "name": "Trinidad and Tobago",
-   "preferred": 24.52,
-   "samples": 827512
+   "preferred": 26.03,
+   "samples": 758924
   },
   {
-   "capable": 54.52,
+   "capable": 40.01,
    "code": "TV",
    "name": "Tuvalu",
-   "preferred": 54.09,
-   "samples": 2786
+   "preferred": 39.82,
+   "samples": 2657
   },
   {
-   "capable": 62.2,
+   "capable": 63.72,
    "code": "TW",
    "name": "Taiwan",
-   "preferred": 58.06,
-   "samples": 13985827
+   "preferred": 58.02,
+   "samples": 15602430
   },
   {
-   "capable": 0.52,
+   "capable": 0.51,
    "code": "TZ",
    "name": "United Republic of Tanzania",
    "preferred": 0.48,
-   "samples": 2827297
+   "samples": 2555086
   },
   {
-   "capable": 16.74,
+   "capable": 18.78,
    "code": "UA",
    "name": "Ukraine",
-   "preferred": 14.93,
-   "samples": 9245023
+   "preferred": 15.38,
+   "samples": 8814355
   },
   {
-   "capable": 2.22,
+   "capable": 2.26,
    "code": "UG",
    "name": "Uganda",
-   "preferred": 2.2,
-   "samples": 2216759
+   "preferred": 2.23,
+   "samples": 2012826
   },
   {
-   "capable": 65.24,
+   "capable": 69.02,
    "code": "US",
    "name": "United States of America",
    "preferred": 60.43,
-   "samples": 86941271
+   "samples": 77706198
   },
   {
-   "capable": 63.3,
+   "capable": 64.56,
    "code": "UY",
    "name": "Uruguay",
-   "preferred": 61.85,
-   "samples": 1248747
+   "preferred": 62.51,
+   "samples": 1135670
   },
   {
-   "capable": 8.21,
+   "capable": 7.59,
    "code": "UZ",
    "name": "Uzbekistan",
-   "preferred": 5.92,
-   "samples": 3493540
+   "preferred": 5.43,
+   "samples": 4223131
   },
   {
-   "capable": 1.65,
+   "capable": 1.2,
    "code": "VA",
    "name": "Holy See",
-   "preferred": 1.65,
-   "samples": 303
+   "preferred": 0.6,
+   "samples": 167
   },
   {
-   "capable": 14.72,
+   "capable": 15.47,
    "code": "VC",
    "name": "Saint Vincent and the Grenadines",
-   "preferred": 14.59,
-   "samples": 61002
+   "preferred": 15.17,
+   "samples": 53978
   },
   {
-   "capable": 10.74,
+   "capable": 10.59,
    "code": "VE",
    "name": "Venezuela",
-   "preferred": 10.57,
-   "samples": 7670369
+   "preferred": 10.44,
+   "samples": 8223076
   },
   {
-   "capable": 14.71,
+   "capable": 6.56,
    "code": "VG",
    "name": "British Virgin Islands",
-   "preferred": 14.36,
-   "samples": 23269
+   "preferred": 6.34,
+   "samples": 36644
   },
   {
-   "capable": 12.2,
+   "capable": 21.47,
    "code": "VI",
    "name": "United States Virgin Islands",
-   "preferred": 8.83,
-   "samples": 42227
+   "preferred": 11.65,
+   "samples": 33002
   },
   {
-   "capable": 64.79,
+   "capable": 66.17,
    "code": "VN",
    "name": "Vietnam",
-   "preferred": 62.96,
-   "samples": 25973562
+   "preferred": 63.69,
+   "samples": 26817287
   },
   {
-   "capable": 16.86,
+   "capable": 21.21,
    "code": "VU",
    "name": "Vanuatu",
-   "preferred": 16.67,
-   "samples": 1044
+   "preferred": 20.97,
+   "samples": 1259
   },
   {
-   "capable": 38.41,
+   "capable": 31.37,
    "code": "WF",
    "name": "Wallis and Futuna Islands",
-   "preferred": 37.03,
-   "samples": 5147
+   "preferred": 30.13,
+   "samples": 5987
   },
   {
-   "capable": 8.57,
+   "capable": 7.22,
    "code": "WS",
    "name": "Samoa",
-   "preferred": 8.45,
-   "samples": 35949
+   "preferred": 7.06,
+   "samples": 32390
   },
   {
-   "capable": 10.0,
+   "capable": 8.34,
    "code": "YE",
    "name": "Yemen",
-   "preferred": 9.65,
-   "samples": 329326
+   "preferred": 8.11,
+   "samples": 384139
   },
   {
-   "capable": 25.25,
+   "capable": 16.82,
    "code": "YT",
    "name": "Mayotte",
-   "preferred": 24.71,
-   "samples": 33459
+   "preferred": 16.27,
+   "samples": 25920
   },
   {
-   "capable": 4.61,
+   "capable": 4.9,
    "code": "ZA",
    "name": "South Africa",
-   "preferred": 4.45,
-   "samples": 4904038
+   "preferred": 4.73,
+   "samples": 4629495
   },
   {
-   "capable": 3.73,
+   "capable": 3.75,
    "code": "ZM",
    "name": "Zambia",
-   "preferred": 3.63,
-   "samples": 995275
+   "preferred": 3.66,
+   "samples": 880048
   },
   {
-   "capable": 26.14,
+   "capable": 25.26,
    "code": "ZW",
    "name": "Zimbabwe",
-   "preferred": 25.67,
-   "samples": 1074568
+   "preferred": 24.78,
+   "samples": 798087
   }
  ],
  "regions": [
   {
-   "capable": 52.43,
+   "capable": 54.35,
    "code": "XC",
    "name": "Americas",
-   "preferred": 49.83,
-   "samples": 167549364
+   "preferred": 50.05,
+   "samples": 159060094
   },
   {
-   "capable": 50.44,
-   "code": "XD",
-   "name": "Asia",
-   "preferred": 45.78,
-   "samples": 539934960
-  },
-  {
-   "capable": 44.26,
+   "capable": 46.67,
    "code": "XF",
    "name": "Oceania",
-   "preferred": 40.66,
-   "samples": 6918938
+   "preferred": 41.95,
+   "samples": 6558794
   },
   {
-   "capable": 38.54,
+   "capable": 46.45,
+   "code": "XD",
+   "name": "Asia",
+   "preferred": 43.07,
+   "samples": 513617278
+  },
+  {
+   "capable": 38.42,
    "code": "XE",
    "name": "Europe",
-   "preferred": 36.25,
-   "samples": 130932934
+   "preferred": 35.55,
+   "samples": 124095350
   },
   {
-   "capable": 6.85,
+   "capable": 6.7,
    "code": "XB",
    "name": "Africa",
-   "preferred": 6.62,
-   "samples": 104545539
+   "preferred": 6.45,
+   "samples": 99680620
   },
   {
-   "capable": 2.44,
+   "capable": 2.08,
    "code": "XG",
    "name": "Unclassified",
-   "preferred": 2.31,
-   "samples": 11456
+   "preferred": 1.66,
+   "samples": 14226
   }
  ],
  "subregions": [
   {
-   "capable": 71.8,
+   "capable": 72.45,
    "code": "QO",
    "name": "Western Europe",
-   "preferred": 69.72,
-   "samples": 36273301
+   "preferred": 69.68,
+   "samples": 34344383
   },
   {
-   "capable": 65.89,
+   "capable": 68.42,
    "code": "XT",
    "name": "Southern Asia",
-   "preferred": 63.36,
-   "samples": 177797545
+   "preferred": 66.33,
+   "samples": 169585792
   },
   {
-   "capable": 62.89,
+   "capable": 66.62,
    "code": "XQ",
    "name": "Northern America",
    "preferred": 58.22,
-   "samples": 63880264
+   "samples": 60477979
   },
   {
-   "capable": 51.94,
-   "code": "XO",
-   "name": "Central America",
-   "preferred": 51.32,
-   "samples": 26054905
-  },
-  {
-   "capable": 50.73,
+   "capable": 52.62,
    "code": "QM",
    "name": "Northern Europe",
-   "preferred": 47.75,
-   "samples": 22027545
+   "preferred": 47.86,
+   "samples": 20861635
   },
   {
-   "capable": 50.09,
-   "code": "XS",
-   "name": "Eastern Asia",
-   "preferred": 41.38,
-   "samples": 217785927
+   "capable": 51.97,
+   "code": "XO",
+   "name": "Central America",
+   "preferred": 51.16,
+   "samples": 24778058
   },
   {
-   "capable": 46.5,
+   "capable": 49.22,
    "code": "QP",
    "name": "Australia and New Zealand",
-   "preferred": 42.66,
-   "samples": 6182154
+   "preferred": 44.0,
+   "samples": 5856482
   },
   {
-   "capable": 45.37,
+   "capable": 46.43,
    "code": "XP",
    "name": "South America",
-   "preferred": 43.77,
-   "samples": 72329997
+   "preferred": 44.28,
+   "samples": 68779617
   },
   {
-   "capable": 37.42,
+   "capable": 37.82,
+   "code": "XS",
+   "name": "Eastern Asia",
+   "preferred": 32.14,
+   "samples": 206430786
+  },
+  {
+   "capable": 37.78,
    "code": "XU",
    "name": "South-Eastern Asia",
-   "preferred": 36.24,
-   "samples": 83283423
+   "preferred": 36.2,
+   "samples": 79381522
   },
   {
-   "capable": 27.75,
+   "capable": 28.06,
    "code": "QQ",
    "name": "Melanesia",
-   "preferred": 26.16,
-   "samples": 575501
+   "preferred": 27.56,
+   "samples": 549021
   },
   {
-   "capable": 26.4,
-   "code": "XV",
-   "name": "Western Asia",
-   "preferred": 25.36,
-   "samples": 50811898
-  },
-  {
-   "capable": 25.09,
+   "capable": 26.77,
    "code": "XN",
    "name": "Caribbean",
-   "preferred": 24.15,
-   "samples": 5284154
+   "preferred": 25.33,
+   "samples": 5024400
   },
   {
-   "capable": 19.5,
+   "capable": 26.65,
+   "code": "XV",
+   "name": "Western Asia",
+   "preferred": 25.35,
+   "samples": 48458922
+  },
+  {
+   "capable": 20.59,
    "code": "QN",
    "name": "Southern Europe",
-   "preferred": 17.9,
-   "samples": 24234166
+   "preferred": 18.19,
+   "samples": 22972659
   },
   {
-   "capable": 17.93,
+   "capable": 20.18,
    "code": "QR",
    "name": "Micronesia",
-   "preferred": 17.54,
-   "samples": 63516
+   "preferred": 19.75,
+   "samples": 60344
   },
   {
-   "capable": 17.59,
-   "code": "XW",
-   "name": "Eastern Europe",
-   "preferred": 15.14,
-   "samples": 48397873
-  },
-  {
-   "capable": 17.07,
-   "code": "QS",
-   "name": "Polynesia",
-   "preferred": 14.76,
-   "samples": 97719
-  },
-  {
-   "capable": 15.0,
+   "capable": 16.07,
    "code": "XR",
    "name": "Central Asia",
-   "preferred": 13.11,
-   "samples": 10256109
+   "preferred": 14.18,
+   "samples": 9760200
   },
   {
-   "capable": 9.59,
+   "capable": 15.43,
+   "code": "XW",
+   "name": "Eastern Europe",
+   "preferred": 13.11,
+   "samples": 45916631
+  },
+  {
+   "capable": 12.9,
+   "code": "QS",
+   "name": "Polynesia",
+   "preferred": 12.41,
+   "samples": 92903
+  },
+  {
+   "capable": 9.19,
    "code": "XL",
    "name": "Western Africa",
-   "preferred": 9.17,
-   "samples": 30601670
+   "preferred": 8.8,
+   "samples": 29175037
   },
   {
-   "capable": 7.88,
+   "capable": 7.36,
    "code": "XI",
    "name": "Middle Africa",
-   "preferred": 7.64,
-   "samples": 7625037
+   "preferred": 7.11,
+   "samples": 7293500
   },
   {
-   "capable": 6.23,
+   "capable": 6.29,
    "code": "XJ",
    "name": "Northern Africa",
-   "preferred": 6.05,
-   "samples": 31648939
+   "preferred": 6.06,
+   "samples": 30133666
   },
   {
-   "capable": 4.87,
+   "capable": 4.72,
    "code": "XH",
    "name": "Eastern Africa",
-   "preferred": 4.79,
-   "samples": 25690696
+   "preferred": 4.63,
+   "samples": 24550454
   },
   {
-   "capable": 4.45,
+   "capable": 4.7,
    "code": "XK",
    "name": "Southern Africa",
-   "preferred": 4.3,
-   "samples": 8979132
+   "preferred": 4.54,
+   "samples": 8527901
   }
  ],
  "url": "https://stats.labs.apnic.net/ipv6/",
  "world": {
-  "capable": 44.31,
+  "capable": 42.35,
   "code": "XA",
   "name": "World",
-  "preferred": 40.84,
-  "samples": 949882332
+  "preferred": 39.22,
+  "samples": 903012664
  }
 }

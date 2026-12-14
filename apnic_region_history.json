@@ -3933,9 +3933,29 @@
      "preferred": 40.97
     },
     {
-     "capable": 44.31,
-     "date": "2026-11-12",
-     "preferred": 40.84
+     "capable": 44.41,
+     "date": "2026-11-15",
+     "preferred": 40.8
+    },
+    {
+     "capable": 43.47,
+     "date": "2026-11-22",
+     "preferred": 39.87
+    },
+    {
+     "capable": 42.15,
+     "date": "2026-11-29",
+     "preferred": 38.76
+    },
+    {
+     "capable": 42.14,
+     "date": "2026-12-06",
+     "preferred": 38.84
+    },
+    {
+     "capable": 42.6,
+     "date": "2026-12-13",
+     "preferred": 39.4
     }
    ],
    "name": "World"
@@ -7873,9 +7893,29 @@
      "preferred": 6.53
     },
     {
+     "capable": 6.86,
+     "date": "2026-11-15",
+     "preferred": 6.64
+    },
+    {
      "capable": 6.85,
-     "date": "2026-11-12",
-     "preferred": 6.62
+     "date": "2026-11-22",
+     "preferred": 6.64
+    },
+    {
+     "capable": 6.81,
+     "date": "2026-11-29",
+     "preferred": 6.59
+    },
+    {
+     "capable": 6.75,
+     "date": "2026-12-06",
+     "preferred": 6.53
+    },
+    {
+     "capable": 6.71,
+     "date": "2026-12-13",
+     "preferred": 6.47
     }
    ],
    "name": "Africa"
@@ -11813,9 +11853,29 @@
      "preferred": 49.85
     },
     {
-     "capable": 52.43,
-     "date": "2026-11-12",
+     "capable": 52.65,
+     "date": "2026-11-15",
+     "preferred": 49.87
+    },
+    {
+     "capable": 53.04,
+     "date": "2026-11-22",
+     "preferred": 49.86
+    },
+    {
+     "capable": 53.33,
+     "date": "2026-11-29",
      "preferred": 49.83
+    },
+    {
+     "capable": 53.67,
+     "date": "2026-12-06",
+     "preferred": 49.86
+    },
+    {
+     "capable": 54.24,
+     "date": "2026-12-13",
+     "preferred": 50.03
     }
    ],
    "name": "Americas"
@@ -15753,9 +15813,29 @@
      "preferred": 46.01
     },
     {
-     "capable": 50.44,
-     "date": "2026-11-12",
-     "preferred": 45.78
+     "capable": 50.49,
+     "date": "2026-11-15",
+     "preferred": 45.69
+    },
+    {
+     "capable": 48.71,
+     "date": "2026-11-22",
+     "preferred": 44.06
+    },
+    {
+     "capable": 46.35,
+     "date": "2026-11-29",
+     "preferred": 42.2
+    },
+    {
+     "capable": 46.27,
+     "date": "2026-12-06",
+     "preferred": 42.4
+    },
+    {
+     "capable": 46.93,
+     "date": "2026-12-13",
+     "preferred": 43.41
     }
    ],
    "name": "Asia"
@@ -19693,9 +19773,29 @@
      "preferred": 36.36
     },
     {
-     "capable": 38.54,
-     "date": "2026-11-12",
-     "preferred": 36.25
+     "capable": 38.73,
+     "date": "2026-11-15",
+     "preferred": 36.32
+    },
+    {
+     "capable": 38.78,
+     "date": "2026-11-22",
+     "preferred": 36.26
+    },
+    {
+     "capable": 38.61,
+     "date": "2026-11-29",
+     "preferred": 36.03
+    },
+    {
+     "capable": 38.48,
+     "date": "2026-12-06",
+     "preferred": 35.74
+    },
+    {
+     "capable": 38.36,
+     "date": "2026-12-13",
+     "preferred": 35.48
     }
    ],
    "name": "Europe"
@@ -23633,9 +23733,29 @@
      "preferred": 40.28
     },
     {
-     "capable": 44.26,
-     "date": "2026-11-12",
-     "preferred": 40.66
+     "capable": 44.6,
+     "date": "2026-11-15",
+     "preferred": 40.95
+    },
+    {
+     "capable": 45.11,
+     "date": "2026-11-22",
+     "preferred": 41.32
+    },
+    {
+     "capable": 45.62,
+     "date": "2026-11-29",
+     "preferred": 41.65
+    },
+    {
+     "capable": 46.03,
+     "date": "2026-12-06",
+     "preferred": 41.83
+    },
+    {
+     "capable": 46.61,
+     "date": "2026-12-13",
+     "preferred": 41.99
     }
    ],
    "name": "Oceania"

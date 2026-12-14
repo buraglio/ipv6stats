@@ -1,7 +1,7 @@
 {
  "checked": 1000,
  "list_url": "https://tranco-list.eu/",
- "percentage": 41.1,
+ "percentage": 41.3,
  "top": [
   {
    "aaaa": true,
@@ -35,27 +35,27 @@
   },
   {
    "aaaa": true,
-   "domain": "gstatic.com",
+   "domain": "googleapis.com",
    "rank": 7
   },
   {
    "aaaa": true,
-   "domain": "googleapis.com",
+   "domain": "gstatic.com",
    "rank": 8
   },
   {
    "aaaa": true,
-   "domain": "microsoft.com",
+   "domain": "youtube.com",
    "rank": 9
   },
   {
    "aaaa": true,
-   "domain": "youtube.com",
+   "domain": "microsoft.com",
    "rank": 10
   },
   {
    "aaaa": false,
-   "domain": "hicloudcam.com",
+   "domain": "akamai.net",
    "rank": 11
   },
   {
@@ -65,7 +65,7 @@
   },
   {
    "aaaa": false,
-   "domain": "akamai.net",
+   "domain": "hicloudcam.com",
    "rank": 13
   },
   {
@@ -79,8 +79,8 @@
    "rank": 15
   },
   {
-   "aaaa": false,
-   "domain": "twitter.com",
+   "aaaa": true,
+   "domain": "centinel-analytica.com",
    "rank": 16
   },
   {
@@ -94,8 +94,8 @@
    "rank": 18
   },
   {
-   "aaaa": true,
-   "domain": "triplinkintl.com",
+   "aaaa": false,
+   "domain": "twitter.com",
    "rank": 19
   },
   {
@@ -105,27 +105,27 @@
   },
   {
    "aaaa": false,
-   "domain": "akadns.net",
+   "domain": "appsflyersdk.com",
    "rank": 21
   },
   {
    "aaaa": false,
-   "domain": "domaincontrol.com",
+   "domain": "akadns.net",
    "rank": 22
   },
   {
    "aaaa": true,
-   "domain": "googlevideo.com",
+   "domain": "mail.ru",
    "rank": 23
-  },
-  {
-   "aaaa": false,
-   "domain": "appsflyersdk.com",
-   "rank": 24
   },
   {
    "aaaa": true,
    "domain": "googletagmanager.com",
+   "rank": 24
+  },
+  {
+   "aaaa": true,
+   "domain": "googlevideo.com",
    "rank": 25
   },
   {
@@ -134,13 +134,13 @@
    "rank": 26
   },
   {
-   "aaaa": false,
-   "domain": "gtld-servers.net",
+   "aaaa": true,
+   "domain": "triplinkintl.com",
    "rank": 27
   },
   {
-   "aaaa": true,
-   "domain": "mail.ru",
+   "aaaa": false,
+   "domain": "domaincontrol.com",
    "rank": 28
   },
   {
@@ -149,168 +149,168 @@
    "rank": 29
   },
   {
-   "aaaa": true,
-   "domain": "sharepoint.com",
+   "aaaa": false,
+   "domain": "github.com",
    "rank": 30
-  },
-  {
-   "aaaa": true,
-   "domain": "office.com",
-   "rank": 31
-  },
-  {
-   "aaaa": true,
-   "domain": "live.com",
-   "rank": 32
   },
   {
    "aaaa": false,
    "domain": "aaplimg.com",
-   "rank": 33
-  },
-  {
-   "aaaa": false,
-   "domain": "github.com",
-   "rank": 34
-  },
-  {
-   "aaaa": false,
-   "domain": "trafficmanager.net",
-   "rank": 35
+   "rank": 31
   },
   {
    "aaaa": true,
-   "domain": "cloud.microsoft",
-   "rank": 36
-  },
-  {
-   "aaaa": false,
-   "domain": "lsrelayaccess.com",
-   "rank": 37
-  },
-  {
-   "aaaa": false,
-   "domain": "w2rt6byl5nf1opmc-a.com",
-   "rank": 38
-  },
-  {
-   "aaaa": true,
-   "domain": "shiabank.com",
-   "rank": 39
-  },
-  {
-   "aaaa": true,
-   "domain": "wikipedia.org",
-   "rank": 40
-  },
-  {
-   "aaaa": false,
-   "domain": "apple-dns.net",
-   "rank": 41
-  },
-  {
-   "aaaa": true,
-   "domain": "fastly.net",
-   "rank": 42
-  },
-  {
-   "aaaa": true,
-   "domain": "netflix.com",
-   "rank": 43
+   "domain": "office.com",
+   "rank": 32
   },
   {
    "aaaa": true,
    "domain": "dzen.ru",
-   "rank": 44
+   "rank": 33
+  },
+  {
+   "aaaa": true,
+   "domain": "sharepoint.com",
+   "rank": 34
+  },
+  {
+   "aaaa": false,
+   "domain": "gtld-servers.net",
+   "rank": 35
+  },
+  {
+   "aaaa": false,
+   "domain": "trafficmanager.net",
+   "rank": 36
+  },
+  {
+   "aaaa": true,
+   "domain": "wikipedia.org",
+   "rank": 37
+  },
+  {
+   "aaaa": true,
+   "domain": "live.com",
+   "rank": 38
+  },
+  {
+   "aaaa": true,
+   "domain": "cloud.microsoft",
+   "rank": 39
+  },
+  {
+   "aaaa": true,
+   "domain": "netflix.com",
+   "rank": 40
+  },
+  {
+   "aaaa": true,
+   "domain": "fastly.net",
+   "rank": 41
+  },
+  {
+   "aaaa": false,
+   "domain": "apple-dns.net",
+   "rank": 42
   },
   {
    "aaaa": false,
    "domain": "office.net",
-   "rank": 45
+   "rank": 43
   },
   {
    "aaaa": true,
    "domain": "whatsapp.net",
-   "rank": 46
-  },
-  {
-   "aaaa": true,
-   "domain": "bing.com",
-   "rank": 47
-  },
-  {
-   "aaaa": false,
-   "domain": "pv-cdn.net",
-   "rank": 48
-  },
-  {
-   "aaaa": false,
-   "domain": "x.com",
-   "rank": 49
-  },
-  {
-   "aaaa": true,
-   "domain": "googleusercontent.com",
-   "rank": 50
-  },
-  {
-   "aaaa": true,
-   "domain": "doubleclick.net",
-   "rank": 51
-  },
-  {
-   "aaaa": true,
-   "domain": "googlesyndication.com",
-   "rank": 52
-  },
-  {
-   "aaaa": true,
-   "domain": "youtu.be",
-   "rank": 53
-  },
-  {
-   "aaaa": false,
-   "domain": "windows.net",
-   "rank": 54
-  },
-  {
-   "aaaa": false,
-   "domain": "pinterest.com",
-   "rank": 55
-  },
-  {
-   "aaaa": true,
-   "domain": "icloud.com",
-   "rank": 56
-  },
-  {
-   "aaaa": true,
-   "domain": "myfritz.net",
-   "rank": 57
-  },
-  {
-   "aaaa": true,
-   "domain": "cloudflare.net",
-   "rank": 58
-  },
-  {
-   "aaaa": true,
-   "domain": "zoom.us",
-   "rank": 59
-  },
-  {
-   "aaaa": true,
-   "domain": "adobe.com",
-   "rank": 60
-  },
-  {
-   "aaaa": true,
-   "domain": "goo.gl",
-   "rank": 61
+   "rank": 44
   },
   {
    "aaaa": false,
    "domain": "h264.io",
+   "rank": 45
+  },
+  {
+   "aaaa": false,
+   "domain": "x.com",
+   "rank": 46
+  },
+  {
+   "aaaa": false,
+   "domain": "pv-cdn.net",
+   "rank": 47
+  },
+  {
+   "aaaa": true,
+   "domain": "bing.com",
+   "rank": 48
+  },
+  {
+   "aaaa": true,
+   "domain": "youtu.be",
+   "rank": 49
+  },
+  {
+   "aaaa": true,
+   "domain": "doubleclick.net",
+   "rank": 50
+  },
+  {
+   "aaaa": true,
+   "domain": "googleusercontent.com",
+   "rank": 51
+  },
+  {
+   "aaaa": false,
+   "domain": "windows.net",
+   "rank": 52
+  },
+  {
+   "aaaa": true,
+   "domain": "googlesyndication.com",
+   "rank": 53
+  },
+  {
+   "aaaa": false,
+   "domain": "pinterest.com",
+   "rank": 54
+  },
+  {
+   "aaaa": true,
+   "domain": "cloudflare.net",
+   "rank": 55
+  },
+  {
+   "aaaa": true,
+   "domain": "goo.gl",
+   "rank": 56
+  },
+  {
+   "aaaa": true,
+   "domain": "zoom.us",
+   "rank": 57
+  },
+  {
+   "aaaa": true,
+   "domain": "wa.me",
+   "rank": 58
+  },
+  {
+   "aaaa": true,
+   "domain": "icloud.com",
+   "rank": 59
+  },
+  {
+   "aaaa": true,
+   "domain": "whatsapp.com",
+   "rank": 60
+  },
+  {
+   "aaaa": true,
+   "domain": "wordpress.org",
+   "rank": 61
+  },
+  {
+   "aaaa": true,
+   "domain": "adobe.com",
    "rank": 62
   },
   {
@@ -320,77 +320,77 @@
   },
   {
    "aaaa": false,
-   "domain": "microsoftonline.com",
+   "domain": "gvt1.com",
    "rank": 64
   },
   {
    "aaaa": true,
-   "domain": "whatsapp.com",
+   "domain": "googledomains.com",
    "rank": 65
-  },
-  {
-   "aaaa": false,
-   "domain": "windowsupdate.com",
-   "rank": 66
-  },
-  {
-   "aaaa": true,
-   "domain": "wordpress.org",
-   "rank": 67
   },
   {
    "aaaa": true,
    "domain": "gandi.net",
-   "rank": 68
+   "rank": 66
+  },
+  {
+   "aaaa": true,
+   "domain": "myfritz.net",
+   "rank": 67
   },
   {
    "aaaa": true,
    "domain": "yahoo.com",
+   "rank": 68
+  },
+  {
+   "aaaa": false,
+   "domain": "microsoftonline.com",
    "rank": 69
   },
   {
    "aaaa": false,
-   "domain": "gvt1.com",
+   "domain": "windowsupdate.com",
    "rank": 70
   },
   {
-   "aaaa": true,
-   "domain": "wa.me",
+   "aaaa": false,
+   "domain": "lsrelayaccess.com",
    "rank": 71
   },
   {
    "aaaa": true,
-   "domain": "googledomains.com",
-   "rank": 72
-  },
-  {
-   "aaaa": true,
    "domain": "skype.com",
-   "rank": 73
-  },
-  {
-   "aaaa": true,
-   "domain": "edgekey.net",
-   "rank": 74
-  },
-  {
-   "aaaa": false,
-   "domain": "digicert.com",
-   "rank": 75
-  },
-  {
-   "aaaa": false,
-   "domain": "tiktokcdn.com",
-   "rank": 76
-  },
-  {
-   "aaaa": true,
-   "domain": "spotify.com",
-   "rank": 77
+   "rank": 72
   },
   {
    "aaaa": false,
    "domain": "a2z.com",
+   "rank": 73
+  },
+  {
+   "aaaa": false,
+   "domain": "tiktokcdn.com",
+   "rank": 74
+  },
+  {
+   "aaaa": true,
+   "domain": "edgekey.net",
+   "rank": 75
+  },
+  {
+   "aaaa": false,
+   "domain": "dotaplabs.net",
+   "rank": 76
+  },
+  {
+   "aaaa": false,
+   "domain": "digicert.com",
+   "rank": 77
+  },
+  {
+   "aaaa": true,
+   "domain": "spotify.com",
    "rank": 78
   },
   {
@@ -399,111 +399,111 @@
    "rank": 79
   },
   {
-   "aaaa": true,
-   "domain": "b-cdn.net",
+   "aaaa": false,
+   "domain": "amazonvideo.com",
    "rank": 80
   },
   {
    "aaaa": false,
-   "domain": "amazonvideo.com",
+   "domain": "roblox.com",
    "rank": 81
   },
   {
-   "aaaa": false,
-   "domain": "epicgames.com",
+   "aaaa": true,
+   "domain": "b-cdn.net",
    "rank": 82
   },
   {
    "aaaa": false,
-   "domain": "roblox.com",
+   "domain": "vimeo.com",
    "rank": 83
   },
   {
    "aaaa": false,
-   "domain": "vimeo.com",
+   "domain": "aws.dev",
    "rank": 84
   },
   {
    "aaaa": false,
-   "domain": "tiktokv.com",
+   "domain": "baidu.com",
    "rank": 85
   },
   {
    "aaaa": true,
-   "domain": "ntp.org",
+   "domain": "qq.com",
    "rank": 86
   },
   {
    "aaaa": false,
-   "domain": "aws.dev",
+   "domain": "cdninstagram.com",
    "rank": 87
   },
   {
    "aaaa": false,
-   "domain": "3gppnetwork.org",
+   "domain": "epicgames.com",
    "rank": 88
   },
   {
-   "aaaa": true,
-   "domain": "workers.dev",
+   "aaaa": false,
+   "domain": "supertms.com",
    "rank": 89
   },
   {
-   "aaaa": false,
-   "domain": "baidu.com",
+   "aaaa": true,
+   "domain": "ntp.org",
    "rank": 90
   },
   {
-   "aaaa": true,
-   "domain": "qq.com",
+   "aaaa": false,
+   "domain": "tiktokv.com",
    "rank": 91
   },
   {
-   "aaaa": true,
-   "domain": "blogspot.com",
+   "aaaa": false,
+   "domain": "3gppnetwork.org",
    "rank": 92
   },
   {
-   "aaaa": true,
-   "domain": "mozilla.org",
-   "rank": 93
-  },
-  {
    "aaaa": false,
-   "domain": "cdn77.org",
-   "rank": 94
+   "domain": "astrumu.io",
+   "rank": 93
   },
   {
    "aaaa": true,
    "domain": "nginx.org",
+   "rank": 94
+  },
+  {
+   "aaaa": true,
+   "domain": "mozilla.org",
    "rank": 95
   },
   {
    "aaaa": false,
-   "domain": "msn.com",
+   "domain": "cdn77.org",
    "rank": 96
   },
   {
-   "aaaa": true,
-   "domain": "t-online.de",
+   "aaaa": false,
+   "domain": "virginm.net",
    "rank": 97
   },
   {
    "aaaa": false,
-   "domain": "f5.com",
+   "domain": "intuit.com",
    "rank": 98
   },
   {
    "aaaa": false,
-   "domain": "wordpress.com",
+   "domain": "f5.com",
    "rank": 99
   },
   {
-   "aaaa": false,
-   "domain": "intuit.com",
+   "aaaa": true,
+   "domain": "blogspot.com",
    "rank": 100
   }
  ],
- "unresolved": 2,
- "with_aaaa": 410
+ "unresolved": 0,
+ "with_aaaa": 413
 }

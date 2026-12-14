@@ -14,5 +14,13 @@
    "cloud_hostnames": 66.1,
    "nist_web": 54.1
   }
+ },
+ {
+  "date": "2026-12-14",
+  "values": {
+   "tranco_aaaa": 41.3,
+   "cloud_hostnames": 66.1,
+   "nist_web": 54.1
+  }
  }
 ]
