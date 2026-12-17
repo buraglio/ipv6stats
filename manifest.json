@@ -1,7 +1,7 @@
 {
   "afrinic_delegations": {
     "error": "SSLError: HTTPSConnectionPool(host='ftp.afrinic.net', port=443): Max retries exceeded with url: /pub/stats/afrinic/delegated-afrinic-latest (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))",
-    "last_attempt": "2026-12-16T11:30:43+00:00",
+    "last_attempt": "2026-12-17T05:24:06+00:00",
     "last_success": "2026-11-14T05:50:20+00:00",
     "schema": 2,
     "status": "error",
@@ -57,32 +57,32 @@
   },
   "bgp_v6_ases": {
     "error": null,
-    "last_attempt": "2026-12-15T19:10:34+00:00",
-    "last_success": "2026-12-15T19:10:34+00:00",
+    "last_attempt": "2026-12-17T05:24:06+00:00",
+    "last_success": "2026-12-17T05:24:06+00:00",
     "schema": 1,
     "status": "ok",
     "ttl_seconds": 86400
   },
   "bgp_v6_summary": {
     "error": null,
-    "last_attempt": "2026-12-15T19:10:34+00:00",
-    "last_success": "2026-12-15T19:10:34+00:00",
+    "last_attempt": "2026-12-17T05:24:06+00:00",
+    "last_success": "2026-12-17T05:24:06+00:00",
     "schema": 1,
     "status": "ok",
     "ttl_seconds": 86400
   },
   "bgp_v6_table": {
     "error": null,
-    "last_attempt": "2026-12-15T19:10:34+00:00",
-    "last_success": "2026-12-15T19:10:34+00:00",
+    "last_attempt": "2026-12-17T05:24:06+00:00",
+    "last_success": "2026-12-17T05:24:06+00:00",
     "schema": 1,
     "status": "ok",
     "ttl_seconds": 86400
   },
   "cidr_report_aggregation": {
     "error": null,
-    "last_attempt": "2026-12-15T19:10:34+00:00",
-    "last_success": "2026-12-15T19:10:34+00:00",
+    "last_attempt": "2026-12-17T05:24:06+00:00",
+    "last_success": "2026-12-17T05:24:06+00:00",
     "schema": 1,
     "status": "ok",
     "ttl_seconds": 86400
@@ -257,8 +257,8 @@
   },
   "routeviews_collectors": {
     "error": null,
-    "last_attempt": "2026-12-15T19:10:34+00:00",
-    "last_success": "2026-12-15T19:10:34+00:00",
+    "last_attempt": "2026-12-17T05:24:06+00:00",
+    "last_success": "2026-12-17T05:24:06+00:00",
     "schema": 1,
     "status": "ok",
     "ttl_seconds": 86400
