@@ -4,11 +4,11 @@
   "BF": 21.0,
   "BI": 5.0,
   "BJ": 12.0,
-  "BW": 17.0,
+  "BW": 18.0,
   "CD": 35.0,
   "CG": 8.0,
   "CI": 44.0,
-  "CM": 15.0,
+  "CM": 14.0,
   "CV": 3.0,
   "DJ": 2.0,
   "DZ": 9,
@@ -17,10 +17,10 @@
   "GA": 7.0,
   "GH": 286.0,
   "GM": 9.0,
-  "GN": 10.0,
+  "GN": 11.0,
   "GQ": 3,
-  "GW": 2,
-  "KE": 158.0,
+  "GW": 2.0,
+  "KE": 167.0,
   "KM": 2,
   "LR": 6.0,
   "LS": 6.0,
@@ -44,18 +44,18 @@
   "SO": 11.0,
   "SS": 7.0,
   "ST": 1,
-  "SZ": 7.0,
+  "SZ": 8.0,
   "TD": 3.0,
   "TG": 6.0,
   "TN": 26.0,
   "TZ": 59.0,
   "UG": 27.0,
-  "ZA": 5284.08,
+  "ZA": 5282.08,
   "ZM": 10.0,
   "ZW": 14.0
  },
  "countries": 53,
- "file_date": "2026-11-12",
+ "file_date": "2026-12-18",
  "history": [
   {
    "blocks_32": 1.0,
@@ -126,40 +126,40 @@
    "year": 2020
   },
   {
-   "blocks_32": 9747.09,
+   "blocks_32": 9743.09,
    "year": 2021
   },
   {
-   "blocks_32": 10122.1,
+   "blocks_32": 10117.1,
    "year": 2022
   },
   {
-   "blocks_32": 10528.1,
+   "blocks_32": 10519.1,
    "year": 2023
   },
   {
-   "blocks_32": 10923.1,
+   "blocks_32": 10914.1,
    "year": 2024
   },
   {
-   "blocks_32": 11296.1,
+   "blocks_32": 11287.1,
    "year": 2025
   },
   {
-   "blocks_32": 11649.1,
+   "blocks_32": 11658.1,
    "year": 2026
   }
  ],
  "top_countries": [
   {
-   "blocks_32": 5284.08,
+   "blocks_32": 5282.08,
    "code": "ZA",
-   "share": 45.36
+   "share": 45.31
   },
   {
    "blocks_32": 4141.0,
    "code": "EG",
-   "share": 35.55
+   "share": 35.52
   },
   {
    "blocks_32": 288.0,
@@ -169,12 +169,12 @@
   {
    "blocks_32": 286.0,
    "code": "GH",
-   "share": 2.46
+   "share": 2.45
   },
   {
    "blocks_32": 271.0,
    "code": "MA",
-   "share": 2.33
+   "share": 2.32
   },
   {
    "blocks_32": 266.0,
@@ -187,9 +187,9 @@
    "share": 2.23
   },
   {
-   "blocks_32": 158.0,
+   "blocks_32": 167.0,
    "code": "KE",
-   "share": 1.36
+   "share": 1.43
   },
   {
    "blocks_32": 133.01,
@@ -202,6 +202,6 @@
    "share": 0.51
   }
  ],
- "total_blocks_32": 11649.1,
+ "total_blocks_32": 11658.1,
  "url": "https://ftp.afrinic.net/pub/stats/afrinic/delegated-afrinic-latest"
 }
