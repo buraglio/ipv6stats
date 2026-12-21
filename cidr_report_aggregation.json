@@ -1,12 +1,12 @@
 {
  "ases": [
   {
-   "aggregated": 1150,
+   "aggregated": 683,
    "asn": 9808,
-   "gain": 6033,
-   "gain_pct": 84.0,
+   "gain": 6499,
+   "gain_pct": 90.5,
    "name": "CHINAMOBILE-CN - China Mobile Communications Group Co., Ltd.",
-   "now": 7183
+   "now": 7182
   },
   {
    "aggregated": 6,
@@ -25,28 +25,36 @@
    "now": 3772
   },
   {
-   "aggregated": 723,
+   "aggregated": 740,
    "asn": 11172,
-   "gain": 3021,
-   "gain_pct": 80.7,
+   "gain": 3005,
+   "gain_pct": 80.2,
    "name": "AS11172 - Alestra, S. de R.L. de C.V.",
-   "now": 3744
+   "now": 3745
   },
   {
-   "aggregated": 847,
+   "aggregated": 867,
    "asn": 45609,
-   "gain": 2733,
-   "gain_pct": 76.3,
+   "gain": 2712,
+   "gain_pct": 75.8,
    "name": "BHARTI-MOBILITY-AS-AP - Bharti Airtel Ltd. AS for GPRS Service",
-   "now": 3580
+   "now": 3579
   },
   {
-   "aggregated": 3872,
+   "aggregated": 873,
+   "asn": 4538,
+   "gain": 2696,
+   "gain_pct": 75.5,
+   "name": "ERX-CERNET-BKB - China Education and Research Network Center",
+   "now": 3569
+  },
+  {
+   "aggregated": 3697,
    "asn": 16509,
-   "gain": 2455,
-   "gain_pct": 38.8,
+   "gain": 2628,
+   "gain_pct": 41.5,
    "name": "AMAZON-02 - Amazon.com, Inc.",
-   "now": 6327
+   "now": 6325
   },
   {
    "aggregated": 40,
@@ -65,10 +73,10 @@
    "now": 2221
   },
   {
-   "aggregated": 200,
+   "aggregated": 210,
    "asn": 39891,
-   "gain": 2195,
-   "gain_pct": 91.6,
+   "gain": 2185,
+   "gain_pct": 91.2,
    "name": "ALJAWWALSTC-AS Saudi Telecom Company JSC",
    "now": 2395
   },
@@ -81,10 +89,10 @@
    "now": 2135
   },
   {
-   "aggregated": 48,
+   "aggregated": 46,
    "asn": 56046,
-   "gain": 1555,
-   "gain_pct": 97.0,
+   "gain": 1557,
+   "gain_pct": 97.1,
    "name": "CMNET-Jiangsu-AP - China Mobile communications corporation",
    "now": 1603
   },
@@ -105,20 +113,12 @@
    "now": 1637
   },
   {
-   "aggregated": 398,
+   "aggregated": 458,
    "asn": 36992,
-   "gain": 1318,
-   "gain_pct": 76.8,
+   "gain": 1258,
+   "gain_pct": 73.3,
    "name": "ETISALAT MISR - ETISALAT MISR",
    "now": 1716
-  },
-  {
-   "aggregated": 28,
-   "asn": 12479,
-   "gain": 1317,
-   "gain_pct": 97.9,
-   "name": "UNI2-AS Orange Espagne SA",
-   "now": 1345
   },
   {
    "aggregated": 21,
@@ -145,12 +145,12 @@
    "now": 1272
   },
   {
-   "aggregated": 218,
+   "aggregated": 230,
    "asn": 25019,
-   "gain": 1194,
-   "gain_pct": 84.6,
+   "gain": 1181,
+   "gain_pct": 83.7,
    "name": "SAUDINETSTC-AS Saudi Telecom Company JSC",
-   "now": 1412
+   "now": 1411
   },
   {
    "aggregated": 92,
@@ -169,12 +169,20 @@
    "now": 1043
   },
   {
-   "aggregated": 414,
+   "aggregated": 418,
    "asn": 38266,
-   "gain": 981,
-   "gain_pct": 70.3,
+   "gain": 977,
+   "gain_pct": 70.0,
    "name": "VIL-AS-AP - Vodafone Idea Ltd",
    "now": 1395
+  },
+  {
+   "aggregated": 283,
+   "asn": 45271,
+   "gain": 973,
+   "gain_pct": 77.5,
+   "name": "VIL-AS-AP - Vodafone Idea Ltd",
+   "now": 1256
   },
   {
    "aggregated": 150,
@@ -185,28 +193,20 @@
    "now": 1117
   },
   {
-   "aggregated": 291,
-   "asn": 45271,
-   "gain": 965,
-   "gain_pct": 76.8,
-   "name": "VIL-AS-AP - Vodafone Idea Ltd",
-   "now": 1256
-  },
-  {
-   "aggregated": 284,
+   "aggregated": 285,
    "asn": 9829,
-   "gain": 933,
-   "gain_pct": 76.7,
+   "gain": 932,
+   "gain_pct": 76.6,
    "name": "BSNL-NIB - National Internet Backbone",
    "now": 1217
   },
   {
-   "aggregated": 1570,
+   "aggregated": 1568,
    "asn": 20115,
-   "gain": 873,
-   "gain_pct": 35.7,
+   "gain": 874,
+   "gain_pct": 35.8,
    "name": "CHARTER-20115 - Charter Communications LLC",
-   "now": 2443
+   "now": 2442
   },
   {
    "aggregated": 614,
@@ -217,10 +217,18 @@
    "now": 1473
   },
   {
-   "aggregated": 481,
+   "aggregated": 520,
+   "asn": 12479,
+   "gain": 825,
+   "gain_pct": 61.3,
+   "name": "UNI2-AS Orange Espagne SA",
+   "now": 1345
+  },
+  {
+   "aggregated": 506,
    "asn": 30036,
-   "gain": 826,
-   "gain_pct": 63.2,
+   "gain": 801,
+   "gain_pct": 61.3,
    "name": "MEDIACOM-ENTERPRISE-BUSINESS - Mediacom Communications Corp",
    "now": 1307
   },
@@ -231,22 +239,14 @@
    "gain_pct": 83.3,
    "name": "CHINA169-BJ - China Unicom Beijing Province Network",
    "now": 915
-  },
-  {
-   "aggregated": 911,
-   "asn": 6167,
-   "gain": 759,
-   "gain_pct": 45.4,
-   "name": "CELLCO-PART - Verizon Business",
-   "now": 1670
   }
  ],
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "table": {
-  "aggregated": 130197,
-  "gain": 140643,
-  "gain_pct": 51.9,
-  "now": 270840
+  "aggregated": 129737,
+  "gain": 141324,
+  "gain_pct": 52.1,
+  "now": 271061
  },
  "url": "https://www.cidr-report.org/v6/as2.0/"
 }

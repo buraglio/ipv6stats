@@ -52,13 +52,13 @@
   },
   {
    "length": 29,
-   "prefixes": 5885,
-   "share": 2.17
+   "prefixes": 5926,
+   "share": 2.19
   },
   {
    "length": 30,
-   "prefixes": 816,
-   "share": 0.3
+   "prefixes": 780,
+   "share": 0.29
   },
   {
    "length": 31,
@@ -67,87 +67,87 @@
   },
   {
    "length": 32,
-   "prefixes": 27471,
+   "prefixes": 27478,
    "share": 10.14
   },
   {
    "length": 33,
-   "prefixes": 5829,
+   "prefixes": 5823,
    "share": 2.15
   },
   {
    "length": 34,
-   "prefixes": 5441,
+   "prefixes": 5453,
    "share": 2.01
   },
   {
    "length": 35,
-   "prefixes": 1898,
+   "prefixes": 1910,
    "share": 0.7
   },
   {
    "length": 36,
-   "prefixes": 9869,
+   "prefixes": 9876,
    "share": 3.64
   },
   {
    "length": 37,
-   "prefixes": 1447,
+   "prefixes": 1449,
    "share": 0.53
   },
   {
    "length": 38,
-   "prefixes": 2827,
+   "prefixes": 2825,
    "share": 1.04
   },
   {
    "length": 39,
-   "prefixes": 1977,
+   "prefixes": 1982,
    "share": 0.73
   },
   {
    "length": 40,
-   "prefixes": 25283,
+   "prefixes": 25301,
    "share": 9.34
   },
   {
    "length": 41,
-   "prefixes": 1928,
-   "share": 0.71
+   "prefixes": 1941,
+   "share": 0.72
   },
   {
    "length": 42,
-   "prefixes": 3000,
+   "prefixes": 3002,
    "share": 1.11
   },
   {
    "length": 43,
-   "prefixes": 1541,
+   "prefixes": 1542,
    "share": 0.57
   },
   {
    "length": 44,
-   "prefixes": 26851,
+   "prefixes": 26854,
    "share": 9.91
   },
   {
    "length": 45,
-   "prefixes": 4720,
+   "prefixes": 4724,
    "share": 1.74
   },
   {
    "length": 46,
-   "prefixes": 6380,
+   "prefixes": 6384,
    "share": 2.36
   },
   {
    "length": 47,
-   "prefixes": 10210,
+   "prefixes": 10208,
    "share": 3.77
   },
   {
    "length": 48,
-   "prefixes": 126742,
+   "prefixes": 126827,
    "share": 46.8
   },
   {
@@ -167,7 +167,7 @@
   },
   {
    "length": 64,
-   "prefixes": 35,
+   "prefixes": 34,
    "share": 0.01
   },
   {
@@ -181,16 +181,16 @@
    "share": 0.0
   }
  ],
- "report_date": "2026-12-20",
+ "report_date": "2026-12-21",
  "stats": {
-  "address_space_prefix": 14.6172,
-  "average_as_path_length": 4.9015,
-  "average_prefix_length": 43.0809,
-  "fib_entries": 270840,
-  "origin_only_ases": 31854,
-  "rib_entries": 1041465,
-  "transit_only_ases": 371,
-  "unique_ases": 38457
+  "address_space_prefix": 14.6156,
+  "average_as_path_length": 4.9048,
+  "average_prefix_length": 43.0806,
+  "fib_entries": 271009,
+  "origin_only_ases": 31855,
+  "rib_entries": 1042111,
+  "transit_only_ases": 374,
+  "unique_ases": 38467
  },
  "url": "https://bgp.potaroo.net/v6/as2.0/index.html"
 }
