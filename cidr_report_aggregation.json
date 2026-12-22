@@ -33,26 +33,26 @@
    "now": 3745
   },
   {
-   "aggregated": 867,
+   "aggregated": 870,
    "asn": 45609,
-   "gain": 2712,
-   "gain_pct": 75.8,
+   "gain": 2714,
+   "gain_pct": 75.7,
    "name": "BHARTI-MOBILITY-AS-AP - Bharti Airtel Ltd. AS for GPRS Service",
-   "now": 3579
+   "now": 3584
   },
   {
    "aggregated": 873,
    "asn": 4538,
-   "gain": 2696,
-   "gain_pct": 75.5,
+   "gain": 2698,
+   "gain_pct": 75.6,
    "name": "ERX-CERNET-BKB - China Education and Research Network Center",
-   "now": 3569
+   "now": 3571
   },
   {
-   "aggregated": 3697,
+   "aggregated": 3718,
    "asn": 16509,
-   "gain": 2628,
-   "gain_pct": 41.5,
+   "gain": 2607,
+   "gain_pct": 41.2,
    "name": "AMAZON-02 - Amazon.com, Inc.",
    "now": 6325
   },
@@ -65,20 +65,20 @@
    "now": 2397
   },
   {
-   "aggregated": 13,
-   "asn": 32098,
-   "gain": 2208,
-   "gain_pct": 99.4,
-   "name": "TRANSTELCO-INC - Transtelco Inc",
-   "now": 2221
-  },
-  {
-   "aggregated": 210,
+   "aggregated": 173,
    "asn": 39891,
-   "gain": 2185,
-   "gain_pct": 91.2,
+   "gain": 2222,
+   "gain_pct": 92.8,
    "name": "ALJAWWALSTC-AS Saudi Telecom Company JSC",
    "now": 2395
+  },
+  {
+   "aggregated": 19,
+   "asn": 32098,
+   "gain": 2204,
+   "gain_pct": 99.1,
+   "name": "TRANSTELCO-INC - Transtelco Inc",
+   "now": 2223
   },
   {
    "aggregated": 27,
@@ -99,10 +99,10 @@
   {
    "aggregated": 54,
    "asn": 22773,
-   "gain": 1415,
+   "gain": 1424,
    "gain_pct": 96.3,
    "name": "ASN-CXA-ALL-CCI-22773-RDC - Cox Communications, LLC",
-   "now": 1469
+   "now": 1478
   },
   {
    "aggregated": 241,
@@ -145,20 +145,20 @@
    "now": 1272
   },
   {
-   "aggregated": 230,
+   "aggregated": 217,
    "asn": 25019,
-   "gain": 1181,
-   "gain_pct": 83.7,
+   "gain": 1194,
+   "gain_pct": 84.6,
    "name": "SAUDINETSTC-AS Saudi Telecom Company JSC",
    "now": 1411
   },
   {
-   "aggregated": 92,
+   "aggregated": 95,
    "asn": 26611,
-   "gain": 1130,
-   "gain_pct": 92.5,
+   "gain": 1141,
+   "gain_pct": 92.3,
    "name": "AS26611 - COMUNICACION CELULAR S.A. COMCEL S.A.",
-   "now": 1222
+   "now": 1236
   },
   {
    "aggregated": 4,
@@ -169,20 +169,20 @@
    "now": 1043
   },
   {
-   "aggregated": 418,
-   "asn": 38266,
-   "gain": 977,
-   "gain_pct": 70.0,
-   "name": "VIL-AS-AP - Vodafone Idea Ltd",
-   "now": 1395
-  },
-  {
    "aggregated": 283,
    "asn": 45271,
    "gain": 973,
    "gain_pct": 77.5,
    "name": "VIL-AS-AP - Vodafone Idea Ltd",
    "now": 1256
+  },
+  {
+   "aggregated": 426,
+   "asn": 38266,
+   "gain": 972,
+   "gain_pct": 69.5,
+   "name": "VIL-AS-AP - Vodafone Idea Ltd",
+   "now": 1398
   },
   {
    "aggregated": 150,
@@ -201,36 +201,28 @@
    "now": 1217
   },
   {
-   "aggregated": 1568,
+   "aggregated": 1569,
    "asn": 20115,
    "gain": 874,
    "gain_pct": 35.8,
    "name": "CHARTER-20115 - Charter Communications LLC",
-   "now": 2442
+   "now": 2443
   },
   {
-   "aggregated": 614,
+   "aggregated": 617,
    "asn": 11664,
-   "gain": 859,
-   "gain_pct": 58.3,
+   "gain": 856,
+   "gain_pct": 58.1,
    "name": "AS11664 - Techtel LMDS Comunicaciones Interactivas S.A.",
    "now": 1473
   },
   {
-   "aggregated": 520,
+   "aggregated": 522,
    "asn": 12479,
-   "gain": 825,
-   "gain_pct": 61.3,
+   "gain": 824,
+   "gain_pct": 61.2,
    "name": "UNI2-AS Orange Espagne SA",
-   "now": 1345
-  },
-  {
-   "aggregated": 506,
-   "asn": 30036,
-   "gain": 801,
-   "gain_pct": 61.3,
-   "name": "MEDIACOM-ENTERPRISE-BUSINESS - Mediacom Communications Corp",
-   "now": 1307
+   "now": 1346
   },
   {
    "aggregated": 153,
@@ -239,14 +231,22 @@
    "gain_pct": 83.3,
    "name": "CHINA169-BJ - China Unicom Beijing Province Network",
    "now": 915
+  },
+  {
+   "aggregated": 57,
+   "asn": 812,
+   "gain": 727,
+   "gain_pct": 92.7,
+   "name": "ROGERS-COMMUNICATIONS - Rogers Communications Canada Inc.",
+   "now": 784
   }
  ],
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "table": {
-  "aggregated": 129737,
-  "gain": 141324,
-  "gain_pct": 52.1,
-  "now": 271061
+  "aggregated": 130134,
+  "gain": 141181,
+  "gain_pct": 52.0,
+  "now": 271315
  },
  "url": "https://www.cidr-report.org/v6/as2.0/"
 }
