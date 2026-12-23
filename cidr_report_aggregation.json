@@ -1,12 +1,12 @@
 {
  "ases": [
   {
-   "aggregated": 683,
+   "aggregated": 730,
    "asn": 9808,
    "gain": 6499,
-   "gain_pct": 90.5,
+   "gain_pct": 89.9,
    "name": "CHINAMOBILE-CN - China Mobile Communications Group Co., Ltd.",
-   "now": 7182
+   "now": 7229
   },
   {
    "aggregated": 6,
@@ -25,36 +25,36 @@
    "now": 3772
   },
   {
-   "aggregated": 740,
+   "aggregated": 737,
    "asn": 11172,
-   "gain": 3005,
-   "gain_pct": 80.2,
+   "gain": 3012,
+   "gain_pct": 80.3,
    "name": "AS11172 - Alestra, S. de R.L. de C.V.",
-   "now": 3745
+   "now": 3749
   },
   {
-   "aggregated": 870,
+   "aggregated": 871,
    "asn": 45609,
-   "gain": 2714,
-   "gain_pct": 75.7,
+   "gain": 2724,
+   "gain_pct": 75.8,
    "name": "BHARTI-MOBILITY-AS-AP - Bharti Airtel Ltd. AS for GPRS Service",
-   "now": 3584
+   "now": 3595
   },
   {
-   "aggregated": 873,
+   "aggregated": 872,
    "asn": 4538,
-   "gain": 2698,
-   "gain_pct": 75.6,
+   "gain": 2693,
+   "gain_pct": 75.5,
    "name": "ERX-CERNET-BKB - China Education and Research Network Center",
-   "now": 3571
+   "now": 3565
   },
   {
-   "aggregated": 3718,
+   "aggregated": 3738,
    "asn": 16509,
-   "gain": 2607,
-   "gain_pct": 41.2,
+   "gain": 2588,
+   "gain_pct": 40.9,
    "name": "AMAZON-02 - Amazon.com, Inc.",
-   "now": 6325
+   "now": 6326
   },
   {
    "aggregated": 40,
@@ -73,9 +73,9 @@
    "now": 2395
   },
   {
-   "aggregated": 19,
+   "aggregated": 21,
    "asn": 32098,
-   "gain": 2204,
+   "gain": 2202,
    "gain_pct": 99.1,
    "name": "TRANSTELCO-INC - Transtelco Inc",
    "now": 2223
@@ -113,12 +113,12 @@
    "now": 1637
   },
   {
-   "aggregated": 458,
+   "aggregated": 399,
    "asn": 36992,
-   "gain": 1258,
-   "gain_pct": 73.3,
+   "gain": 1267,
+   "gain_pct": 76.1,
    "name": "ETISALAT MISR - ETISALAT MISR",
-   "now": 1716
+   "now": 1666
   },
   {
    "aggregated": 21,
@@ -169,14 +169,6 @@
    "now": 1043
   },
   {
-   "aggregated": 283,
-   "asn": 45271,
-   "gain": 973,
-   "gain_pct": 77.5,
-   "name": "VIL-AS-AP - Vodafone Idea Ltd",
-   "now": 1256
-  },
-  {
    "aggregated": 426,
    "asn": 38266,
    "gain": 972,
@@ -185,44 +177,52 @@
    "now": 1398
   },
   {
-   "aggregated": 150,
-   "asn": 62240,
-   "gain": 967,
-   "gain_pct": 86.6,
-   "name": "Clouvider Clouvider Limited",
-   "now": 1117
+   "aggregated": 286,
+   "asn": 45271,
+   "gain": 970,
+   "gain_pct": 77.2,
+   "name": "VIL-AS-AP - Vodafone Idea Ltd",
+   "now": 1256
   },
   {
-   "aggregated": 285,
+   "aggregated": 150,
+   "asn": 62240,
+   "gain": 968,
+   "gain_pct": 86.6,
+   "name": "Clouvider Clouvider Limited",
+   "now": 1118
+  },
+  {
+   "aggregated": 289,
    "asn": 9829,
-   "gain": 932,
-   "gain_pct": 76.6,
+   "gain": 928,
+   "gain_pct": 76.3,
    "name": "BSNL-NIB - National Internet Backbone",
    "now": 1217
   },
   {
-   "aggregated": 1569,
+   "aggregated": 1570,
    "asn": 20115,
    "gain": 874,
    "gain_pct": 35.8,
    "name": "CHARTER-20115 - Charter Communications LLC",
-   "now": 2443
+   "now": 2444
   },
   {
-   "aggregated": 617,
+   "aggregated": 619,
    "asn": 11664,
    "gain": 856,
-   "gain_pct": 58.1,
+   "gain_pct": 58.0,
    "name": "AS11664 - Techtel LMDS Comunicaciones Interactivas S.A.",
-   "now": 1473
+   "now": 1475
   },
   {
-   "aggregated": 522,
+   "aggregated": 523,
    "asn": 12479,
    "gain": 824,
    "gain_pct": 61.2,
    "name": "UNI2-AS Orange Espagne SA",
-   "now": 1346
+   "now": 1347
   },
   {
    "aggregated": 153,
@@ -241,12 +241,12 @@
    "now": 784
   }
  ],
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "table": {
-  "aggregated": 130134,
-  "gain": 141181,
-  "gain_pct": 52.0,
-  "now": 271315
+  "aggregated": 130610,
+  "gain": 141111,
+  "gain_pct": 51.9,
+  "now": 271721
  },
  "url": "https://www.cidr-report.org/v6/as2.0/"
 }

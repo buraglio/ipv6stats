@@ -56,33 +56,33 @@
     "ttl_seconds": 2592000
   },
   "bgp_v6_ases": {
-    "error": "ConnectionError: HTTPSConnectionPool(host='bgp.potaroo.net', port=443): Max retries exceeded with url: /v6/as2.0/bgp-as-count.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f854dae1520>: Failed to establish a new connection: [Errno 101] Network is unreachable'))",
-    "last_attempt": "2026-12-22T06:13:31+00:00",
-    "last_success": "2026-12-21T04:56:13+00:00",
+    "error": null,
+    "last_attempt": "2026-12-23T05:35:30+00:00",
+    "last_success": "2026-12-23T05:35:30+00:00",
     "schema": 1,
-    "status": "error",
+    "status": "ok",
     "ttl_seconds": 86400
   },
   "bgp_v6_summary": {
-    "error": "ConnectionError: HTTPSConnectionPool(host='bgp.potaroo.net', port=443): Max retries exceeded with url: /v6/as2.0/index.html (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f854dae2600>: Failed to establish a new connection: [Errno 101] Network is unreachable'))",
-    "last_attempt": "2026-12-22T06:13:31+00:00",
-    "last_success": "2026-12-21T04:56:13+00:00",
+    "error": null,
+    "last_attempt": "2026-12-23T05:35:30+00:00",
+    "last_success": "2026-12-23T05:35:30+00:00",
     "schema": 1,
-    "status": "error",
+    "status": "ok",
     "ttl_seconds": 86400
   },
   "bgp_v6_table": {
-    "error": "ConnectionError: HTTPSConnectionPool(host='bgp.potaroo.net', port=443): Max retries exceeded with url: /v6/as2.0/bgp-active.txt (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f854dae1c40>: Failed to establish a new connection: [Errno 101] Network is unreachable'))",
-    "last_attempt": "2026-12-22T06:13:31+00:00",
-    "last_success": "2026-12-21T04:56:13+00:00",
+    "error": null,
+    "last_attempt": "2026-12-23T05:35:30+00:00",
+    "last_success": "2026-12-23T05:35:30+00:00",
     "schema": 1,
-    "status": "error",
+    "status": "ok",
     "ttl_seconds": 86400
   },
   "cidr_report_aggregation": {
     "error": null,
-    "last_attempt": "2026-12-22T06:13:31+00:00",
-    "last_success": "2026-12-22T06:13:31+00:00",
+    "last_attempt": "2026-12-23T05:35:30+00:00",
+    "last_success": "2026-12-23T05:35:30+00:00",
     "schema": 1,
     "status": "ok",
     "ttl_seconds": 86400
@@ -257,8 +257,8 @@
   },
   "routeviews_collectors": {
     "error": null,
-    "last_attempt": "2026-12-22T06:13:31+00:00",
-    "last_success": "2026-12-22T06:13:31+00:00",
+    "last_attempt": "2026-12-23T05:35:30+00:00",
+    "last_success": "2026-12-23T05:35:30+00:00",
     "schema": 1,
     "status": "ok",
     "ttl_seconds": 86400
