@@ -41,60 +41,60 @@
    "now": 3595
   },
   {
-   "aggregated": 866,
+   "aggregated": 877,
    "asn": 4538,
-   "gain": 2697,
-   "gain_pct": 75.7,
+   "gain": 2682,
+   "gain_pct": 75.4,
    "name": "ERX-CERNET-BKB - China Education and Research Network Center",
-   "now": 3563
+   "now": 3559
   },
   {
-   "aggregated": 3744,
+   "aggregated": 3747,
    "asn": 16509,
-   "gain": 2579,
+   "gain": 2581,
    "gain_pct": 40.8,
    "name": "AMAZON-02 - Amazon.com, Inc.",
-   "now": 6323
+   "now": 6328
   },
   {
-   "aggregated": 40,
+   "aggregated": 43,
    "asn": 56041,
-   "gain": 2357,
-   "gain_pct": 98.3,
+   "gain": 2361,
+   "gain_pct": 98.2,
    "name": "CMNET-Zhejiang-AP - China Mobile communications corporation",
-   "now": 2397
+   "now": 2404
   },
   {
-   "aggregated": 178,
-   "asn": 39891,
-   "gain": 2224,
-   "gain_pct": 92.6,
-   "name": "ALJAWWALSTC-AS Saudi Telecom Company JSC",
-   "now": 2402
-  },
-  {
-   "aggregated": 28,
+   "aggregated": 29,
    "asn": 32098,
    "gain": 2200,
    "gain_pct": 98.7,
    "name": "TRANSTELCO-INC - Transtelco Inc",
-   "now": 2228
+   "now": 2229
   },
   {
-   "aggregated": 27,
+   "aggregated": 159,
+   "asn": 39891,
+   "gain": 2196,
+   "gain_pct": 93.2,
+   "name": "ALJAWWALSTC-AS Saudi Telecom Company JSC",
+   "now": 2355
+  },
+  {
+   "aggregated": 31,
    "asn": 24547,
-   "gain": 2108,
-   "gain_pct": 98.7,
+   "gain": 1913,
+   "gain_pct": 98.4,
    "name": "CMNET-V4HEBEI-AS-AP - Hebei Mobile Communication Company Limited",
-   "now": 2135
+   "now": 1944
   },
   {
-   "aggregated": 46,
+   "aggregated": 47,
    "asn": 56046,
    "gain": 1557,
    "gain_pct": 97.1,
    "name": "CMNET-Jiangsu-AP - China Mobile communications corporation",
-   "now": 1603
+   "now": 1604
   },
   {
    "aggregated": 54,
@@ -107,10 +107,10 @@
   {
    "aggregated": 241,
    "asn": 28573,
-   "gain": 1396,
+   "gain": 1397,
    "gain_pct": 85.3,
    "name": "AS28573 - Claro NXT Telecomunicacoes Ltda",
-   "now": 1637
+   "now": 1638
   },
   {
    "aggregated": 399,
@@ -137,20 +137,20 @@
    "now": 1220
   },
   {
+   "aggregated": 214,
+   "asn": 25019,
+   "gain": 1198,
+   "gain_pct": 84.8,
+   "name": "SAUDINETSTC-AS Saudi Telecom Company JSC",
+   "now": 1412
+  },
+  {
    "aggregated": 76,
    "asn": 47331,
    "gain": 1196,
    "gain_pct": 94.0,
    "name": "TTNET TTNet A.S.",
    "now": 1272
-  },
-  {
-   "aggregated": 216,
-   "asn": 25019,
-   "gain": 1194,
-   "gain_pct": 84.7,
-   "name": "SAUDINETSTC-AS Saudi Telecom Company JSC",
-   "now": 1410
   },
   {
    "aggregated": 95,
@@ -177,10 +177,10 @@
    "now": 1398
   },
   {
-   "aggregated": 283,
+   "aggregated": 286,
    "asn": 45271,
-   "gain": 973,
-   "gain_pct": 77.5,
+   "gain": 970,
+   "gain_pct": 77.2,
    "name": "VIL-AS-AP - Vodafone Idea Ltd",
    "now": 1256
   },
@@ -201,12 +201,12 @@
    "now": 1217
   },
   {
-   "aggregated": 1569,
+   "aggregated": 1571,
    "asn": 20115,
    "gain": 875,
    "gain_pct": 35.8,
    "name": "CHARTER-20115 - Charter Communications LLC",
-   "now": 2444
+   "now": 2446
   },
   {
    "aggregated": 622,
@@ -217,12 +217,12 @@
    "now": 1478
   },
   {
-   "aggregated": 526,
+   "aggregated": 525,
    "asn": 12479,
    "gain": 822,
    "gain_pct": 61.0,
    "name": "UNI2-AS Orange Espagne SA",
-   "now": 1348
+   "now": 1347
   },
   {
    "aggregated": 153,
@@ -241,12 +241,12 @@
    "now": 784
   }
  ],
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "table": {
-  "aggregated": 130705,
-  "gain": 140847,
-  "gain_pct": 51.9,
-  "now": 271552
+  "aggregated": 130773,
+  "gain": 140662,
+  "gain_pct": 51.8,
+  "now": 271435
  },
  "url": "https://www.cidr-report.org/v6/as2.0/"
 }
