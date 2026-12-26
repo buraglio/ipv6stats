@@ -41,20 +41,20 @@
    "now": 3595
   },
   {
-   "aggregated": 877,
+   "aggregated": 880,
    "asn": 4538,
-   "gain": 2682,
-   "gain_pct": 75.4,
+   "gain": 2680,
+   "gain_pct": 75.3,
    "name": "ERX-CERNET-BKB - China Education and Research Network Center",
-   "now": 3559
+   "now": 3560
   },
   {
    "aggregated": 3747,
    "asn": 16509,
-   "gain": 2581,
+   "gain": 2583,
    "gain_pct": 40.8,
    "name": "AMAZON-02 - Amazon.com, Inc.",
-   "now": 6328
+   "now": 6330
   },
   {
    "aggregated": 43,
@@ -65,9 +65,9 @@
    "now": 2404
   },
   {
-   "aggregated": 29,
+   "aggregated": 30,
    "asn": 32098,
-   "gain": 2200,
+   "gain": 2199,
    "gain_pct": 98.7,
    "name": "TRANSTELCO-INC - Transtelco Inc",
    "now": 2229
@@ -137,12 +137,12 @@
    "now": 1220
   },
   {
-   "aggregated": 214,
+   "aggregated": 213,
    "asn": 25019,
    "gain": 1198,
-   "gain_pct": 84.8,
+   "gain_pct": 84.9,
    "name": "SAUDINETSTC-AS Saudi Telecom Company JSC",
-   "now": 1412
+   "now": 1411
   },
   {
    "aggregated": 76,
@@ -193,10 +193,10 @@
    "now": 1118
   },
   {
-   "aggregated": 285,
+   "aggregated": 289,
    "asn": 9829,
-   "gain": 932,
-   "gain_pct": 76.6,
+   "gain": 928,
+   "gain_pct": 76.3,
    "name": "BSNL-NIB - National Internet Backbone",
    "now": 1217
   },
@@ -209,20 +209,20 @@
    "now": 2446
   },
   {
-   "aggregated": 622,
+   "aggregated": 621,
    "asn": 11664,
    "gain": 856,
-   "gain_pct": 57.9,
+   "gain_pct": 58.0,
    "name": "AS11664 - Techtel LMDS Comunicaciones Interactivas S.A.",
-   "now": 1478
+   "now": 1477
   },
   {
-   "aggregated": 525,
+   "aggregated": 524,
    "asn": 12479,
    "gain": 822,
-   "gain_pct": 61.0,
+   "gain_pct": 61.1,
    "name": "UNI2-AS Orange Espagne SA",
-   "now": 1347
+   "now": 1346
   },
   {
    "aggregated": 153,
@@ -241,12 +241,12 @@
    "now": 784
   }
  ],
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "table": {
-  "aggregated": 130773,
-  "gain": 140662,
+  "aggregated": 130715,
+  "gain": 140482,
   "gain_pct": 51.8,
-  "now": 271435
+  "now": 271197
  },
  "url": "https://www.cidr-report.org/v6/as2.0/"
 }
