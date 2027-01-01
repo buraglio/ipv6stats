@@ -25,36 +25,36 @@
    "now": 3853
   },
   {
-   "aggregated": 741,
+   "aggregated": 742,
    "asn": 11172,
-   "gain": 3013,
-   "gain_pct": 80.3,
+   "gain": 3012,
+   "gain_pct": 80.2,
    "name": "AS11172 - Alestra, S. de R.L. de C.V.",
    "now": 3754
   },
   {
-   "aggregated": 874,
+   "aggregated": 875,
    "asn": 45609,
    "gain": 2729,
    "gain_pct": 75.7,
    "name": "BHARTI-MOBILITY-AS-AP - Bharti Airtel Ltd. AS for GPRS Service",
-   "now": 3603
+   "now": 3604
   },
   {
-   "aggregated": 868,
+   "aggregated": 871,
    "asn": 4538,
-   "gain": 2692,
-   "gain_pct": 75.6,
+   "gain": 2686,
+   "gain_pct": 75.5,
    "name": "ERX-CERNET-BKB - China Education and Research Network Center",
-   "now": 3560
+   "now": 3557
   },
   {
-   "aggregated": 3770,
+   "aggregated": 3764,
    "asn": 16509,
-   "gain": 2577,
-   "gain_pct": 40.6,
+   "gain": 2585,
+   "gain_pct": 40.7,
    "name": "AMAZON-02 - Amazon.com, Inc.",
-   "now": 6347
+   "now": 6349
   },
   {
    "aggregated": 43,
@@ -73,12 +73,12 @@
    "now": 2355
   },
   {
-   "aggregated": 77,
+   "aggregated": 78,
    "asn": 32098,
    "gain": 2162,
-   "gain_pct": 96.6,
+   "gain_pct": 96.5,
    "name": "TRANSTELCO-INC - Transtelco Inc",
-   "now": 2239
+   "now": 2240
   },
   {
    "aggregated": 31,
@@ -137,12 +137,12 @@
    "now": 1220
   },
   {
-   "aggregated": 213,
+   "aggregated": 214,
    "asn": 25019,
-   "gain": 1198,
+   "gain": 1199,
    "gain_pct": 84.9,
    "name": "SAUDINETSTC-AS Saudi Telecom Company JSC",
-   "now": 1411
+   "now": 1413
   },
   {
    "aggregated": 76,
@@ -201,12 +201,12 @@
    "now": 1218
   },
   {
-   "aggregated": 1576,
+   "aggregated": 1577,
    "asn": 20115,
-   "gain": 877,
+   "gain": 880,
    "gain_pct": 35.8,
    "name": "CHARTER-20115 - Charter Communications LLC",
-   "now": 2453
+   "now": 2457
   },
   {
    "aggregated": 630,
@@ -241,12 +241,12 @@
    "now": 784
   }
  ],
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "table": {
-  "aggregated": 131105,
-  "gain": 140896,
+  "aggregated": 131312,
+  "gain": 140894,
   "gain_pct": 51.8,
-  "now": 272001
+  "now": 272206
  },
  "url": "https://www.cidr-report.org/v6/as2.0/"
 }
