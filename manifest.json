@@ -57,32 +57,32 @@
   },
   "bgp_v6_ases": {
     "error": null,
-    "last_attempt": "2027-01-01T06:10:08+00:00",
-    "last_success": "2027-01-01T06:10:08+00:00",
+    "last_attempt": "2027-01-02T05:38:51+00:00",
+    "last_success": "2027-01-02T05:38:51+00:00",
     "schema": 1,
     "status": "ok",
     "ttl_seconds": 86400
   },
   "bgp_v6_summary": {
     "error": null,
-    "last_attempt": "2027-01-01T06:10:08+00:00",
-    "last_success": "2027-01-01T06:10:08+00:00",
+    "last_attempt": "2027-01-02T05:38:51+00:00",
+    "last_success": "2027-01-02T05:38:51+00:00",
     "schema": 1,
     "status": "ok",
     "ttl_seconds": 86400
   },
   "bgp_v6_table": {
     "error": null,
-    "last_attempt": "2027-01-01T06:10:08+00:00",
-    "last_success": "2027-01-01T06:10:08+00:00",
+    "last_attempt": "2027-01-02T05:38:51+00:00",
+    "last_success": "2027-01-02T05:38:51+00:00",
     "schema": 1,
     "status": "ok",
     "ttl_seconds": 86400
   },
   "cidr_report_aggregation": {
     "error": null,
-    "last_attempt": "2027-01-01T06:10:08+00:00",
-    "last_success": "2027-01-01T06:10:08+00:00",
+    "last_attempt": "2027-01-02T05:38:51+00:00",
+    "last_success": "2027-01-02T05:38:51+00:00",
     "schema": 1,
     "status": "ok",
     "ttl_seconds": 86400
@@ -256,11 +256,11 @@
     "ttl_seconds": 2592000
   },
   "routeviews_collectors": {
-    "error": "ValueError: RouteViews API format changed: only 1 collectors with snapshots",
-    "last_attempt": "2027-01-01T06:10:08+00:00",
-    "last_success": "2026-12-31T05:48:34+00:00",
+    "error": null,
+    "last_attempt": "2027-01-02T05:38:51+00:00",
+    "last_success": "2027-01-02T05:38:51+00:00",
     "schema": 1,
-    "status": "error",
+    "status": "ok",
     "ttl_seconds": 86400
   },
   "tranco_aaaa": {
